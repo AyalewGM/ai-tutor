@@ -14,8 +14,8 @@
   "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics"
  },
  "curriculum": {
-  "code": "MTH1W",
-  "name": "Ontario Grade 9 Mathematics (MTH1W) — Mihur crosswalk supplement",
+  "code": "MTH1W_MIHUR",
+  "name": "Ontario Grade 9 Mathematics (MTH1W) — Mihur crosswalk",
   "version": "2021",
   "grade_level": "9",
   "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mth1w"
@@ -220,7 +220,7 @@
  ],
  "skills": [
   {
-   "code": "MTH1W.A.1",
+   "code": "MTH1W.MIHUR.A.1",
    "name": "Add, subtract, and multiply signed integers",
    "description": "Build fluency with negative signs and multi-term integer operations.",
    "difficulty_level": 9,
@@ -238,7 +238,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.a.1-diagnostic-00",
+     "key": "mth1w.mihur.a.1-diagnostic-00",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Subtract the integers. 10 - (4)",
      "canonical_answer": "6",
@@ -255,7 +255,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-diagnostic-01",
+     "key": "mth1w.mihur.a.1-diagnostic-01",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Multiply the integers. -1 \\times (-3)",
      "canonical_answer": "3",
@@ -272,7 +272,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-guided-02",
+     "key": "mth1w.mihur.a.1-guided-02",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Add the integers. 9 + (10)",
      "canonical_answer": "19",
@@ -289,7 +289,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-guided-03",
+     "key": "mth1w.mihur.a.1-guided-03",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Add the integers. -4 + (2)",
      "canonical_answer": "-2",
@@ -306,7 +306,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-independent-04",
+     "key": "mth1w.mihur.a.1-independent-04",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Subtract the integers. -7 - (-1)",
      "canonical_answer": "-6",
@@ -323,7 +323,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-independent-05",
+     "key": "mth1w.mihur.a.1-independent-05",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Multiply the integers. -6 \\times (7)",
      "canonical_answer": "-42",
@@ -340,7 +340,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-mastery-06",
+     "key": "mth1w.mihur.a.1-mastery-06",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Subtract the integers. 2 - (3)",
      "canonical_answer": "-1",
@@ -357,7 +357,7 @@
      }
     },
     {
-     "key": "mth1w.a.1-mastery-07",
+     "key": "mth1w.mihur.a.1-mastery-07",
      "family": "INTEGER_OPERATIONS",
      "prompt": "Add the integers. 11 + (15)",
      "canonical_answer": "26",
@@ -376,7 +376,7 @@
    ]
   },
   {
-   "code": "MTH1W.A.2",
+   "code": "MTH1W.MIHUR.A.2",
    "name": "Order of operations with exponents and negatives",
    "description": "Evaluate nested numerical expressions using exact grouping rules.",
    "difficulty_level": 9,
@@ -394,7 +394,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.a.2-diagnostic-00",
+     "key": "mth1w.mihur.a.2-diagnostic-00",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 2 + 4 \\times 1",
      "canonical_answer": "6",
@@ -411,7 +411,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-diagnostic-01",
+     "key": "mth1w.mihur.a.2-diagnostic-01",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 9 + 4 \\times 5",
      "canonical_answer": "29",
@@ -428,7 +428,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-guided-02",
+     "key": "mth1w.mihur.a.2-guided-02",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 4 + 4 \\times 1",
      "canonical_answer": "8",
@@ -445,7 +445,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-guided-03",
+     "key": "mth1w.mihur.a.2-guided-03",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 4 + 8 \\times 5",
      "canonical_answer": "44",
@@ -462,7 +462,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-independent-04",
+     "key": "mth1w.mihur.a.2-independent-04",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 5 + 4 \\times 1",
      "canonical_answer": "9",
@@ -479,7 +479,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-independent-05",
+     "key": "mth1w.mihur.a.2-independent-05",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 6 + 7 \\times 3",
      "canonical_answer": "27",
@@ -496,7 +496,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-mastery-06",
+     "key": "mth1w.mihur.a.2-mastery-06",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 4 + 3 \\times 3",
      "canonical_answer": "13",
@@ -513,7 +513,7 @@
      }
     },
     {
-     "key": "mth1w.a.2-mastery-07",
+     "key": "mth1w.mihur.a.2-mastery-07",
      "family": "ARITHMETIC",
      "prompt": "Evaluate the expression using the order of operations. 4 + 4 \\times 3",
      "canonical_answer": "16",
@@ -532,7 +532,7 @@
    ]
   },
   {
-   "code": "MTH1W.N.3",
+   "code": "MTH1W.MIHUR.N.3",
    "name": "Exponent laws, power of a power & base change",
    "description": "Simplify product, quotient, zero, and power-of-a-power laws, including rewriting powers with a smaller base.",
    "difficulty_level": 9,
@@ -550,7 +550,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.n.3-diagnostic-00",
+     "key": "mth1w.mihur.n.3-diagnostic-00",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Express (9^5)^5 as a single power 9^k. What is the value of exponent k? (9^{5})^{5} = 9^{k}",
      "canonical_answer": "25",
@@ -567,7 +567,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-diagnostic-01",
+     "key": "mth1w.mihur.n.3-diagnostic-01",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Simplify 3^8 ÷ 3^4 as a single power 3^k. What is exponent k? \\frac{3^{8}}{3^{4}} = 3^{k}",
      "canonical_answer": "4",
@@ -584,7 +584,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-guided-02",
+     "key": "mth1w.mihur.n.3-guided-02",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Express (3^2)^2 as a single power 3^k. What is the value of exponent k? (3^{2})^{2} = 3^{k}",
      "canonical_answer": "4",
@@ -601,7 +601,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-guided-03",
+     "key": "mth1w.mihur.n.3-guided-03",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Simplify 3^8 ÷ 3^8 as a single power 3^k. What is exponent k? \\frac{3^{8}}{3^{8}} = 3^{k}",
      "canonical_answer": "0",
@@ -618,7 +618,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-independent-04",
+     "key": "mth1w.mihur.n.3-independent-04",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Express (5^5)^4 as a single power 5^k. What is the value of exponent k? (5^{5})^{4} = 5^{k}",
      "canonical_answer": "20",
@@ -635,7 +635,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-independent-05",
+     "key": "mth1w.mihur.n.3-independent-05",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Simplify 10^7 ÷ 10^4 as a single power 10^k. What is exponent k? \\frac{10^{7}}{10^{4}} = 10^{k}",
      "canonical_answer": "3",
@@ -652,7 +652,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-mastery-06",
+     "key": "mth1w.mihur.n.3-mastery-06",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Express (3^4)^6 as a single power 3^k. What is the value of exponent k? (3^{4})^{6} = 3^{k}",
      "canonical_answer": "24",
@@ -669,7 +669,7 @@
      }
     },
     {
-     "key": "mth1w.n.3-mastery-07",
+     "key": "mth1w.mihur.n.3-mastery-07",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Simplify 10^7 ÷ 10^6 as a single power 10^k. What is exponent k? \\frac{10^{7}}{10^{6}} = 10^{k}",
      "canonical_answer": "1",
@@ -688,7 +688,7 @@
    ]
   },
   {
-   "code": "MTH1W.N.4",
+   "code": "MTH1W.MIHUR.N.4",
    "name": "Scientific notation (convert, normalize & ops)",
    "description": "Convert between standard and scientific notation, re-normalize improper coefficients, and multiply/divide powers of 10.",
    "difficulty_level": 9,
@@ -706,7 +706,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.n.4-diagnostic-00",
+     "key": "mth1w.mihur.n.4-diagnostic-00",
      "family": "POWERS_OF_TEN",
      "prompt": "Write 146000 in proper scientific notation.\nA) 1.46 × 10^-5   B) 14.6 × 10^4   C) 1.46 × 10^5   D) 1.46 × 10^4",
      "canonical_answer": "C",
@@ -723,7 +723,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-diagnostic-01",
+     "key": "mth1w.mihur.n.4-diagnostic-01",
      "family": "POWERS_OF_TEN",
      "prompt": "Rewrite 62.1 × 10^8 in proper scientific notation (single digit before the decimal).\nA) 6.21 × 10^7   B) 62.1 × 10^9   C) 6.21 × 10^8   D) 6.21 × 10^9",
      "canonical_answer": "D",
@@ -740,7 +740,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-guided-02",
+     "key": "mth1w.mihur.n.4-guided-02",
      "family": "POWERS_OF_TEN",
      "prompt": "Write 5800000 in proper scientific notation.\nA) 5.8 × 10^-6   B) 58 × 10^5   C) 5.8 × 10^6   D) 5.8 × 10^5",
      "canonical_answer": "C",
@@ -757,7 +757,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-guided-03",
+     "key": "mth1w.mihur.n.4-guided-03",
      "family": "POWERS_OF_TEN",
      "prompt": "Rewrite 37.6 × 10^6 in proper scientific notation (single digit before the decimal).\nA) 3.76 × 10^7   B) 3.76 × 10^5   C) 37.6 × 10^7   D) 3.76 × 10^6",
      "canonical_answer": "A",
@@ -774,7 +774,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-independent-04",
+     "key": "mth1w.mihur.n.4-independent-04",
      "family": "POWERS_OF_TEN",
      "prompt": "Write 0.00000866 in proper scientific notation.\nA) 8.66 × 10^-6   B) 8.66 × 10^-5   C) 8.66 × 10^6   D) 86.6 × 10^-7",
      "canonical_answer": "A",
@@ -791,7 +791,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-independent-05",
+     "key": "mth1w.mihur.n.4-independent-05",
      "family": "POWERS_OF_TEN",
      "prompt": "Rewrite 0.61 × 10^4 in proper scientific notation (single digit before the decimal).\nA) 0.61 × 10^3   B) 6.1 × 10^4   C) 6.1 × 10^3   D) 6.1 × 10^5",
      "canonical_answer": "C",
@@ -808,7 +808,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-mastery-06",
+     "key": "mth1w.mihur.n.4-mastery-06",
      "family": "POWERS_OF_TEN",
      "prompt": "Write 0.000881 in proper scientific notation.\nA) 88.1 × 10^-5   B) 8.81 × 10^-4   C) 8.81 × 10^-3   D) 8.81 × 10^4",
      "canonical_answer": "B",
@@ -825,7 +825,7 @@
      }
     },
     {
-     "key": "mth1w.n.4-mastery-07",
+     "key": "mth1w.mihur.n.4-mastery-07",
      "family": "POWERS_OF_TEN",
      "prompt": "Rewrite 0.88 × 10^4 in proper scientific notation (single digit before the decimal).\nA) 8.8 × 10^4   B) 8.8 × 10^3   C) 8.8 × 10^5   D) 0.88 × 10^3",
      "canonical_answer": "B",
@@ -844,7 +844,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.1",
+   "code": "MTH1W.MIHUR.B.1",
    "name": "Expand expressions with the distributive property",
    "description": "Visual area-model supported expansion with DIST_001 partial-distribution diagnostics.",
    "difficulty_level": 9,
@@ -862,7 +862,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.1-diagnostic-00",
+     "key": "mth1w.mihur.b.1-diagnostic-00",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. 6(x - 9)",
      "canonical_answer": "6x - 54",
@@ -879,7 +879,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-diagnostic-01",
+     "key": "mth1w.mihur.b.1-diagnostic-01",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. 3(x + 2)",
      "canonical_answer": "3x + 6",
@@ -896,7 +896,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-guided-02",
+     "key": "mth1w.mihur.b.1-guided-02",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. 3(x + 2)",
      "canonical_answer": "3x + 6",
@@ -913,7 +913,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-guided-03",
+     "key": "mth1w.mihur.b.1-guided-03",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. 3(x - 8)",
      "canonical_answer": "3x - 24",
@@ -930,7 +930,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-independent-04",
+     "key": "mth1w.mihur.b.1-independent-04",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. 3(x + 5)",
      "canonical_answer": "3x + 15",
@@ -947,7 +947,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-independent-05",
+     "key": "mth1w.mihur.b.1-independent-05",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. -4(x + 8)",
      "canonical_answer": "-4x - 32",
@@ -964,7 +964,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-mastery-06",
+     "key": "mth1w.mihur.b.1-mastery-06",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. 3(x - 2)",
      "canonical_answer": "3x - 6",
@@ -981,7 +981,7 @@
      }
     },
     {
-     "key": "mth1w.b.1-mastery-07",
+     "key": "mth1w.mihur.b.1-mastery-07",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Expand the expression using the distributive property. -4(x - 4)",
      "canonical_answer": "-4x + 16",
@@ -1000,7 +1000,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.2",
+   "code": "MTH1W.MIHUR.B.2",
    "name": "Diagnose a distributive-property error",
    "description": "Identify the step where a worked expansion went wrong and choose the corrected result.",
    "difficulty_level": 9,
@@ -1018,7 +1018,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.2-diagnostic-00",
+     "key": "mth1w.mihur.b.2-diagnostic-00",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote 3(x + 5) as 3x + 5. What mistake was made and what is the correct expansion? 3(x + 5) \\stackrel{?}{=} 3x + 5\nA) The student forgot to multiply 5 by 3. Correct answer: 3x + 15   B) The student flipped the sign on the constant. Correct answer: 3x - 15   C) The student multiplied instead of adding. Correct answer: 4x + 8   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1035,7 +1035,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-diagnostic-01",
+     "key": "mth1w.mihur.b.2-diagnostic-01",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote -5(x - 3) as -5x - 3. What mistake was made and what is the correct expansion? -5(x - 3) \\stackrel{?}{=} -5x - 3\nA) The student forgot to multiply -3 by -5. Correct answer: -5x + 15   B) The student flipped the sign on the constant. Correct answer: -5x - 15   C) The student multiplied instead of adding. Correct answer: -4x - 8   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1052,7 +1052,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-guided-02",
+     "key": "mth1w.mihur.b.2-guided-02",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote 2(x + 7) as 2x + 7. What mistake was made and what is the correct expansion? 2(x + 7) \\stackrel{?}{=} 2x + 7\nA) The student forgot to multiply 7 by 2. Correct answer: 2x + 14   B) The student flipped the sign on the constant. Correct answer: 2x - 14   C) The student multiplied instead of adding. Correct answer: 3x + 9   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1069,7 +1069,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-guided-03",
+     "key": "mth1w.mihur.b.2-guided-03",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote -3(x - 5) as -3x - 5. What mistake was made and what is the correct expansion? -3(x - 5) \\stackrel{?}{=} -3x - 5\nA) The student forgot to multiply -5 by -3. Correct answer: -3x + 15   B) The student flipped the sign on the constant. Correct answer: -3x - 15   C) The student multiplied instead of adding. Correct answer: -2x - 8   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1086,7 +1086,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-independent-04",
+     "key": "mth1w.mihur.b.2-independent-04",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote 4(x + 4) as 4x + 4. What mistake was made and what is the correct expansion? 4(x + 4) \\stackrel{?}{=} 4x + 4\nA) The student forgot to multiply 4 by 4. Correct answer: 4x + 16   B) The student flipped the sign on the constant. Correct answer: 4x - 16   C) The student multiplied instead of adding. Correct answer: 5x + 8   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1103,7 +1103,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-independent-05",
+     "key": "mth1w.mihur.b.2-independent-05",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote -5(x + 4) as -5x + 4. What mistake was made and what is the correct expansion? -5(x + 4) \\stackrel{?}{=} -5x + 4\nA) The student forgot to multiply 4 by -5. Correct answer: -5x - 20   B) The student flipped the sign on the constant. Correct answer: -5x + 20   C) The student multiplied instead of adding. Correct answer: -4x - 1   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1120,7 +1120,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-mastery-06",
+     "key": "mth1w.mihur.b.2-mastery-06",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote 5(x - 1) as 5x - 1. What mistake was made and what is the correct expansion? 5(x - 1) \\stackrel{?}{=} 5x - 1\nA) The student forgot to multiply -1 by 5. Correct answer: 5x - 5   B) The student flipped the sign on the constant. Correct answer: 5x + 5   C) The student multiplied instead of adding. Correct answer: 6x + 4   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1137,7 +1137,7 @@
      }
     },
     {
-     "key": "mth1w.b.2-mastery-07",
+     "key": "mth1w.mihur.b.2-mastery-07",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "A student rewrote 5(x + 7) as 5x + 7. What mistake was made and what is the correct expansion? 5(x + 7) \\stackrel{?}{=} 5x + 7\nA) The student forgot to multiply 7 by 5. Correct answer: 5x + 35   B) The student flipped the sign on the constant. Correct answer: 5x - 35   C) The student multiplied instead of adding. Correct answer: 6x + 12   D) The student made no mistake — both expressions are equivalent.",
      "canonical_answer": "A",
@@ -1156,7 +1156,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.3",
+   "code": "MTH1W.MIHUR.B.3",
    "name": "Combine like terms",
    "description": "Simplify linear expressions by grouping variable and constant terms accurately.",
    "difficulty_level": 9,
@@ -1174,7 +1174,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.3-diagnostic-00",
+     "key": "mth1w.mihur.b.3-diagnostic-00",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. 8x + 3 + 8x + 10",
      "canonical_answer": "16x + 13",
@@ -1191,7 +1191,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-diagnostic-01",
+     "key": "mth1w.mihur.b.3-diagnostic-01",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. 1x - 4 - 6x - 4",
      "canonical_answer": "-5x - 8",
@@ -1208,7 +1208,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-guided-02",
+     "key": "mth1w.mihur.b.3-guided-02",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. 3x + 7 + 7x + 2",
      "canonical_answer": "10x + 9",
@@ -1225,7 +1225,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-guided-03",
+     "key": "mth1w.mihur.b.3-guided-03",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. -6x - 7 - 5x + 5",
      "canonical_answer": "-11x - 2",
@@ -1242,7 +1242,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-independent-04",
+     "key": "mth1w.mihur.b.3-independent-04",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. 1x + 3 + 4x + 5",
      "canonical_answer": "5x + 8",
@@ -1259,7 +1259,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-independent-05",
+     "key": "mth1w.mihur.b.3-independent-05",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. -4x - 6 - 4x + 1",
      "canonical_answer": "-8x - 5",
@@ -1276,7 +1276,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-mastery-06",
+     "key": "mth1w.mihur.b.3-mastery-06",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. 6x + 2 + 9x + 8",
      "canonical_answer": "15x + 10",
@@ -1293,7 +1293,7 @@
      }
     },
     {
-     "key": "mth1w.b.3-mastery-07",
+     "key": "mth1w.mihur.b.3-mastery-07",
      "family": "COMBINE_LIKE_TERMS",
      "prompt": "Simplify by combining like terms. 3x - 6 - 7x - 10",
      "canonical_answer": "-4x - 16",
@@ -1312,7 +1312,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.4",
+   "code": "MTH1W.MIHUR.B.4",
    "name": "Evaluate algebraic expressions",
    "description": "Substitute positive and negative values into algebraic formulas.",
    "difficulty_level": 9,
@@ -1330,7 +1330,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.4-diagnostic-00",
+     "key": "mth1w.mihur.b.4-diagnostic-00",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = 5. -4x - 4, \\quad x = 5",
      "canonical_answer": "-24",
@@ -1347,7 +1347,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-diagnostic-01",
+     "key": "mth1w.mihur.b.4-diagnostic-01",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = 2. -2x + 9, \\quad x = 2",
      "canonical_answer": "5",
@@ -1364,7 +1364,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-guided-02",
+     "key": "mth1w.mihur.b.4-guided-02",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = 7. 6x + 3, \\quad x = 7",
      "canonical_answer": "45",
@@ -1381,7 +1381,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-guided-03",
+     "key": "mth1w.mihur.b.4-guided-03",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = 7. 3x - 4, \\quad x = 7",
      "canonical_answer": "17",
@@ -1398,7 +1398,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-independent-04",
+     "key": "mth1w.mihur.b.4-independent-04",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = 6. 6x + 9, \\quad x = 6",
      "canonical_answer": "45",
@@ -1415,7 +1415,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-independent-05",
+     "key": "mth1w.mihur.b.4-independent-05",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = -3. -2x + 6, \\quad x = -3",
      "canonical_answer": "12",
@@ -1432,7 +1432,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-mastery-06",
+     "key": "mth1w.mihur.b.4-mastery-06",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = 3. 7x - 6, \\quad x = 3",
      "canonical_answer": "15",
@@ -1449,7 +1449,7 @@
      }
     },
     {
-     "key": "mth1w.b.4-mastery-07",
+     "key": "mth1w.mihur.b.4-mastery-07",
      "family": "SIMPLIFY_EXPRESSION",
      "prompt": "Evaluate the expression when x = -1. 4x + 8, \\quad x = -1",
      "canonical_answer": "4",
@@ -1468,7 +1468,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.6",
+   "code": "MTH1W.MIHUR.B.6",
    "name": "Solve signed two-step equations (exact rational)",
    "description": "From the MTH1W pilot package: solve ax + b = c and report exact fractions when needed.",
    "difficulty_level": 9,
@@ -1486,7 +1486,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.6-diagnostic-00",
+     "key": "mth1w.mihur.b.6-diagnostic-00",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 2x - 3 = -17",
      "canonical_answer": "-7",
@@ -1503,7 +1503,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-diagnostic-01",
+     "key": "mth1w.mihur.b.6-diagnostic-01",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 3x - 10 = 2",
      "canonical_answer": "4",
@@ -1520,7 +1520,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-guided-02",
+     "key": "mth1w.mihur.b.6-guided-02",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 6x + 9 = 15",
      "canonical_answer": "1",
@@ -1537,7 +1537,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-guided-03",
+     "key": "mth1w.mihur.b.6-guided-03",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. -5x - 11 = 9",
      "canonical_answer": "-4",
@@ -1554,7 +1554,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-independent-04",
+     "key": "mth1w.mihur.b.6-independent-04",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 3x - 9 = -33",
      "canonical_answer": "-8",
@@ -1571,7 +1571,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-independent-05",
+     "key": "mth1w.mihur.b.6-independent-05",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 4x - 6 = 22",
      "canonical_answer": "7",
@@ -1588,7 +1588,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-mastery-06",
+     "key": "mth1w.mihur.b.6-mastery-06",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 4x + 7 = 31",
      "canonical_answer": "6",
@@ -1605,7 +1605,7 @@
      }
     },
     {
-     "key": "mth1w.b.6-mastery-07",
+     "key": "mth1w.mihur.b.6-mastery-07",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. Enter an exact integer or reduced fraction. 3x + 1 = -8",
      "canonical_answer": "-3",
@@ -1624,7 +1624,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.7",
+   "code": "MTH1W.MIHUR.B.7",
    "name": "Solve multi-step equations with distribution",
    "description": "Expand parentheses, collect terms, and solve for exact variable values.",
    "difficulty_level": 9,
@@ -1642,7 +1642,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.7-diagnostic-00",
+     "key": "mth1w.mihur.b.7-diagnostic-00",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. 2(x - 7) = -18",
      "canonical_answer": "-2",
@@ -1659,7 +1659,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-diagnostic-01",
+     "key": "mth1w.mihur.b.7-diagnostic-01",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. -4(x - 6) = 40",
      "canonical_answer": "-4",
@@ -1676,7 +1676,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-guided-02",
+     "key": "mth1w.mihur.b.7-guided-02",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. 2(x + 6) = 10",
      "canonical_answer": "-1",
@@ -1693,7 +1693,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-guided-03",
+     "key": "mth1w.mihur.b.7-guided-03",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. -2(x - 5) = 6",
      "canonical_answer": "2",
@@ -1710,7 +1710,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-independent-04",
+     "key": "mth1w.mihur.b.7-independent-04",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. 3(x + 4) = 21",
      "canonical_answer": "3",
@@ -1727,7 +1727,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-independent-05",
+     "key": "mth1w.mihur.b.7-independent-05",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. 4(x - 4) = -12",
      "canonical_answer": "1",
@@ -1744,7 +1744,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-mastery-06",
+     "key": "mth1w.mihur.b.7-mastery-06",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. 4(x - 3) = 4",
      "canonical_answer": "4",
@@ -1761,7 +1761,7 @@
      }
     },
     {
-     "key": "mth1w.b.7-mastery-07",
+     "key": "mth1w.mihur.b.7-mastery-07",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the equation for x. -3(x - 6) = 3",
      "canonical_answer": "5",
@@ -1780,7 +1780,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.8",
+   "code": "MTH1W.MIHUR.B.8",
    "name": "Solve equations with variables on both sides",
    "description": "Collect variable terms on one side without losing signs.",
    "difficulty_level": 9,
@@ -1798,7 +1798,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.8-diagnostic-00",
+     "key": "mth1w.mihur.b.8-diagnostic-00",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 3x + 2 = 2x - 2",
      "canonical_answer": "-4",
@@ -1815,7 +1815,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-diagnostic-01",
+     "key": "mth1w.mihur.b.8-diagnostic-01",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 7x - 8 = 3x - 12",
      "canonical_answer": "-1",
@@ -1832,7 +1832,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-guided-02",
+     "key": "mth1w.mihur.b.8-guided-02",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 5x - 9 = 2x - 18",
      "canonical_answer": "-3",
@@ -1849,7 +1849,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-guided-03",
+     "key": "mth1w.mihur.b.8-guided-03",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 4x - 3 = x + 21",
      "canonical_answer": "8",
@@ -1866,7 +1866,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-independent-04",
+     "key": "mth1w.mihur.b.8-independent-04",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 7x - 7 = 3x - 23",
      "canonical_answer": "-4",
@@ -1883,7 +1883,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-independent-05",
+     "key": "mth1w.mihur.b.8-independent-05",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 4x + 9 = 3x + 7",
      "canonical_answer": "-2",
@@ -1900,7 +1900,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-mastery-06",
+     "key": "mth1w.mihur.b.8-mastery-06",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 5x - 2 = 2x - 20",
      "canonical_answer": "-6",
@@ -1917,7 +1917,7 @@
      }
     },
     {
-     "key": "mth1w.b.8-mastery-07",
+     "key": "mth1w.mihur.b.8-mastery-07",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve for x. 6x - 5 = 5x - 4",
      "canonical_answer": "1",
@@ -1936,7 +1936,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.10",
+   "code": "MTH1W.MIHUR.B.10",
    "name": "Factor monic quadratics to find roots",
    "description": "Solve x² + bx + c = 0 by factoring and report the specified root as an exact integer.",
    "difficulty_level": 9,
@@ -1954,7 +1954,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.10-diagnostic-00",
+     "key": "mth1w.mihur.b.10-diagnostic-00",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the smaller root. x^2 - 1x - 2 = 0",
      "canonical_answer": "-1",
@@ -1971,7 +1971,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-diagnostic-01",
+     "key": "mth1w.mihur.b.10-diagnostic-01",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the larger root. x^2 + 1x - 12 = 0",
      "canonical_answer": "3",
@@ -1988,7 +1988,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-guided-02",
+     "key": "mth1w.mihur.b.10-guided-02",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the larger root. x^2 - 4x + 3 = 0",
      "canonical_answer": "3",
@@ -2005,7 +2005,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-guided-03",
+     "key": "mth1w.mihur.b.10-guided-03",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the smaller root. x^2 + 8x + 15 = 0",
      "canonical_answer": "-5",
@@ -2022,7 +2022,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-independent-04",
+     "key": "mth1w.mihur.b.10-independent-04",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the smaller root. x^2 - 1x - 2 = 0",
      "canonical_answer": "-1",
@@ -2039,7 +2039,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-independent-05",
+     "key": "mth1w.mihur.b.10-independent-05",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the smaller root. x^2 + 10x + 24 = 0",
      "canonical_answer": "-6",
@@ -2056,7 +2056,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-mastery-06",
+     "key": "mth1w.mihur.b.10-mastery-06",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the larger root. x^2 - 25 = 0",
      "canonical_answer": "5",
@@ -2073,7 +2073,7 @@
      }
     },
     {
-     "key": "mth1w.b.10-mastery-07",
+     "key": "mth1w.mihur.b.10-mastery-07",
      "family": "QUADRATIC_FUNCTION",
      "prompt": "Solve by factoring and enter the larger root. x^2 - 8x + 15 = 0",
      "canonical_answer": "5",
@@ -2092,7 +2092,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.11",
+   "code": "MTH1W.MIHUR.B.11",
    "name": "Solve linear inequalities (including sign flip)",
    "description": "Solve one- and two-step inequalities ax + b ⋚ c, flipping the inequality symbol when dividing by a negative.",
    "difficulty_level": 9,
@@ -2110,7 +2110,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.11-diagnostic-00",
+     "key": "mth1w.mihur.b.11-diagnostic-00",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. 2x < 4",
      "canonical_answer": "x < 2",
@@ -2127,7 +2127,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-diagnostic-01",
+     "key": "mth1w.mihur.b.11-diagnostic-01",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. 2x + 8 \\ge 4",
      "canonical_answer": "x >= -2",
@@ -2144,7 +2144,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-guided-02",
+     "key": "mth1w.mihur.b.11-guided-02",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. 3x + 8 < 32",
      "canonical_answer": "x < 8",
@@ -2161,7 +2161,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-guided-03",
+     "key": "mth1w.mihur.b.11-guided-03",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. -4x + 6 \\ge 38",
      "canonical_answer": "x <= -8",
@@ -2178,7 +2178,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-independent-04",
+     "key": "mth1w.mihur.b.11-independent-04",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. 3x - 4 \\ge 20",
      "canonical_answer": "x >= 8",
@@ -2195,7 +2195,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-independent-05",
+     "key": "mth1w.mihur.b.11-independent-05",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. -7x - 7 \\le -14",
      "canonical_answer": "x >= 1",
@@ -2212,7 +2212,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-mastery-06",
+     "key": "mth1w.mihur.b.11-mastery-06",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. 5x < 35",
      "canonical_answer": "x < 7",
@@ -2229,7 +2229,7 @@
      }
     },
     {
-     "key": "mth1w.b.11-mastery-07",
+     "key": "mth1w.mihur.b.11-mastery-07",
      "family": "LINEAR_INEQUALITIES",
      "prompt": "Solve the inequality for x. Type <, >, <=, or >=. -6x + 9 \\le 27",
      "canonical_answer": "x >= -3",
@@ -2248,7 +2248,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.12",
+   "code": "MTH1W.MIHUR.B.12",
    "name": "Solve 2×2 linear systems as an ordered pair (x, y)",
    "description": "Find the exact intersection point (x, y) of two linear equations with integer solutions.",
    "difficulty_level": 9,
@@ -2266,7 +2266,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.12-diagnostic-00",
+     "key": "mth1w.mihur.b.12-diagnostic-00",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = -x + 2 \\\\ y = x \\end{cases}",
      "canonical_answer": "(1, 1)",
@@ -2283,7 +2283,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-diagnostic-01",
+     "key": "mth1w.mihur.b.12-diagnostic-01",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = 2x + 7 \\\\ y = x + 4 \\end{cases}",
      "canonical_answer": "(-3, 1)",
@@ -2300,7 +2300,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-guided-02",
+     "key": "mth1w.mihur.b.12-guided-02",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = -x + 4 \\\\ y = 2x + 1 \\end{cases}",
      "canonical_answer": "(1, 3)",
@@ -2317,7 +2317,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-guided-03",
+     "key": "mth1w.mihur.b.12-guided-03",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = x + 1 \\\\ y = -x + 5 \\end{cases}",
      "canonical_answer": "(2, 3)",
@@ -2334,7 +2334,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-independent-04",
+     "key": "mth1w.mihur.b.12-independent-04",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = -x + 1 \\\\ y = 2x + 1 \\end{cases}",
      "canonical_answer": "(0, 1)",
@@ -2351,7 +2351,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-independent-05",
+     "key": "mth1w.mihur.b.12-independent-05",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = x - 1 \\\\ y = -x + 7 \\end{cases}",
      "canonical_answer": "(4, 3)",
@@ -2368,7 +2368,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-mastery-06",
+     "key": "mth1w.mihur.b.12-mastery-06",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = 2x \\\\ y = -x + 3 \\end{cases}",
      "canonical_answer": "(1, 2)",
@@ -2385,7 +2385,7 @@
      }
     },
     {
-     "key": "mth1w.b.12-mastery-07",
+     "key": "mth1w.mihur.b.12-mastery-07",
      "family": "SYSTEM_OF_EQUATIONS",
      "prompt": "Solve the system of linear equations. Enter the solution as an ordered pair (x, y). \\begin{cases} y = 3x - 4 \\\\ y = -x + 8 \\end{cases}",
      "canonical_answer": "(3, 5)",
@@ -2404,7 +2404,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.13",
+   "code": "MTH1W.MIHUR.B.13",
    "name": "Multi-part linear rate word problems",
    "description": "Model flat fee + unit rate contexts with a guided intermediate step check before solving for the final total.",
    "difficulty_level": 9,
@@ -2422,7 +2422,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.13-diagnostic-00",
+     "key": "mth1w.mihur.b.13-diagnostic-00",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $11 signup fee plus $18 per month. What is the total cost (in dollars) for 8 months?",
      "canonical_answer": "155",
@@ -2439,7 +2439,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-diagnostic-01",
+     "key": "mth1w.mihur.b.13-diagnostic-01",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $34 signup fee plus $10 per month. What is the total cost (in dollars) for 9 months?",
      "canonical_answer": "124",
@@ -2456,7 +2456,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-guided-02",
+     "key": "mth1w.mihur.b.13-guided-02",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $20 signup fee plus $6 per month. What is the total cost (in dollars) for 5 months?",
      "canonical_answer": "50",
@@ -2473,7 +2473,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-guided-03",
+     "key": "mth1w.mihur.b.13-guided-03",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $30 signup fee plus $14 per month. What is the total cost (in dollars) for 4 months?",
      "canonical_answer": "86",
@@ -2490,7 +2490,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-independent-04",
+     "key": "mth1w.mihur.b.13-independent-04",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $37 signup fee plus $6 per month. What is the total cost (in dollars) for 8 months?",
      "canonical_answer": "85",
@@ -2507,7 +2507,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-independent-05",
+     "key": "mth1w.mihur.b.13-independent-05",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $24 signup fee plus $10 per month. What is the total cost (in dollars) for 8 months?",
      "canonical_answer": "104",
@@ -2524,7 +2524,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-mastery-06",
+     "key": "mth1w.mihur.b.13-mastery-06",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A gym membership charges a one-time $21 signup fee plus $5 per month. What is the total cost (in dollars) for 4 months?",
      "canonical_answer": "41",
@@ -2541,7 +2541,7 @@
      }
     },
     {
-     "key": "mth1w.b.13-mastery-07",
+     "key": "mth1w.mihur.b.13-mastery-07",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "A tutoring pack charges a one-time $29 workbook fee plus $10 per session. What is the total cost (in dollars) for 9 sessions?",
      "canonical_answer": "119",
@@ -2560,7 +2560,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.14",
+   "code": "MTH1W.MIHUR.B.14",
    "name": "Classify polynomials & divide by a monomial",
    "description": "Identify monomial/binomial/trinomial terms and apply quotient power laws to divide polynomials by a monomial.",
    "difficulty_level": 9,
@@ -2578,7 +2578,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.14-diagnostic-00",
+     "key": "mth1w.mihur.b.14-diagnostic-00",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Classify the polynomial −11xy³z² based on its number of terms.\nA) Monomial (1 term)   B) Binomial (2 terms)   C) Trinomial (3 terms)   D) Polynomial (4+ terms)",
      "canonical_answer": "A",
@@ -2595,7 +2595,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-diagnostic-01",
+     "key": "mth1w.mihur.b.14-diagnostic-01",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Divide the monomial: (12x^8) ÷ (3x^3). \\frac{12x^{8}}{3x^{3}}\nA) 4x^11   B) 9x^5   C) -4x^5   D) 4x^5",
      "canonical_answer": "D",
@@ -2612,7 +2612,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-guided-02",
+     "key": "mth1w.mihur.b.14-guided-02",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Classify the polynomial −p²q + 5pq³ based on its number of terms.\nA) Monomial (1 term)   B) Binomial (2 terms)   C) Trinomial (3 terms)   D) Polynomial (4+ terms)",
      "canonical_answer": "B",
@@ -2629,7 +2629,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-guided-03",
+     "key": "mth1w.mihur.b.14-guided-03",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Divide the monomial: (-8x^4) ÷ (4x^1). \\frac{-8x^{4}}{4x^{1}}\nA) -2x^3   B) -2x^5   C) -12x^3   D) 2x^3",
      "canonical_answer": "A",
@@ -2646,7 +2646,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-independent-04",
+     "key": "mth1w.mihur.b.14-independent-04",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Classify the polynomial −11xy³z² based on its number of terms.\nA) Monomial (1 term)   B) Binomial (2 terms)   C) Trinomial (3 terms)   D) Polynomial (4+ terms)",
      "canonical_answer": "A",
@@ -2663,7 +2663,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-independent-05",
+     "key": "mth1w.mihur.b.14-independent-05",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Divide the monomial: (2x^5) ÷ (2x^4). \\frac{2x^{5}}{2x^{4}}\nA) -1x^1   B) x^1   C) x^9   D) 0x^1",
      "canonical_answer": "B",
@@ -2680,7 +2680,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-mastery-06",
+     "key": "mth1w.mihur.b.14-mastery-06",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Classify the polynomial 5d² + 2 based on its number of terms.\nA) Monomial (1 term)   B) Binomial (2 terms)   C) Trinomial (3 terms)   D) Polynomial (4+ terms)",
      "canonical_answer": "B",
@@ -2697,7 +2697,7 @@
      }
     },
     {
-     "key": "mth1w.b.14-mastery-07",
+     "key": "mth1w.mihur.b.14-mastery-07",
      "family": "POLYNOMIAL_ADD_SUBTRACT",
      "prompt": "Divide the monomial: (-18x^8) ÷ (6x^6). \\frac{-18x^{8}}{6x^{6}}\nA) 3x^2   B) -3x^2   C) -3x^14   D) -24x^2",
      "canonical_answer": "B",
@@ -2716,7 +2716,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.15",
+   "code": "MTH1W.MIHUR.B.15",
    "name": "Linear relations: graph & table to equation",
    "description": "Determine rate of change m and initial value b from a table or graph, then extrapolate or solve for the input.",
    "difficulty_level": 9,
@@ -2734,7 +2734,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.15-diagnostic-00",
+     "key": "mth1w.mihur.b.15-diagnostic-00",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 24.\nx | y\n0 | 2\n1 | 5\n2 | 8\n3 | 11",
      "canonical_answer": "74",
@@ -2751,7 +2751,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-diagnostic-01",
+     "key": "mth1w.mihur.b.15-diagnostic-01",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 12.\nx | y\n0 | 40\n1 | 44\n2 | 48\n3 | 52",
      "canonical_answer": "88",
@@ -2768,7 +2768,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-guided-02",
+     "key": "mth1w.mihur.b.15-guided-02",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 12.\nx | y\n0 | 3\n1 | 5\n2 | 7\n3 | 9",
      "canonical_answer": "27",
@@ -2785,7 +2785,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-guided-03",
+     "key": "mth1w.mihur.b.15-guided-03",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 16.\nx | y\n0 | 0\n1 | -2\n2 | -4\n3 | -6",
      "canonical_answer": "-32",
@@ -2802,7 +2802,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-independent-04",
+     "key": "mth1w.mihur.b.15-independent-04",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 18.\nx | y\n0 | 6\n1 | 11\n2 | 16\n3 | 21",
      "canonical_answer": "96",
@@ -2819,7 +2819,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-independent-05",
+     "key": "mth1w.mihur.b.15-independent-05",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 15.\nx | y\n0 | 10\n1 | 25\n2 | 40\n3 | 55",
      "canonical_answer": "235",
@@ -2836,7 +2836,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-mastery-06",
+     "key": "mth1w.mihur.b.15-mastery-06",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 17.\nx | y\n0 | 5\n1 | 9\n2 | 13\n3 | 17",
      "canonical_answer": "73",
@@ -2853,7 +2853,7 @@
      }
     },
     {
-     "key": "mth1w.b.15-mastery-07",
+     "key": "mth1w.mihur.b.15-mastery-07",
      "family": "LINEAR_GRAPH",
      "prompt": "A linear relation is shown in the table of values. Write its equation y = mx + b and determine y when x = 24.\nx | y\n0 | 0\n1 | 15\n2 | 30\n3 | 45",
      "canonical_answer": "360",
@@ -2872,7 +2872,7 @@
    ]
   },
   {
-   "code": "MTH1W.B.16",
+   "code": "MTH1W.MIHUR.B.16",
    "name": "Coding & pseudocode tracing (EQAO)",
    "description": "Trace variables, conditionals, discount expressions, and point-above-line checks in Ontario MTH1W pseudocode.",
    "difficulty_level": 9,
@@ -2890,7 +2890,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.b.16-diagnostic-00",
+     "key": "mth1w.mihur.b.16-diagnostic-00",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "What is the output value of variableA if the user enters 4 for variableB and 4 for variableC? Program:\nvariableB = 0\nvariableC = 0\noutput \"Enter variable B.\"\nstore input as variableB\noutput \"Enter variable C.\"\nstore input as variableC\nvariableA = ((5 * variableC) - variableB) / 4\noutput \"The value of variable A is \", variableA\nA) 8   B) 4   C) 16   D) 6",
      "canonical_answer": "B",
@@ -2907,7 +2907,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-diagnostic-01",
+     "key": "mth1w.mihur.b.16-diagnostic-01",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "If a user inputs 24 as the width and the output is 64 cm, what length was entered? Program:\noutput \"Enter the width in cm.\"\nstore input as width\noutput \"Enter the length in cm.\"\nstore input as length\nperimeter = 2 * width + 2 * length\noutput perimeter, \" cm\"\nA) 16   B) 40   C) 112   D) 8",
      "canonical_answer": "D",
@@ -2924,7 +2924,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-guided-02",
+     "key": "mth1w.mihur.b.16-guided-02",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "Which line of pseudocode correctly calculates the sale subtotal BEFORE tax? Program:\n// itemPrice = initial price of the item\n// percentDiscount = discount in percent\n// Calculate subtotal before taxes:\nsubtotal = ???\nA) subtotal = itemPrice * (percentDiscount / 100)   B) subtotal = itemPrice - (percentDiscount / 100)   C) subtotal = itemPrice + (itemPrice * percentDiscount / 100)   D) subtotal = itemPrice - (itemPrice * percentDiscount / 100)",
      "canonical_answer": "D",
@@ -2941,7 +2941,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-guided-03",
+     "key": "mth1w.mihur.b.16-guided-03",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "Which line of pseudocode correctly calculates the sale subtotal BEFORE tax? Program:\n// itemPrice = initial price of the item\n// percentDiscount = discount in percent\n// Calculate subtotal before taxes:\nsubtotal = ???\nA) subtotal = itemPrice * (percentDiscount / 100)   B) subtotal = itemPrice - (percentDiscount / 100)   C) subtotal = itemPrice + (itemPrice * percentDiscount / 100)   D) subtotal = itemPrice - (itemPrice * percentDiscount / 100)",
      "canonical_answer": "D",
@@ -2958,7 +2958,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-independent-04",
+     "key": "mth1w.mihur.b.16-independent-04",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "The user enters xInput = 5 and yInput = -1. What does this pseudocode output? Program:\nrateOfChange = -2\ninitialValue = 12\nyValue = rateOfChange * xInput + initialValue\nif yInput > yValue\n    output \"The point is above the line.\"\nelse\n    output \"The point is not above the line.\"\nA) The point is above the line.   B) The point is not above the line.   C) yValue = 2   D) Error: division by zero",
      "canonical_answer": "B",
@@ -2975,7 +2975,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-independent-05",
+     "key": "mth1w.mihur.b.16-independent-05",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "The user enters xInput = 3 and yInput = 12. What does this pseudocode output? Program:\nrateOfChange = 1\ninitialValue = 9\nyValue = rateOfChange * xInput + initialValue\nif yInput > yValue\n    output \"The point is above the line.\"\nelse\n    output \"The point is not above the line.\"\nA) The point is above the line.   B) The point is not above the line.   C) yValue = 12   D) Error: division by zero",
      "canonical_answer": "B",
@@ -2992,7 +2992,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-mastery-06",
+     "key": "mth1w.mihur.b.16-mastery-06",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "The user enters xInput = 1 and yInput = 12. What does this pseudocode output? Program:\nrateOfChange = -1\ninitialValue = 9\nyValue = rateOfChange * xInput + initialValue\nif yInput > yValue\n    output \"The point is above the line.\"\nelse\n    output \"The point is not above the line.\"\nA) The point is above the line.   B) The point is not above the line.   C) yValue = 8   D) Error: division by zero",
      "canonical_answer": "A",
@@ -3009,7 +3009,7 @@
      }
     },
     {
-     "key": "mth1w.b.16-mastery-07",
+     "key": "mth1w.mihur.b.16-mastery-07",
      "family": "ALGEBRA_WORD_PROBLEM",
      "prompt": "What is the output value of variableA if the user enters 6 for variableB and 4 for variableC? Program:\nvariableB = 0\nvariableC = 0\noutput \"Enter variable B.\"\nstore input as variableB\noutput \"Enter variable C.\"\nstore input as variableC\nvariableA = ((3 * variableC) - variableB) / 2\noutput \"The value of variable A is \", variableA\nA) 7   B) 6   C) 9   D) 3",
      "canonical_answer": "D",
@@ -3028,7 +3028,7 @@
    ]
   },
   {
-   "code": "MTH1W.C.1",
+   "code": "MTH1W.MIHUR.C.1",
    "name": "Evaluate a linear function f(x)",
    "description": "Compute function outputs accurately from linear rules written in function notation.",
    "difficulty_level": 9,
@@ -3046,7 +3046,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.c.1-diagnostic-00",
+     "key": "mth1w.mihur.c.1-diagnostic-00",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(5). f(x) = -3x + 3",
      "canonical_answer": "-12",
@@ -3063,7 +3063,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-diagnostic-01",
+     "key": "mth1w.mihur.c.1-diagnostic-01",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(-5). f(x) = -4x - 2",
      "canonical_answer": "18",
@@ -3080,7 +3080,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-guided-02",
+     "key": "mth1w.mihur.c.1-guided-02",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(3). f(x) = -6x + 5",
      "canonical_answer": "-13",
@@ -3097,7 +3097,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-guided-03",
+     "key": "mth1w.mihur.c.1-guided-03",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(-5). f(x) = 7x - 6",
      "canonical_answer": "-41",
@@ -3114,7 +3114,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-independent-04",
+     "key": "mth1w.mihur.c.1-independent-04",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(4). f(x) = 5x - 7",
      "canonical_answer": "13",
@@ -3131,7 +3131,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-independent-05",
+     "key": "mth1w.mihur.c.1-independent-05",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(-4). f(x) = -4x - 5",
      "canonical_answer": "11",
@@ -3148,7 +3148,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-mastery-06",
+     "key": "mth1w.mihur.c.1-mastery-06",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(1). f(x) = -3x + 10",
      "canonical_answer": "7",
@@ -3165,7 +3165,7 @@
      }
     },
     {
-     "key": "mth1w.c.1-mastery-07",
+     "key": "mth1w.mihur.c.1-mastery-07",
      "family": "LINEAR_FUNCTION",
      "prompt": "Given the function below, find f(-4). f(x) = -3x - 1",
      "canonical_answer": "11",
@@ -3184,7 +3184,7 @@
    ]
   },
   {
-   "code": "MTH1W.C.2",
+   "code": "MTH1W.MIHUR.C.2",
    "name": "Find slope from a table of values",
    "description": "Calculate constant rate of change (rise over run) from ordered pairs in a table.",
    "difficulty_level": 9,
@@ -3202,7 +3202,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.c.2-diagnostic-00",
+     "key": "mth1w.mihur.c.2-diagnostic-00",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n0 | -3\n4 | 0\n8 | 3\n12 | 6",
      "canonical_answer": "3/4",
@@ -3219,7 +3219,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-diagnostic-01",
+     "key": "mth1w.mihur.c.2-diagnostic-01",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n-3 | 1\n1 | -5\n5 | -11\n9 | -17",
      "canonical_answer": "-3/2",
@@ -3236,7 +3236,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-guided-02",
+     "key": "mth1w.mihur.c.2-guided-02",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n-1 | 3\n3 | 5\n7 | 7\n11 | 9",
      "canonical_answer": "1/2",
@@ -3253,7 +3253,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-guided-03",
+     "key": "mth1w.mihur.c.2-guided-03",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n-1 | 6\n2 | 7\n5 | 8\n8 | 9",
      "canonical_answer": "1/3",
@@ -3270,7 +3270,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-independent-04",
+     "key": "mth1w.mihur.c.2-independent-04",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n2 | 3\n3 | 6\n4 | 9\n5 | 12",
      "canonical_answer": "3",
@@ -3287,7 +3287,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-independent-05",
+     "key": "mth1w.mihur.c.2-independent-05",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n-2 | -1\n-1 | -4\n0 | -7\n1 | -10",
      "canonical_answer": "-3",
@@ -3304,7 +3304,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-mastery-06",
+     "key": "mth1w.mihur.c.2-mastery-06",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n-2 | -3\n1 | 0\n4 | 3\n7 | 6",
      "canonical_answer": "1",
@@ -3321,7 +3321,7 @@
      }
     },
     {
-     "key": "mth1w.c.2-mastery-07",
+     "key": "mth1w.mihur.c.2-mastery-07",
      "family": "LINEAR_FUNCTION",
      "prompt": "Find the slope (rate of change) of the linear relationship shown in the table.\nx | y\n-1 | 3\n1 | 1\n3 | -1\n5 | -3",
      "canonical_answer": "-1",
@@ -3340,7 +3340,7 @@
    ]
   },
   {
-   "code": "MTH1W.D.1",
+   "code": "MTH1W.MIHUR.D.1",
    "name": "Solve proportions using equivalent ratios",
    "description": "Find missing values in proportional relationships with exact integer or fractional answers.",
    "difficulty_level": 9,
@@ -3358,7 +3358,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.d.1-diagnostic-00",
+     "key": "mth1w.mihur.d.1-diagnostic-00",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{3}{8} = \\frac{6}{x}",
      "canonical_answer": "16",
@@ -3375,7 +3375,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-diagnostic-01",
+     "key": "mth1w.mihur.d.1-diagnostic-01",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{4}{5} = \\frac{16}{x}",
      "canonical_answer": "20",
@@ -3392,7 +3392,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-guided-02",
+     "key": "mth1w.mihur.d.1-guided-02",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{2}{7} = \\frac{6}{x}",
      "canonical_answer": "21",
@@ -3409,7 +3409,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-guided-03",
+     "key": "mth1w.mihur.d.1-guided-03",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{4}{3} = \\frac{12}{x}",
      "canonical_answer": "9",
@@ -3426,7 +3426,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-independent-04",
+     "key": "mth1w.mihur.d.1-independent-04",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{4}{4} = \\frac{16}{x}",
      "canonical_answer": "16",
@@ -3443,7 +3443,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-independent-05",
+     "key": "mth1w.mihur.d.1-independent-05",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{3}{6} = \\frac{12}{x}",
      "canonical_answer": "24",
@@ -3460,7 +3460,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-mastery-06",
+     "key": "mth1w.mihur.d.1-mastery-06",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{3}{5} = \\frac{12}{x}",
      "canonical_answer": "20",
@@ -3477,7 +3477,7 @@
      }
     },
     {
-     "key": "mth1w.d.1-mastery-07",
+     "key": "mth1w.mihur.d.1-mastery-07",
      "family": "SOLVE_EQUATION",
      "prompt": "Solve the proportion for x. \\frac{5}{6} = \\frac{15}{x}",
      "canonical_answer": "18",
@@ -3496,7 +3496,7 @@
    ]
   },
   {
-   "code": "MTH1W.D.2",
+   "code": "MTH1W.MIHUR.D.2",
    "name": "Calculate percent increase and decrease",
    "description": "Bar-model supported discounts, markups, and relative change calculations.",
    "difficulty_level": 9,
@@ -3514,7 +3514,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.d.2-diagnostic-00",
+     "key": "mth1w.mihur.d.2-diagnostic-00",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 100 increases by 25%. What is the new value?",
      "canonical_answer": "125",
@@ -3531,7 +3531,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-diagnostic-01",
+     "key": "mth1w.mihur.d.2-diagnostic-01",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A price of $100 is discounted by 10%. What is the sale price?",
      "canonical_answer": "90",
@@ -3548,7 +3548,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-guided-02",
+     "key": "mth1w.mihur.d.2-guided-02",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 60 increases by 10%. What is the new value?",
      "canonical_answer": "66",
@@ -3565,7 +3565,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-guided-03",
+     "key": "mth1w.mihur.d.2-guided-03",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 100 increases by 40%. What is the new value?",
      "canonical_answer": "140",
@@ -3582,7 +3582,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-independent-04",
+     "key": "mth1w.mihur.d.2-independent-04",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 80 increases by 30%. What is the new value?",
      "canonical_answer": "104",
@@ -3599,7 +3599,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-independent-05",
+     "key": "mth1w.mihur.d.2-independent-05",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 200 increases by 15%. What is the new value?",
      "canonical_answer": "230",
@@ -3616,7 +3616,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-mastery-06",
+     "key": "mth1w.mihur.d.2-mastery-06",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 50 increases by 40%. What is the new value?",
      "canonical_answer": "70",
@@ -3633,7 +3633,7 @@
      }
     },
     {
-     "key": "mth1w.d.2-mastery-07",
+     "key": "mth1w.mihur.d.2-mastery-07",
      "family": "DECIMAL_OPERATIONS",
      "prompt": "A value of 40 increases by 10%. What is the new value?",
      "canonical_answer": "44",
@@ -3652,7 +3652,7 @@
    ]
   },
   {
-   "code": "MTH1W.D.4",
+   "code": "MTH1W.MIHUR.D.4",
    "name": "Metric & imperial unit conversions (proportions)",
    "description": "Convert m↔ft, gal↔L, kg↔lb, mi↔km, and fl oz↔mL using cross-multiplication proportions from a reference chart.",
    "difficulty_level": 9,
@@ -3670,7 +3670,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.d.4-diagnostic-00",
+     "key": "mth1w.mihur.d.4-diagnostic-00",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 fl oz = 29.574 mL), convert 4 fl oz to mL. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 fl oz = 29.574 mL | 29.574 mL / 1 fl oz",
      "canonical_answer": "118.3",
@@ -3687,7 +3687,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-diagnostic-01",
+     "key": "mth1w.mihur.d.4-diagnostic-01",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 ft = 0.3048 m), convert 10 ft to m. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 ft = 0.3048 m | 0.3048 m / 1 ft",
      "canonical_answer": "3.1",
@@ -3704,7 +3704,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-guided-02",
+     "key": "mth1w.mihur.d.4-guided-02",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 fl oz = 29.574 mL), convert 20 fl oz to mL. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 fl oz = 29.574 mL | 29.574 mL / 1 fl oz",
      "canonical_answer": "591.5",
@@ -3721,7 +3721,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-guided-03",
+     "key": "mth1w.mihur.d.4-guided-03",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 fl oz = 29.574 mL), convert 10 fl oz to mL. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 fl oz = 29.574 mL | 29.574 mL / 1 fl oz",
      "canonical_answer": "295.7",
@@ -3738,7 +3738,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-independent-04",
+     "key": "mth1w.mihur.d.4-independent-04",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 fl oz = 29.574 mL), convert 16 fl oz to mL. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 fl oz = 29.574 mL | 29.574 mL / 1 fl oz",
      "canonical_answer": "473.2",
@@ -3755,7 +3755,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-independent-05",
+     "key": "mth1w.mihur.d.4-independent-05",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 fl oz = 29.574 mL), convert 8 fl oz to mL. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 fl oz = 29.574 mL | 29.574 mL / 1 fl oz",
      "canonical_answer": "236.6",
@@ -3772,7 +3772,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-mastery-06",
+     "key": "mth1w.mihur.d.4-mastery-06",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 mi = 1.609 km), convert 10 mi to km. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 mi = 1.609 km | 1.609 km / 1 mi",
      "canonical_answer": "16.1",
@@ -3789,7 +3789,7 @@
      }
     },
     {
-     "key": "mth1w.d.4-mastery-07",
+     "key": "mth1w.mihur.d.4-mastery-07",
      "family": "MEASUREMENT_CONVERSION",
      "prompt": "Using the conversion chart (1 ft = 0.3048 m), convert 20 ft to m. Round to the nearest tenth.\nConversion Fact | Ratio Form\n1 ft = 0.3048 m | 0.3048 m / 1 ft",
      "canonical_answer": "6.1",
@@ -3808,7 +3808,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.4",
+   "code": "MTH1W.MIHUR.G.4",
    "name": "Circle circumference and area (in terms of π)",
    "description": "Randomized rotated radius/diameter line; enter the exact coefficient of π.",
    "difficulty_level": 9,
@@ -3826,7 +3826,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.4-diagnostic-00",
+     "key": "mth1w.mihur.g.4-diagnostic-00",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact area of the circle in terms of π (enter only the coefficient of π, e.g. for 25π enter 25). The circle has radius 5 in.",
      "canonical_answer": "25",
@@ -3843,7 +3843,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-diagnostic-01",
+     "key": "mth1w.mihur.g.4-diagnostic-01",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact circumference of the circle in terms of π (enter only the coefficient of π, e.g. for 10π enter 10). The circle has diameter 6 m.",
      "canonical_answer": "6",
@@ -3860,7 +3860,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-guided-02",
+     "key": "mth1w.mihur.g.4-guided-02",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact circumference of the circle in terms of π (enter only the coefficient of π, e.g. for 10π enter 10). The circle has radius 3 in.",
      "canonical_answer": "6",
@@ -3877,7 +3877,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-guided-03",
+     "key": "mth1w.mihur.g.4-guided-03",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact circumference of the circle in terms of π (enter only the coefficient of π, e.g. for 10π enter 10). The circle has diameter 8 cm.",
      "canonical_answer": "8",
@@ -3894,7 +3894,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-independent-04",
+     "key": "mth1w.mihur.g.4-independent-04",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact circumference of the circle in terms of π (enter only the coefficient of π, e.g. for 10π enter 10). The circle has radius 6 in.",
      "canonical_answer": "12",
@@ -3911,7 +3911,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-independent-05",
+     "key": "mth1w.mihur.g.4-independent-05",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact area of the circle in terms of π (enter only the coefficient of π, e.g. for 25π enter 25). The circle has diameter 14 in.",
      "canonical_answer": "49",
@@ -3928,7 +3928,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-mastery-06",
+     "key": "mth1w.mihur.g.4-mastery-06",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact area of the circle in terms of π (enter only the coefficient of π, e.g. for 25π enter 25). The circle has radius 6 in.",
      "canonical_answer": "36",
@@ -3945,7 +3945,7 @@
      }
     },
     {
-     "key": "mth1w.g.4-mastery-07",
+     "key": "mth1w.mihur.g.4-mastery-07",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the exact circumference of the circle in terms of π (enter only the coefficient of π, e.g. for 10π enter 10). The circle has radius 6 cm.",
      "canonical_answer": "12",
@@ -3964,7 +3964,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.5",
+   "code": "MTH1W.MIHUR.G.5",
    "name": "Complementary, supplementary, and vertical angles",
    "description": "Dynamic angle-pair diagrams with color-coded known and unknown arcs.",
    "difficulty_level": 9,
@@ -3982,7 +3982,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.5-diagnostic-00",
+     "key": "mth1w.mihur.g.5-diagnostic-00",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the supplementary angle relationship. The two angles are supplementary; one angle measures 89°.",
      "canonical_answer": "91",
@@ -3999,7 +3999,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-diagnostic-01",
+     "key": "mth1w.mihur.g.5-diagnostic-01",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the vertical angle relationship. The two angles are vertical; one angle measures 49°.",
      "canonical_answer": "49",
@@ -4016,7 +4016,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-guided-02",
+     "key": "mth1w.mihur.g.5-guided-02",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the supplementary angle relationship. The two angles are supplementary; one angle measures 62°.",
      "canonical_answer": "118",
@@ -4033,7 +4033,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-guided-03",
+     "key": "mth1w.mihur.g.5-guided-03",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the supplementary angle relationship. The two angles are supplementary; one angle measures 81°.",
      "canonical_answer": "99",
@@ -4050,7 +4050,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-independent-04",
+     "key": "mth1w.mihur.g.5-independent-04",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the vertical angle relationship. The two angles are vertical; one angle measures 35°.",
      "canonical_answer": "35",
@@ -4067,7 +4067,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-independent-05",
+     "key": "mth1w.mihur.g.5-independent-05",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the complementary angle relationship. The two angles are complementary; one angle measures 23°.",
      "canonical_answer": "67",
@@ -4084,7 +4084,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-mastery-06",
+     "key": "mth1w.mihur.g.5-mastery-06",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the complementary angle relationship. The two angles are complementary; one angle measures 25°.",
      "canonical_answer": "65",
@@ -4101,7 +4101,7 @@
      }
     },
     {
-     "key": "mth1w.g.5-mastery-07",
+     "key": "mth1w.mihur.g.5-mastery-07",
      "family": "ANGLE_MEASUREMENT",
      "prompt": "Find the measure of angle x (in degrees) using the complementary angle relationship. The two angles are complementary; one angle measures 55°.",
      "canonical_answer": "35",
@@ -4120,7 +4120,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.6",
+   "code": "MTH1W.MIHUR.G.6",
    "name": "Parallel lines cut by a transversal",
    "description": "Parametrized corresponding, alternate interior, and same-side interior angle diagrams.",
    "difficulty_level": 9,
@@ -4138,7 +4138,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.6-diagnostic-00",
+     "key": "mth1w.mihur.g.6-diagnostic-00",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 60°; the marked angle and the given angle are same-side interior angles.",
      "canonical_answer": "120",
@@ -4155,7 +4155,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-diagnostic-01",
+     "key": "mth1w.mihur.g.6-diagnostic-01",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 100°; the marked angle and the given angle are corresponding angles.",
      "canonical_answer": "100",
@@ -4172,7 +4172,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-guided-02",
+     "key": "mth1w.mihur.g.6-guided-02",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 78°; the marked angle and the given angle are alternate interior angles.",
      "canonical_answer": "78",
@@ -4189,7 +4189,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-guided-03",
+     "key": "mth1w.mihur.g.6-guided-03",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 98°; the marked angle and the given angle are corresponding angles.",
      "canonical_answer": "98",
@@ -4206,7 +4206,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-independent-04",
+     "key": "mth1w.mihur.g.6-independent-04",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 56°; the marked angle and the given angle are alternate interior angles.",
      "canonical_answer": "56",
@@ -4223,7 +4223,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-independent-05",
+     "key": "mth1w.mihur.g.6-independent-05",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 118°; the marked angle and the given angle are same-side interior angles.",
      "canonical_answer": "62",
@@ -4240,7 +4240,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-mastery-06",
+     "key": "mth1w.mihur.g.6-mastery-06",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 59°; the marked angle and the given angle are corresponding angles.",
      "canonical_answer": "59",
@@ -4257,7 +4257,7 @@
      }
     },
     {
-     "key": "mth1w.g.6-mastery-07",
+     "key": "mth1w.mihur.g.6-mastery-07",
      "family": "LINES_PARALLEL_PERPENDICULAR",
      "prompt": "Lines ℓ₁ and ℓ₂ are parallel (ℓ₁ ∥ ℓ₂). Find the measure of angle x (in degrees). The given angle measures 105°; the marked angle and the given angle are corresponding angles.",
      "canonical_answer": "105",
@@ -4276,7 +4276,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.7",
+   "code": "MTH1W.MIHUR.G.7",
    "name": "Pythagorean theorem (random orientation & vertices)",
    "description": "Find the hypotenuse or missing leg using exact scaled Pythagorean triples across flipped orientations.",
    "difficulty_level": 9,
@@ -4294,7 +4294,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.7-diagnostic-00",
+     "key": "mth1w.mihur.g.7-diagnostic-00",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the hypotenuse x in right triangle ABC. Right triangle with leg a = 3, leg b = 4, hypotenuse c = x.",
      "canonical_answer": "5",
@@ -4311,7 +4311,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-diagnostic-01",
+     "key": "mth1w.mihur.g.7-diagnostic-01",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the hypotenuse x in right triangle ABC. Right triangle with leg a = 16, leg b = 30, hypotenuse c = x.",
      "canonical_answer": "34",
@@ -4328,7 +4328,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-guided-02",
+     "key": "mth1w.mihur.g.7-guided-02",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the hypotenuse x in right triangle KLM. Right triangle with leg a = 7, leg b = 24, hypotenuse c = x.",
      "canonical_answer": "25",
@@ -4345,7 +4345,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-guided-03",
+     "key": "mth1w.mihur.g.7-guided-03",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the missing leg x in right triangle PQR. Right triangle with leg a = 5, leg b = x, hypotenuse c = 13.",
      "canonical_answer": "12",
@@ -4362,7 +4362,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-independent-04",
+     "key": "mth1w.mihur.g.7-independent-04",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the hypotenuse x in right triangle KLM. Right triangle with leg a = 3, leg b = 4, hypotenuse c = x.",
      "canonical_answer": "5",
@@ -4379,7 +4379,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-independent-05",
+     "key": "mth1w.mihur.g.7-independent-05",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the missing leg x in right triangle PQR. Right triangle with leg a = 14, leg b = x, hypotenuse c = 50.",
      "canonical_answer": "48",
@@ -4396,7 +4396,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-mastery-06",
+     "key": "mth1w.mihur.g.7-mastery-06",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the hypotenuse x in right triangle KLM. Right triangle with leg a = 3, leg b = 4, hypotenuse c = x.",
      "canonical_answer": "5",
@@ -4413,7 +4413,7 @@
      }
     },
     {
-     "key": "mth1w.g.7-mastery-07",
+     "key": "mth1w.mihur.g.7-mastery-07",
      "family": "PYTHAGOREAN",
      "prompt": "Find the length of the hypotenuse x in right triangle DEF. Right triangle with leg a = 8, leg b = 15, hypotenuse c = x.",
      "canonical_answer": "17",
@@ -4432,7 +4432,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.9",
+   "code": "MTH1W.MIHUR.G.9",
    "name": "Distance between two points on a coordinate plane",
    "description": "Cartesian grid with plotted labeled points and dashed rise/run right triangle guide.",
    "difficulty_level": 9,
@@ -4450,7 +4450,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.9-diagnostic-00",
+     "key": "mth1w.mihur.g.9-diagnostic-00",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(1, -5) and B(-5, 3) on the coordinate plane.",
      "canonical_answer": "10",
@@ -4467,7 +4467,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-diagnostic-01",
+     "key": "mth1w.mihur.g.9-diagnostic-01",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(4, 2) and B(0, -1) on the coordinate plane.",
      "canonical_answer": "5",
@@ -4484,7 +4484,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-guided-02",
+     "key": "mth1w.mihur.g.9-guided-02",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(5, 4) and B(-3, -2) on the coordinate plane.",
      "canonical_answer": "10",
@@ -4501,7 +4501,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-guided-03",
+     "key": "mth1w.mihur.g.9-guided-03",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(-5, 4) and B(1, -4) on the coordinate plane.",
      "canonical_answer": "10",
@@ -4518,7 +4518,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-independent-04",
+     "key": "mth1w.mihur.g.9-independent-04",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(-4, -4) and B(2, 4) on the coordinate plane.",
      "canonical_answer": "10",
@@ -4535,7 +4535,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-independent-05",
+     "key": "mth1w.mihur.g.9-independent-05",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(2, 5) and B(-4, -3) on the coordinate plane.",
      "canonical_answer": "10",
@@ -4552,7 +4552,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-mastery-06",
+     "key": "mth1w.mihur.g.9-mastery-06",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(1, 1) and B(5, 4) on the coordinate plane.",
      "canonical_answer": "5",
@@ -4569,7 +4569,7 @@
      }
     },
     {
-     "key": "mth1w.g.9-mastery-07",
+     "key": "mth1w.mihur.g.9-mastery-07",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the exact distance between points A(-4, -1) and B(4, 5) on the coordinate plane.",
      "canonical_answer": "10",
@@ -4588,7 +4588,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.10",
+   "code": "MTH1W.MIHUR.G.10",
    "name": "Similar triangles and scale factor",
    "description": "Side-by-side scaled ΔABC ~ ΔDEF diagrams with randomized dimensions and exact proportional answers.",
    "difficulty_level": 9,
@@ -4606,7 +4606,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.10-diagnostic-00",
+     "key": "mth1w.mihur.g.10-diagnostic-00",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 7 and 9; the side in ΔDEF corresponding to the 7-unit side measures 14.",
      "canonical_answer": "18",
@@ -4623,7 +4623,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-diagnostic-01",
+     "key": "mth1w.mihur.g.10-diagnostic-01",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 7 and 11; the side in ΔDEF corresponding to the 7-unit side measures 14.",
      "canonical_answer": "22",
@@ -4640,7 +4640,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-guided-02",
+     "key": "mth1w.mihur.g.10-guided-02",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 6 and 8; the side in ΔDEF corresponding to the 6-unit side measures 12.",
      "canonical_answer": "16",
@@ -4657,7 +4657,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-guided-03",
+     "key": "mth1w.mihur.g.10-guided-03",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 7 and 9; the side in ΔDEF corresponding to the 7-unit side measures 14.",
      "canonical_answer": "18",
@@ -4674,7 +4674,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-independent-04",
+     "key": "mth1w.mihur.g.10-independent-04",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 6 and 8; the side in ΔDEF corresponding to the 6-unit side measures 24.",
      "canonical_answer": "32",
@@ -4691,7 +4691,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-independent-05",
+     "key": "mth1w.mihur.g.10-independent-05",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 5 and 9; the side in ΔDEF corresponding to the 5-unit side measures 15.",
      "canonical_answer": "27",
@@ -4708,7 +4708,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-mastery-06",
+     "key": "mth1w.mihur.g.10-mastery-06",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 6 and 10; the side in ΔDEF corresponding to the 6-unit side measures 24.",
      "canonical_answer": "40",
@@ -4725,7 +4725,7 @@
      }
     },
     {
-     "key": "mth1w.g.10-mastery-07",
+     "key": "mth1w.mihur.g.10-mastery-07",
      "family": "SIMILARITY",
      "prompt": "Triangles ΔABC and ΔDEF are similar (ΔABC ~ ΔDEF). Find the length of side x. In ΔABC two sides measure 6 and 9; the side in ΔDEF corresponding to the 6-unit side measures 24.",
      "canonical_answer": "36",
@@ -4744,7 +4744,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.12",
+   "code": "MTH1W.MIHUR.G.12",
    "name": "Exterior angle theorem of a triangle",
    "description": "Dynamic triangle with extended base ray and randomized remote interior angles.",
    "difficulty_level": 9,
@@ -4762,7 +4762,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.12-diagnostic-00",
+     "key": "mth1w.mihur.g.12-diagnostic-00",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 33° and 62°.",
      "canonical_answer": "95",
@@ -4779,7 +4779,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-diagnostic-01",
+     "key": "mth1w.mihur.g.12-diagnostic-01",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 70° and 82°.",
      "canonical_answer": "152",
@@ -4796,7 +4796,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-guided-02",
+     "key": "mth1w.mihur.g.12-guided-02",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 75° and 70°.",
      "canonical_answer": "145",
@@ -4813,7 +4813,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-guided-03",
+     "key": "mth1w.mihur.g.12-guided-03",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 31° and 79°.",
      "canonical_answer": "110",
@@ -4830,7 +4830,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-independent-04",
+     "key": "mth1w.mihur.g.12-independent-04",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 32° and 40°.",
      "canonical_answer": "72",
@@ -4847,7 +4847,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-independent-05",
+     "key": "mth1w.mihur.g.12-independent-05",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 41° and 36°.",
      "canonical_answer": "77",
@@ -4864,7 +4864,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-mastery-06",
+     "key": "mth1w.mihur.g.12-mastery-06",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 53° and 65°.",
      "canonical_answer": "118",
@@ -4881,7 +4881,7 @@
      }
     },
     {
-     "key": "mth1w.g.12-mastery-07",
+     "key": "mth1w.mihur.g.12-mastery-07",
      "family": "GEOMETRY_2D",
      "prompt": "Use the Exterior Angle Theorem to find the measure of angle x (in degrees). The two remote interior angles measure 40° and 59°.",
      "canonical_answer": "99",
@@ -4900,7 +4900,7 @@
    ]
   },
   {
-   "code": "MTH1W.E.1",
+   "code": "MTH1W.MIHUR.E.1",
    "name": "Find missing interior angles in triangles",
    "description": "Use the 180° interior angle sum theorem with randomized acute and obtuse triangles.",
    "difficulty_level": 9,
@@ -4918,7 +4918,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.e.1-diagnostic-00",
+     "key": "mth1w.mihur.e.1-diagnostic-00",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 74° and 47°. What is the measure of the third angle (in degrees)? Two interior angles measure 74° and 47°.",
      "canonical_answer": "59",
@@ -4935,7 +4935,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-diagnostic-01",
+     "key": "mth1w.mihur.e.1-diagnostic-01",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 66° and 71°. What is the measure of the third angle (in degrees)? Two interior angles measure 66° and 71°.",
      "canonical_answer": "43",
@@ -4952,7 +4952,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-guided-02",
+     "key": "mth1w.mihur.e.1-guided-02",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 61° and 79°. What is the measure of the third angle (in degrees)? Two interior angles measure 61° and 79°.",
      "canonical_answer": "40",
@@ -4969,7 +4969,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-guided-03",
+     "key": "mth1w.mihur.e.1-guided-03",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 27° and 73°. What is the measure of the third angle (in degrees)? Two interior angles measure 27° and 73°.",
      "canonical_answer": "80",
@@ -4986,7 +4986,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-independent-04",
+     "key": "mth1w.mihur.e.1-independent-04",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 81° and 41°. What is the measure of the third angle (in degrees)? Two interior angles measure 81° and 41°.",
      "canonical_answer": "58",
@@ -5003,7 +5003,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-independent-05",
+     "key": "mth1w.mihur.e.1-independent-05",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 72° and 59°. What is the measure of the third angle (in degrees)? Two interior angles measure 72° and 59°.",
      "canonical_answer": "49",
@@ -5020,7 +5020,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-mastery-06",
+     "key": "mth1w.mihur.e.1-mastery-06",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 25° and 91°. What is the measure of the third angle (in degrees)? Two interior angles measure 25° and 91°.",
      "canonical_answer": "64",
@@ -5037,7 +5037,7 @@
      }
     },
     {
-     "key": "mth1w.e.1-mastery-07",
+     "key": "mth1w.mihur.e.1-mastery-07",
      "family": "GEOMETRY_2D",
      "prompt": "A triangle has interior angles measuring 42° and 52°. What is the measure of the third angle (in degrees)? Two interior angles measure 42° and 52°.",
      "canonical_answer": "86",
@@ -5056,7 +5056,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.13",
+   "code": "MTH1W.MIHUR.G.13",
    "name": "Interior angle sum of n-sided polygons",
    "description": "Reusable parametrized polygon family using (n − 2) × 180° across rotated pentagons through dodecagons.",
    "difficulty_level": 9,
@@ -5074,7 +5074,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.13-diagnostic-00",
+     "key": "mth1w.mihur.g.13-diagnostic-00",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 5-sided pentagon.",
      "canonical_answer": "540",
@@ -5091,7 +5091,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-diagnostic-01",
+     "key": "mth1w.mihur.g.13-diagnostic-01",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 8-sided octagon.",
      "canonical_answer": "1080",
@@ -5108,7 +5108,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-guided-02",
+     "key": "mth1w.mihur.g.13-guided-02",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 6-sided hexagon.",
      "canonical_answer": "720",
@@ -5125,7 +5125,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-guided-03",
+     "key": "mth1w.mihur.g.13-guided-03",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 7-sided heptagon.",
      "canonical_answer": "900",
@@ -5142,7 +5142,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-independent-04",
+     "key": "mth1w.mihur.g.13-independent-04",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 8-sided octagon.",
      "canonical_answer": "1080",
@@ -5159,7 +5159,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-independent-05",
+     "key": "mth1w.mihur.g.13-independent-05",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 8-sided octagon.",
      "canonical_answer": "1080",
@@ -5176,7 +5176,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-mastery-06",
+     "key": "mth1w.mihur.g.13-mastery-06",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 7-sided heptagon.",
      "canonical_answer": "900",
@@ -5193,7 +5193,7 @@
      }
     },
     {
-     "key": "mth1w.g.13-mastery-07",
+     "key": "mth1w.mihur.g.13-mastery-07",
      "family": "GEOMETRY_2D",
      "prompt": "Find the sum of the interior angles (in degrees) of this 6-sided hexagon.",
      "canonical_answer": "720",
@@ -5212,7 +5212,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.14",
+   "code": "MTH1W.MIHUR.G.14",
    "name": "Midpoint of a segment on a coordinate plane",
    "description": "Cartesian grid showing endpoints A and B; find the exact x- or y-coordinate of midpoint M.",
    "difficulty_level": 9,
@@ -5230,7 +5230,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.14-diagnostic-00",
+     "key": "mth1w.mihur.g.14-diagnostic-00",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(1, -1) and B(-3, 3).",
      "canonical_answer": "-1",
@@ -5247,7 +5247,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-diagnostic-01",
+     "key": "mth1w.mihur.g.14-diagnostic-01",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(-3, 1) and B(-5, -1).",
      "canonical_answer": "-4",
@@ -5264,7 +5264,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-guided-02",
+     "key": "mth1w.mihur.g.14-guided-02",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(0, 1) and B(2, -1).",
      "canonical_answer": "1",
@@ -5281,7 +5281,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-guided-03",
+     "key": "mth1w.mihur.g.14-guided-03",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the y-coordinate of midpoint M of segment AB joining A(0, 3) and B(4, -1).",
      "canonical_answer": "1",
@@ -5298,7 +5298,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-independent-04",
+     "key": "mth1w.mihur.g.14-independent-04",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(0, 3) and B(-4, 5).",
      "canonical_answer": "-2",
@@ -5315,7 +5315,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-independent-05",
+     "key": "mth1w.mihur.g.14-independent-05",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(-4, 2) and B(-5, 0).",
      "canonical_answer": "-9/2",
@@ -5332,7 +5332,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-mastery-06",
+     "key": "mth1w.mihur.g.14-mastery-06",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(-4, 4) and B(0, 0).",
      "canonical_answer": "-2",
@@ -5349,7 +5349,7 @@
      }
     },
     {
-     "key": "mth1w.g.14-mastery-07",
+     "key": "mth1w.mihur.g.14-mastery-07",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the x-coordinate of midpoint M of segment AB joining A(1, 1) and B(-1, -3).",
      "canonical_answer": "0",
@@ -5368,7 +5368,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.15",
+   "code": "MTH1W.MIHUR.G.15",
    "name": "Translate coordinates of a triangle",
    "description": "Pre-image triangle on a live coordinate plane; apply (x + a, y + b) to find an image coordinate.",
    "difficulty_level": 9,
@@ -5386,7 +5386,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.15-diagnostic-00",
+     "key": "mth1w.mihur.g.15-diagnostic-00",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x − 1, y + 2). Given A(0, 1), what is the y-coordinate of image A′?",
      "canonical_answer": "3",
@@ -5403,7 +5403,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-diagnostic-01",
+     "key": "mth1w.mihur.g.15-diagnostic-01",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x − 3, y − 1). Given A(0, -2), what is the x-coordinate of image A′?",
      "canonical_answer": "-3",
@@ -5420,7 +5420,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-guided-02",
+     "key": "mth1w.mihur.g.15-guided-02",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x − 2, y + 3). Given A(-4, 0), what is the x-coordinate of image A′?",
      "canonical_answer": "-6",
@@ -5437,7 +5437,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-guided-03",
+     "key": "mth1w.mihur.g.15-guided-03",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x − 2, y + 3). Given A(0, -3), what is the x-coordinate of image A′?",
      "canonical_answer": "-2",
@@ -5454,7 +5454,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-independent-04",
+     "key": "mth1w.mihur.g.15-independent-04",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x − 1, y + 1). Given A(-1, -3), what is the x-coordinate of image A′?",
      "canonical_answer": "-2",
@@ -5471,7 +5471,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-independent-05",
+     "key": "mth1w.mihur.g.15-independent-05",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x + 3, y − 2). Given A(-2, -2), what is the y-coordinate of image A′?",
      "canonical_answer": "-4",
@@ -5488,7 +5488,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-mastery-06",
+     "key": "mth1w.mihur.g.15-mastery-06",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x − 3, y − 2). Given A(-4, -1), what is the y-coordinate of image A′?",
      "canonical_answer": "-3",
@@ -5505,7 +5505,7 @@
      }
     },
     {
-     "key": "mth1w.g.15-mastery-07",
+     "key": "mth1w.mihur.g.15-mastery-07",
      "family": "TRANSFORMATION",
      "prompt": "Triangle ABC is translated by (x, y) → (x + 1, y − 1). Given A(-1, 0), what is the y-coordinate of image A′?",
      "canonical_answer": "-1",
@@ -5524,7 +5524,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.16",
+   "code": "MTH1W.MIHUR.G.16",
    "name": "Find circle radius from circumference or area",
    "description": "Inverse circle geometry: given exact C = kπ or A = kπ, recover radius r without memorizing.",
    "difficulty_level": 9,
@@ -5542,7 +5542,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.16-diagnostic-00",
+     "key": "mth1w.mihur.g.16-diagnostic-00",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact area of 16π in². Find its radius r (in in).",
      "canonical_answer": "4",
@@ -5559,7 +5559,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-diagnostic-01",
+     "key": "mth1w.mihur.g.16-diagnostic-01",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact circumference of 14π cm. Find its radius r (in cm).",
      "canonical_answer": "7",
@@ -5576,7 +5576,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-guided-02",
+     "key": "mth1w.mihur.g.16-guided-02",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact area of 4π in². Find its radius r (in in).",
      "canonical_answer": "2",
@@ -5593,7 +5593,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-guided-03",
+     "key": "mth1w.mihur.g.16-guided-03",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact area of 49π in². Find its radius r (in in).",
      "canonical_answer": "7",
@@ -5610,7 +5610,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-independent-04",
+     "key": "mth1w.mihur.g.16-independent-04",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact area of 49π m². Find its radius r (in m).",
      "canonical_answer": "7",
@@ -5627,7 +5627,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-independent-05",
+     "key": "mth1w.mihur.g.16-independent-05",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact circumference of 10π m. Find its radius r (in m).",
      "canonical_answer": "5",
@@ -5644,7 +5644,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-mastery-06",
+     "key": "mth1w.mihur.g.16-mastery-06",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact circumference of 6π m. Find its radius r (in m).",
      "canonical_answer": "3",
@@ -5661,7 +5661,7 @@
      }
     },
     {
-     "key": "mth1w.g.16-mastery-07",
+     "key": "mth1w.mihur.g.16-mastery-07",
      "family": "GEOMETRY_MEASURE",
      "prompt": "A circle has an exact circumference of 10π cm. Find its radius r (in cm).",
      "canonical_answer": "5",
@@ -5680,7 +5680,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.17",
+   "code": "MTH1W.MIHUR.G.17",
    "name": "Find segment midpoint as ordered pair (x, y)",
    "description": "Cartesian grid showing endpoints A and B; enter the full midpoint ordered pair (x, y) using integers or halves.",
    "difficulty_level": 9,
@@ -5698,7 +5698,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.17-diagnostic-00",
+     "key": "mth1w.mihur.g.17-diagnostic-00",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(3, -2) and B(-1, -4). Enter as (x, y).",
      "canonical_answer": "(1, -3)",
@@ -5715,7 +5715,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-diagnostic-01",
+     "key": "mth1w.mihur.g.17-diagnostic-01",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(4, 0) and B(2, -2). Enter as (x, y).",
      "canonical_answer": "(3, -1)",
@@ -5732,7 +5732,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-guided-02",
+     "key": "mth1w.mihur.g.17-guided-02",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(4, -5) and B(5, -5). Enter as (x, y).",
      "canonical_answer": "(9/2, -5)",
@@ -5749,7 +5749,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-guided-03",
+     "key": "mth1w.mihur.g.17-guided-03",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(1, 4) and B(5, 5). Enter as (x, y).",
      "canonical_answer": "(3, 9/2)",
@@ -5766,7 +5766,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-independent-04",
+     "key": "mth1w.mihur.g.17-independent-04",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(2, -4) and B(0, -2). Enter as (x, y).",
      "canonical_answer": "(1, -3)",
@@ -5783,7 +5783,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-independent-05",
+     "key": "mth1w.mihur.g.17-independent-05",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(4, 4) and B(0, 0). Enter as (x, y).",
      "canonical_answer": "(2, 2)",
@@ -5800,7 +5800,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-mastery-06",
+     "key": "mth1w.mihur.g.17-mastery-06",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(-5, 4) and B(-5, 2). Enter as (x, y).",
      "canonical_answer": "(-5, 3)",
@@ -5817,7 +5817,7 @@
      }
     },
     {
-     "key": "mth1w.g.17-mastery-07",
+     "key": "mth1w.mihur.g.17-mastery-07",
      "family": "COORDINATE_PLANE",
      "prompt": "Find the midpoint M of segment AB joining A(-3, -4) and B(-1, -2). Enter as (x, y).",
      "canonical_answer": "(-2, -3)",
@@ -5836,7 +5836,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.18",
+   "code": "MTH1W.MIHUR.G.18",
    "name": "Pythagorean theorem (exact simplified radicals)",
    "description": "Find missing hypotenuse or leg lengths in exact simplified a√b form with unsimplified-radical diagnostics.",
    "difficulty_level": 9,
@@ -5854,7 +5854,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.18-diagnostic-00",
+     "key": "mth1w.mihur.g.18-diagnostic-00",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 1, leg b = 1, hypotenuse c = c.",
      "canonical_answer": "√2",
@@ -5871,7 +5871,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-diagnostic-01",
+     "key": "mth1w.mihur.g.18-diagnostic-01",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 4, leg b = 2, hypotenuse c = c.",
      "canonical_answer": "2√5",
@@ -5888,7 +5888,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-guided-02",
+     "key": "mth1w.mihur.g.18-guided-02",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 3, leg b = 3, hypotenuse c = c.",
      "canonical_answer": "3√2",
@@ -5905,7 +5905,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-guided-03",
+     "key": "mth1w.mihur.g.18-guided-03",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 4, leg b = 4, hypotenuse c = c.",
      "canonical_answer": "4√2",
@@ -5922,7 +5922,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-independent-04",
+     "key": "mth1w.mihur.g.18-independent-04",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 3, leg b = 3, hypotenuse c = c.",
      "canonical_answer": "3√2",
@@ -5939,7 +5939,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-independent-05",
+     "key": "mth1w.mihur.g.18-independent-05",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 3, leg b = 3, hypotenuse c = c.",
      "canonical_answer": "3√2",
@@ -5956,7 +5956,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-mastery-06",
+     "key": "mth1w.mihur.g.18-mastery-06",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 2, leg b = 1, hypotenuse c = c.",
      "canonical_answer": "√5",
@@ -5973,7 +5973,7 @@
      }
     },
     {
-     "key": "mth1w.g.18-mastery-07",
+     "key": "mth1w.mihur.g.18-mastery-07",
      "family": "RADICALS",
      "prompt": "Find the exact length of hypotenuse c in simplest radical form (for example, 2√3). Right triangle with leg a = 3, leg b = 5, hypotenuse c = c.",
      "canonical_answer": "√34",
@@ -5992,7 +5992,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.19",
+   "code": "MTH1W.MIHUR.G.19",
    "name": "Special right triangles (45-45-90 & 30-60-90)",
    "description": "Determine exact side lengths using √2 and √3 special right-triangle ratios with live rotated diagrams.",
    "difficulty_level": 9,
@@ -6010,7 +6010,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.19-diagnostic-00",
+     "key": "mth1w.mihur.g.19-diagnostic-00",
      "family": "GEOMETRY_2D",
      "prompt": "In this 45°-45°-90° right triangle, both legs measure 8. Find the exact hypotenuse c.",
      "canonical_answer": "8√2",
@@ -6027,7 +6027,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-diagnostic-01",
+     "key": "mth1w.mihur.g.19-diagnostic-01",
      "family": "GEOMETRY_2D",
      "prompt": "In a 30°-60°-90° right triangle, the short leg (opposite 30°) is 4. Find the length of the hypotenuse c.",
      "canonical_answer": "8",
@@ -6044,7 +6044,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-guided-02",
+     "key": "mth1w.mihur.g.19-guided-02",
      "family": "GEOMETRY_2D",
      "prompt": "In a 30°-60°-90° right triangle, the short leg (opposite 30°) is 4. Find the exact length of the long leg (opposite 60°).",
      "canonical_answer": "4√3",
@@ -6061,7 +6061,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-guided-03",
+     "key": "mth1w.mihur.g.19-guided-03",
      "family": "GEOMETRY_2D",
      "prompt": "In this 45°-45°-90° right triangle, both legs measure 4. Find the exact hypotenuse c.",
      "canonical_answer": "4√2",
@@ -6078,7 +6078,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-independent-04",
+     "key": "mth1w.mihur.g.19-independent-04",
      "family": "GEOMETRY_2D",
      "prompt": "In a 30°-60°-90° right triangle, the short leg (opposite 30°) is 5. Find the exact length of the long leg (opposite 60°).",
      "canonical_answer": "5√3",
@@ -6095,7 +6095,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-independent-05",
+     "key": "mth1w.mihur.g.19-independent-05",
      "family": "GEOMETRY_2D",
      "prompt": "In this 45°-45°-90° right triangle, both legs measure 7. Find the exact hypotenuse c.",
      "canonical_answer": "7√2",
@@ -6112,7 +6112,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-mastery-06",
+     "key": "mth1w.mihur.g.19-mastery-06",
      "family": "GEOMETRY_2D",
      "prompt": "In this 45°-45°-90° right triangle, both legs measure 4. Find the exact hypotenuse c.",
      "canonical_answer": "4√2",
@@ -6129,7 +6129,7 @@
      }
     },
     {
-     "key": "mth1w.g.19-mastery-07",
+     "key": "mth1w.mihur.g.19-mastery-07",
      "family": "GEOMETRY_2D",
      "prompt": "In a 30°-60°-90° right triangle, the short leg (opposite 30°) is 6. Find the length of the hypotenuse c.",
      "canonical_answer": "12",
@@ -6148,7 +6148,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.20",
+   "code": "MTH1W.MIHUR.G.20",
    "name": "Perimeter & area of composite 2D shapes",
    "description": "L-shapes, semicircles, inscribed circles in squares, and shaded rings (annuli) with live diagrams.",
    "difficulty_level": 9,
@@ -6166,7 +6166,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.20-diagnostic-00",
+     "key": "mth1w.mihur.g.20-diagnostic-00",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the perimeter of the L-shaped composite figure shown. The L-shaped figure has overall width 17 ft, overall height 8 ft, top segment width 13 ft, and right segment height 6 ft.",
      "canonical_answer": "50",
@@ -6183,7 +6183,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-diagnostic-01",
+     "key": "mth1w.mihur.g.20-diagnostic-01",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Using π ≈ 3.14, find the perimeter of the semicircle with diameter 8 cm. Round to the nearest tenth.",
      "canonical_answer": "20.6",
@@ -6200,7 +6200,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-guided-02",
+     "key": "mth1w.mihur.g.20-guided-02",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the perimeter of the L-shaped composite figure shown. The L-shaped figure has overall width 13 m, overall height 10 m, top segment width 5 m, and right segment height 3 m.",
      "canonical_answer": "46",
@@ -6217,7 +6217,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-guided-03",
+     "key": "mth1w.mihur.g.20-guided-03",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Using π ≈ 3.14, find the area of the semicircle with diameter 12 m. Round to the nearest tenth.",
      "canonical_answer": "56.5",
@@ -6234,7 +6234,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-independent-04",
+     "key": "mth1w.mihur.g.20-independent-04",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the area of the L-shaped composite figure shown. The L-shaped figure has overall width 18 cm, overall height 14 cm, top segment width 7 cm, and right segment height 12 cm.",
      "canonical_answer": "230",
@@ -6251,7 +6251,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-independent-05",
+     "key": "mth1w.mihur.g.20-independent-05",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Using π ≈ 3.14, find the perimeter of the semicircle with diameter 8 m. Round to the nearest tenth.",
      "canonical_answer": "20.6",
@@ -6268,7 +6268,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-mastery-06",
+     "key": "mth1w.mihur.g.20-mastery-06",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Find the area of the L-shaped composite figure shown. The L-shaped figure has overall width 15 ft, overall height 10 ft, top segment width 9 ft, and right segment height 3 ft.",
      "canonical_answer": "108",
@@ -6285,7 +6285,7 @@
      }
     },
     {
-     "key": "mth1w.g.20-mastery-07",
+     "key": "mth1w.mihur.g.20-mastery-07",
      "family": "GEOMETRY_MEASURE",
      "prompt": "Using π ≈ 3.14, find the area of the semicircle with diameter 20 ft. Round to the nearest tenth.",
      "canonical_answer": "157",
@@ -6304,7 +6304,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.21",
+   "code": "MTH1W.MIHUR.G.21",
    "name": "Cylinders & cones: volume, SA & inverse height",
    "description": "Use V_cone = V_cyl / 3, Pythagorean slant height, and inverse formulas with live 3D diagrams (answers in π or rounded).",
    "difficulty_level": 9,
@@ -6322,7 +6322,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.21-diagnostic-00",
+     "key": "mth1w.mihur.g.21-diagnostic-00",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the volume of the right cylinder (nearest tenth). The cylinder has radius 8 m and height 10 m.",
      "canonical_answer": "2009.6",
@@ -6339,7 +6339,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-diagnostic-01",
+     "key": "mth1w.mihur.g.21-diagnostic-01",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the total surface area of the closed cylinder (nearest tenth). The cylinder has radius 6 m and height 8 m.",
      "canonical_answer": "527.5",
@@ -6356,7 +6356,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-guided-02",
+     "key": "mth1w.mihur.g.21-guided-02",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the volume of the right cylinder (nearest tenth). The cylinder has radius 8 m and height 7 m.",
      "canonical_answer": "1406.7",
@@ -6373,7 +6373,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-guided-03",
+     "key": "mth1w.mihur.g.21-guided-03",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the total surface area of the closed cylinder (nearest tenth). The cylinder has radius 4 m and height 9 m.",
      "canonical_answer": "326.6",
@@ -6390,7 +6390,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-independent-04",
+     "key": "mth1w.mihur.g.21-independent-04",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the volume of the right cylinder (nearest tenth). The cylinder has radius 3 m and height 10 m.",
      "canonical_answer": "282.6",
@@ -6407,7 +6407,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-independent-05",
+     "key": "mth1w.mihur.g.21-independent-05",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the total surface area of the closed cylinder (nearest tenth). The cylinder has radius 7 cm and height 6 cm.",
      "canonical_answer": "571.5",
@@ -6424,7 +6424,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-mastery-06",
+     "key": "mth1w.mihur.g.21-mastery-06",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the volume of the right cylinder (nearest tenth). The cylinder has radius 3 cm and height 7 cm.",
      "canonical_answer": "197.8",
@@ -6441,7 +6441,7 @@
      }
     },
     {
-     "key": "mth1w.g.21-mastery-07",
+     "key": "mth1w.mihur.g.21-mastery-07",
      "family": "SOLID_VOLUME",
      "prompt": "Using π ≈ 3.14, find the total surface area of the closed cylinder (nearest tenth). The cylinder has radius 6 m and height 6 m.",
      "canonical_answer": "452.2",
@@ -6460,7 +6460,7 @@
    ]
   },
   {
-   "code": "MTH1W.G.22",
+   "code": "MTH1W.MIHUR.G.22",
    "name": "Composite 3D solids & dimension scaling",
    "description": "Cone-on-cylinder volume & exposed surface area, plus how doubling/tripling sides affects P (×k), A (×k²), and V (×k³).",
    "difficulty_level": 9,
@@ -6478,7 +6478,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.g.22-diagnostic-00",
+     "key": "mth1w.mihur.g.22-diagnostic-00",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is multiplied by 4. By what factor is its volume multiplied?",
      "canonical_answer": "64",
@@ -6495,7 +6495,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-diagnostic-01",
+     "key": "mth1w.mihur.g.22-diagnostic-01",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is multiplied by 4. By what factor is its area multiplied?",
      "canonical_answer": "16",
@@ -6512,7 +6512,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-guided-02",
+     "key": "mth1w.mihur.g.22-guided-02",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is doubled. By what factor is its perimeter multiplied?",
      "canonical_answer": "2",
@@ -6529,7 +6529,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-guided-03",
+     "key": "mth1w.mihur.g.22-guided-03",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is tripled. By what factor is its area multiplied?",
      "canonical_answer": "9",
@@ -6546,7 +6546,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-independent-04",
+     "key": "mth1w.mihur.g.22-independent-04",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is doubled. By what factor is its volume multiplied?",
      "canonical_answer": "8",
@@ -6563,7 +6563,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-independent-05",
+     "key": "mth1w.mihur.g.22-independent-05",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is tripled. By what factor is its perimeter multiplied?",
      "canonical_answer": "3",
@@ -6580,7 +6580,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-mastery-06",
+     "key": "mth1w.mihur.g.22-mastery-06",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is doubled. By what factor is its area multiplied?",
      "canonical_answer": "4",
@@ -6597,7 +6597,7 @@
      }
     },
     {
-     "key": "mth1w.g.22-mastery-07",
+     "key": "mth1w.mihur.g.22-mastery-07",
      "family": "SOLID_VOLUME",
      "prompt": "Every dimension (length, width, height) of a solid is doubled. By what factor is its area multiplied?",
      "canonical_answer": "4",
@@ -6616,7 +6616,7 @@
    ]
   },
   {
-   "code": "MTH1W.E.2",
+   "code": "MTH1W.MIHUR.E.2",
    "name": "Calculate mean, median, and range",
    "description": "Interpret small data sets to determine measures of center and spread.",
    "difficulty_level": 9,
@@ -6634,7 +6634,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.e.2-diagnostic-00",
+     "key": "mth1w.mihur.e.2-diagnostic-00",
      "family": "CENTER_SPREAD",
      "prompt": "Find the median of the data set: 4, 7, 3, 8, 7.",
      "canonical_answer": "7",
@@ -6651,7 +6651,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-diagnostic-01",
+     "key": "mth1w.mihur.e.2-diagnostic-01",
      "family": "CENTER_SPREAD",
      "prompt": "Find the mean of the data set: 6, 10, 3, 4, 12.",
      "canonical_answer": "7",
@@ -6668,7 +6668,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-guided-02",
+     "key": "mth1w.mihur.e.2-guided-02",
      "family": "CENTER_SPREAD",
      "prompt": "Find the range of the data set: 14, 13, 13, 5, 14.",
      "canonical_answer": "9",
@@ -6685,7 +6685,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-guided-03",
+     "key": "mth1w.mihur.e.2-guided-03",
      "family": "CENTER_SPREAD",
      "prompt": "Find the median of the data set: 11, 12, 12, 9, 12.",
      "canonical_answer": "12",
@@ -6702,7 +6702,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-independent-04",
+     "key": "mth1w.mihur.e.2-independent-04",
      "family": "CENTER_SPREAD",
      "prompt": "Find the mean of the data set: 4, 14, 11, 9, 12.",
      "canonical_answer": "10",
@@ -6719,7 +6719,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-independent-05",
+     "key": "mth1w.mihur.e.2-independent-05",
      "family": "CENTER_SPREAD",
      "prompt": "Find the range of the data set: 11, 2, 10, 5, 11.",
      "canonical_answer": "9",
@@ -6736,7 +6736,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-mastery-06",
+     "key": "mth1w.mihur.e.2-mastery-06",
      "family": "CENTER_SPREAD",
      "prompt": "Find the range of the data set: 12, 7, 8, 13, 6.",
      "canonical_answer": "7",
@@ -6753,7 +6753,7 @@
      }
     },
     {
-     "key": "mth1w.e.2-mastery-07",
+     "key": "mth1w.mihur.e.2-mastery-07",
      "family": "CENTER_SPREAD",
      "prompt": "Find the range of the data set: 11, 12, 7, 10, 8.",
      "canonical_answer": "5",
@@ -6772,7 +6772,7 @@
    ]
   },
   {
-   "code": "MTH1W.E.4",
+   "code": "MTH1W.MIHUR.E.4",
    "name": "Box-and-whisker plots, IQR & outlier fences",
    "description": "Read 5-number summaries, interquartile range, 25/50/75% quartile statements, and 1.5×IQR outlier fences from live plots.",
    "difficulty_level": 9,
@@ -6790,7 +6790,7 @@
    ],
    "problems": [
     {
-     "key": "mth1w.e.4-diagnostic-00",
+     "key": "mth1w.mihur.e.4-diagnostic-00",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the interquartile range (IQR). The box plot summarizes: minimum 15, Q1 23, median 31, Q3 41, maximum 47.",
      "canonical_answer": "18",
@@ -6807,7 +6807,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-diagnostic-01",
+     "key": "mth1w.mihur.e.4-diagnostic-01",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the upper outlier fence (Q3 + 1.5 × IQR). The box plot summarizes: minimum 22, Q1 29, median 41, Q3 47, maximum 62.",
      "canonical_answer": "74",
@@ -6824,7 +6824,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-guided-02",
+     "key": "mth1w.mihur.e.4-guided-02",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the interquartile range (IQR). The box plot summarizes: minimum 25, Q1 32, median 44, Q3 54, maximum 61.",
      "canonical_answer": "22",
@@ -6841,7 +6841,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-guided-03",
+     "key": "mth1w.mihur.e.4-guided-03",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the upper outlier fence (Q3 + 1.5 × IQR). The box plot summarizes: minimum 30, Q1 39, median 50, Q3 61, maximum 69.",
      "canonical_answer": "94",
@@ -6858,7 +6858,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-independent-04",
+     "key": "mth1w.mihur.e.4-independent-04",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the interquartile range (IQR). The box plot summarizes: minimum 22, Q1 34, median 43, Q3 57, maximum 69.",
      "canonical_answer": "23",
@@ -6875,7 +6875,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-independent-05",
+     "key": "mth1w.mihur.e.4-independent-05",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the upper outlier fence (Q3 + 1.5 × IQR). The box plot summarizes: minimum 25, Q1 37, median 45, Q3 59, maximum 65.",
      "canonical_answer": "92",
@@ -6892,7 +6892,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-mastery-06",
+     "key": "mth1w.mihur.e.4-mastery-06",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the interquartile range (IQR). The box plot summarizes: minimum 29, Q1 36, median 46, Q3 59, maximum 71.",
      "canonical_answer": "23",
@@ -6909,7 +6909,7 @@
      }
     },
     {
-     "key": "mth1w.e.4-mastery-07",
+     "key": "mth1w.mihur.e.4-mastery-07",
      "family": "STATISTICS",
      "prompt": "Use the box-and-whisker plot to determine the upper outlier fence (Q3 + 1.5 × IQR). The box plot summarizes: minimum 12, Q1 22, median 34, Q3 42, maximum 50.",
      "canonical_answer": "72",

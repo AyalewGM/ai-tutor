@@ -17,6 +17,9 @@ const ROWS: { label: string; token: string; aria?: string; varKey?: boolean }[][
     { label: "^", token: "^", aria: "exponent" },
     { label: "(", token: "(" },
     { label: ")", token: ")" },
+    { label: "√", token: "√", aria: "square root" },
+    { label: "<", token: "<", aria: "less than" },
+    { label: ">", token: ">", aria: "greater than" },
   ],
   [
     { label: "7", token: "7" },

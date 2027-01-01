@@ -181,7 +181,7 @@ def main() -> None:
         app_family, note = FAMILY_MAP[qbf]
         if note != "ok":
             weak_map.append((s["code"], qbf, app_family, note))
-        code = f"MTH1W.{s['code']}"
+        code = f"MTH1W.MIHUR.{s['code']}"
         std = s["jurisdictionStandards"]["ONTARIO"]
         expectations.setdefault(std, {
             "source_identifier": std,
@@ -243,8 +243,8 @@ def main() -> None:
             "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics",
         },
         "curriculum": {
-            "code": "MTH1W",
-            "name": "Ontario Grade 9 Mathematics (MTH1W) — Mihur crosswalk supplement",
+            "code": "MTH1W_MIHUR",
+            "name": "Ontario Grade 9 Mathematics (MTH1W) — Mihur crosswalk",
             "version": "2021",
             "grade_level": "9",
             "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mth1w",
