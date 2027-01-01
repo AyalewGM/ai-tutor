@@ -171,22 +171,186 @@ def build_prompt(item: dict) -> str:
     return prompt
 
 
-def main() -> None:
-    skills = [s for s in DUMP["skills"] if "9" in s["grades"]]
+# QB visual types that collide with ai-tutor renderer names but carry a
+# different spec shape ({type, caption, data} vs the app's flat spec).
+VISUAL_RENAME = {
+    "right_triangle": "qb_right_triangle",
+    "angle_pair": "qb_angle_pair",
+    "area_model": "qb_area_model",
+    "number_line": "qb_number_line",
+    "balance_scale": "qb_balance_scale",
+}
+
+
+def pack_visual(item: dict) -> dict | None:
+    vs = item.get("visualSpec")
+    if not vs:
+        return None
+    return {
+        "type": VISUAL_RENAME.get(vs["type"], vs["type"]),
+        **({"caption": vs["caption"]} if vs.get("caption") else {}),
+        "data": vs.get("data", {}),
+    }
+
+
+GRADE_NUM = {"K": 0, **{str(i): i for i in range(1, 13)}}
+
+JURISDICTIONS = {
+    # qb_jurisdiction -> (jurisdiction block, authority block, curriculum code prefix)
+    "ONTARIO": (
+        {
+            "country_code": "CA",
+            "code": "ON",
+            "name": "Ontario",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics",
+        },
+        {
+            "code": "ON_MIN_ED",
+            "name": "Ontario Ministry of Education",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics",
+        },
+        "ON_MIHUR_K12",
+        "Ontario Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "MARYLAND": (
+        {
+            "country_code": "US",
+            "code": "MD",
+            "name": "Maryland",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://marylandpublicschools.org",
+        },
+        {
+            "code": "MSDE",
+            "name": "Maryland State Department of Education",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://marylandpublicschools.org",
+        },
+        "MD_MIHUR_K12",
+        "Maryland Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "VIRGINIA": (
+        {
+            "country_code": "US",
+            "code": "VA",
+            "name": "Virginia",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://www.doe.virginia.gov",
+        },
+        {
+            "code": "VDOE",
+            "name": "Virginia Department of Education",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://www.doe.virginia.gov",
+        },
+        "VA_MIHUR_K12",
+        "Virginia Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "DC": (
+        {
+            "country_code": "US",
+            "code": "DC",
+            "name": "District of Columbia",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://osse.dc.gov",
+        },
+        {
+            "code": "OSSE",
+            "name": "DC Office of the State Superintendent of Education",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://osse.dc.gov",
+        },
+        "DC_MIHUR_K12",
+        "District of Columbia Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "TEXAS": (
+        {
+            "country_code": "US",
+            "code": "TX",
+            "name": "Texas",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://tea.texas.gov",
+        },
+        {
+            "code": "TEA",
+            "name": "Texas Education Agency",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://tea.texas.gov",
+        },
+        "TX_MIHUR_K12",
+        "Texas Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "CALIFORNIA": (
+        {
+            "country_code": "US",
+            "code": "CA",
+            "name": "California",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://www.cde.ca.gov",
+        },
+        {
+            "code": "CDE",
+            "name": "California Department of Education",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://www.cde.ca.gov",
+        },
+        "CA_MIHUR_K12",
+        "California Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "WASHINGTON": (
+        {
+            "country_code": "US",
+            "code": "WA",
+            "name": "Washington",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://ospi.k12.wa.us",
+        },
+        {
+            "code": "OSPI",
+            "name": "Washington Office of Superintendent of Public Instruction",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://ospi.k12.wa.us",
+        },
+        "WA_MIHUR_K12",
+        "Washington Mathematics — Mihur crosswalk (K–12)",
+    ),
+    "NEW_YORK": (
+        {
+            "country_code": "US",
+            "code": "NY",
+            "name": "New York",
+            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
+            "source_uri": "https://www.nysed.gov",
+        },
+        {
+            "code": "NYSED",
+            "name": "New York State Education Department",
+            "authority_type": "STATE_AGENCY",
+            "source_uri": "https://www.nysed.gov",
+        },
+        "NY_MIHUR_K12",
+        "New York Mathematics — Mihur crosswalk (K–12)",
+    ),
+}
+
+
+def emit_pack(skills, qb_jur, jurisdiction, authority, cur_code, cur_name, version,
+              grade_level, source_uri, prefix, outfile, weak_map) -> None:
     expectations: dict[str, dict] = {}
     out_skills = []
-    weak_map = []
     for s in skills:
         qbf = s["familyCode"]
         app_family, note = FAMILY_MAP[qbf]
         if note != "ok":
-            weak_map.append((s["code"], qbf, app_family, note))
-        code = f"MTH1W.MIHUR.{s['code']}"
-        std = s["jurisdictionStandards"]["ONTARIO"]
+            weak_map.add((s["code"], qbf, app_family, note))
+        code = f"{prefix}.{s['code']}"
+        std = s["jurisdictionStandards"][qb_jur]
         expectations.setdefault(std, {
             "source_identifier": std,
             "title": s["name"],
-            "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mth1w",
+            "source_uri": source_uri,
             "strand": s["strand"],
             "description": s["shortDescription"],
         })
@@ -196,7 +360,7 @@ def main() -> None:
                 continue
             item["_skill_code"] = s["code"]
             mode = MODE_OUT[item["mode"]]
-            problems.append({
+            problem = {
                 "key": f"{code.lower()}-{mode}-{i:02d}",
                 "family": app_family,
                 "prompt": build_prompt(item),
@@ -210,12 +374,17 @@ def main() -> None:
                     "qb_family": qbf,
                     "qb_contract": item["answerContract"],
                 },
-            })
+            }
+            visual = pack_visual(item)
+            if visual:
+                problem["visual"] = visual
+            problems.append(problem)
+        max_grade = max(GRADE_NUM[g] for g in s["grades"])
         out_skills.append({
             "code": code,
             "name": s["name"],
             "description": s["shortDescription"],
-            "difficulty_level": 9,
+            "difficulty_level": max(1, min(10, max_grade)),
             "canonical": {
                 "code": s["canonicalSkillCode"],
                 "name": s["name"],
@@ -229,25 +398,14 @@ def main() -> None:
 
     pack = {
         "schema_version": 1,
-        "jurisdiction": {
-            "country_code": "CA",
-            "code": "ON",
-            "name": "Ontario",
-            "jurisdiction_type": "STATE_PROVINCE_TERRITORY",
-            "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics",
-        },
-        "authority": {
-            "code": "ON_MIN_ED",
-            "name": "Ontario Ministry of Education",
-            "authority_type": "STATE_AGENCY",
-            "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics",
-        },
+        "jurisdiction": jurisdiction,
+        "authority": authority,
         "curriculum": {
-            "code": "MTH1W_MIHUR",
-            "name": "Ontario Grade 9 Mathematics (MTH1W) — Mihur crosswalk",
-            "version": "2021",
-            "grade_level": "9",
-            "source_uri": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mth1w",
+            "code": cur_code,
+            "name": cur_name,
+            "version": version,
+            "grade_level": grade_level,
+            "source_uri": source_uri,
         },
         "expectations": sorted(expectations.values(), key=lambda e: e["source_identifier"]),
         "skills": out_skills,
@@ -256,13 +414,46 @@ def main() -> None:
             "required_modes": ["diagnostic", "guided", "independent", "mastery"],
         },
     }
-    out = os.path.join(ROOT, "docs/curriculum/packs/ontario-mth1w-mihur-crosswalk.json")
+    out = os.path.join(ROOT, "docs/curriculum/packs", outfile)
     with open(out, "w") as f:
         json.dump(pack, f, indent=1, ensure_ascii=False)
     n_problems = sum(len(s["problems"]) for s in out_skills)
-    print(f"wrote {out}: {len(out_skills)} skills, {len(expectations)} expectations, {n_problems} problems")
+    n_visual = sum(1 for s in out_skills for p in s["problems"] if "visual" in p)
+    print(f"wrote {outfile}: {len(out_skills)} skills, {len(expectations)} "
+          f"expectations, {n_problems} problems ({n_visual} with visuals)")
+
+
+def main() -> None:
+    weak_map: set = set()
+
+    # Focused Ontario grade-9 pack (the original MTH1W crosswalk).
+    emit_pack(
+        [s for s in DUMP["skills"] if "9" in s["grades"]],
+        "ONTARIO",
+        JURISDICTIONS["ONTARIO"][0], JURISDICTIONS["ONTARIO"][1],
+        "MTH1W_MIHUR",
+        "Ontario Grade 9 Mathematics (MTH1W) — Mihur crosswalk",
+        "2021", "9",
+        "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mth1w",
+        "MTH1W.MIHUR", "ontario-mth1w-mihur-crosswalk.json", weak_map,
+    )
+
+    # One K–12 pack per jurisdiction — the Mihur crosswalk assigns every
+    # skill to all jurisdictions, differentiated by standard refs.
+    for qb_jur, (jurisdiction, authority, cur_code, cur_name) in JURISDICTIONS.items():
+        emit_pack(
+            DUMP["skills"],
+            qb_jur,
+            jurisdiction, authority, cur_code, cur_name,
+            "2025", "K-12",
+            jurisdiction["source_uri"],
+            f"{jurisdiction['code']}.MIHUR",
+            f"mihur-crosswalk-{jurisdiction['code'].lower()}-k12.json",
+            weak_map,
+        )
+
     print("weak family mappings:")
-    for w in weak_map:
+    for w in sorted(weak_map):
         print("  ", w[0], w[1], "->", w[2], f"({w[3]})")
 
 

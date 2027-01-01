@@ -535,7 +535,7 @@
    "code": "MTH1W.MIHUR.N.3",
    "name": "Exponent laws, power of a power & base change",
    "description": "Simplify product, quotient, zero, and power-of-a-power laws, including rewriting powers with a smaller base.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.NS.EXPONENTS",
     "name": "Exponent laws, power of a power & base change",
@@ -876,6 +876,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": 6,
+       "term1": "x",
+       "term2": "-9"
+      }
      }
     },
     {
@@ -893,6 +902,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": 3,
+       "term1": "x",
+       "term2": "+2"
+      }
      }
     },
     {
@@ -910,6 +928,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": 3,
+       "term1": "x",
+       "term2": "+2"
+      }
      }
     },
     {
@@ -927,6 +954,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": 3,
+       "term1": "x",
+       "term2": "-8"
+      }
      }
     },
     {
@@ -944,6 +980,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": 3,
+       "term1": "x",
+       "term2": "+5"
+      }
      }
     },
     {
@@ -961,6 +1006,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": -4,
+       "term1": "x",
+       "term2": "+8"
+      }
      }
     },
     {
@@ -978,6 +1032,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": 3,
+       "term1": "x",
+       "term2": "-2"
+      }
      }
     },
     {
@@ -995,6 +1058,15 @@
       "qb_skill": "B.1",
       "qb_family": "M8.ALG.DIST",
       "qb_contract": "LINEAR_EXPRESSION_V1"
+     },
+     "visual": {
+      "type": "qb_area_model",
+      "caption": "Area model representation",
+      "data": {
+       "outer": -4,
+       "term1": "x",
+       "term2": "-4"
+      }
      }
     }
    ]
@@ -1471,7 +1543,7 @@
    "code": "MTH1W.MIHUR.B.6",
    "name": "Solve signed two-step equations (exact rational)",
    "description": "From the MTH1W pilot package: solve ax + b = c and report exact fractions when needed.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.EE.EQUATION.TWO",
     "name": "Solve signed two-step equations (exact rational)",
@@ -1627,7 +1699,7 @@
    "code": "MTH1W.MIHUR.B.7",
    "name": "Solve multi-step equations with distribution",
    "description": "Expand parentheses, collect terms, and solve for exact variable values.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.EE.EQUATION.MULTISTEP",
     "name": "Solve multi-step equations with distribution",
@@ -1783,7 +1855,7 @@
    "code": "MTH1W.MIHUR.B.8",
    "name": "Solve equations with variables on both sides",
    "description": "Collect variable terms on one side without losing signs.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.EE.EQUATION.MULTISTEP",
     "name": "Solve equations with variables on both sides",
@@ -1939,7 +2011,7 @@
    "code": "MTH1W.MIHUR.B.10",
    "name": "Factor monic quadratics to find roots",
    "description": "Solve x² + bx + c = 0 by factoring and report the specified root as an exact integer.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.A.QUAD.FACTOR",
     "name": "Factor monic quadratics to find roots",
@@ -2095,7 +2167,7 @@
    "code": "MTH1W.MIHUR.B.11",
    "name": "Solve linear inequalities (including sign flip)",
    "description": "Solve one- and two-step inequalities ax + b ⋚ c, flipping the inequality symbol when dividing by a negative.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.EE.INEQUALITY.LINEAR",
     "name": "Solve linear inequalities (including sign flip)",
@@ -2251,7 +2323,7 @@
    "code": "MTH1W.MIHUR.B.12",
    "name": "Solve 2×2 linear systems as an ordered pair (x, y)",
    "description": "Find the exact intersection point (x, y) of two linear equations with integer solutions.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.EE.SYSTEMS.LINEAR",
     "name": "Solve 2×2 linear systems as an ordered pair (x, y)",
@@ -2563,7 +2635,7 @@
    "code": "MTH1W.MIHUR.B.14",
    "name": "Classify polynomials & divide by a monomial",
    "description": "Identify monomial/binomial/trinomial terms and apply quotient power laws to divide polynomials by a monomial.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.EE.POLYNOMIALS",
     "name": "Classify polynomials & divide by a monomial",
@@ -2719,7 +2791,7 @@
    "code": "MTH1W.MIHUR.B.15",
    "name": "Linear relations: graph & table to equation",
    "description": "Determine rate of change m and initial value b from a table or graph, then extrapolate or solve for the input.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.F.LINEAR.MODEL",
     "name": "Linear relations: graph & table to equation",
@@ -2904,6 +2976,22 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "EQAO-style variable trace",
+      "data": {
+       "lines": [
+        "variableB = 0",
+        "variableC = 0",
+        "output \"Enter variable B.\"",
+        "store input as variableB",
+        "output \"Enter variable C.\"",
+        "store input as variableC",
+        "variableA = ((5 * variableC) - variableB) / 4",
+        "output \"The value of variable A is \", variableA"
+       ]
+      }
      }
     },
     {
@@ -2921,6 +3009,20 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "Reverse-trace rectangle perimeter code",
+      "data": {
+       "lines": [
+        "output \"Enter the width in cm.\"",
+        "store input as width",
+        "output \"Enter the length in cm.\"",
+        "store input as length",
+        "perimeter = 2 * width + 2 * length",
+        "output perimeter, \" cm\""
+       ]
+      }
      }
     },
     {
@@ -2938,6 +3040,18 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "Sale price subtotal formula",
+      "data": {
+       "lines": [
+        "// itemPrice = initial price of the item",
+        "// percentDiscount = discount in percent",
+        "// Calculate subtotal before taxes:",
+        "subtotal = ???"
+       ]
+      }
      }
     },
     {
@@ -2955,6 +3069,18 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "Sale price subtotal formula",
+      "data": {
+       "lines": [
+        "// itemPrice = initial price of the item",
+        "// percentDiscount = discount in percent",
+        "// Calculate subtotal before taxes:",
+        "subtotal = ???"
+       ]
+      }
      }
     },
     {
@@ -2972,6 +3098,21 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "Linear inequality conditional check",
+      "data": {
+       "lines": [
+        "rateOfChange = -2",
+        "initialValue = 12",
+        "yValue = rateOfChange * xInput + initialValue",
+        "if yInput > yValue",
+        "    output \"The point is above the line.\"",
+        "else",
+        "    output \"The point is not above the line.\""
+       ]
+      }
      }
     },
     {
@@ -2989,6 +3130,21 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "Linear inequality conditional check",
+      "data": {
+       "lines": [
+        "rateOfChange = 1",
+        "initialValue = 9",
+        "yValue = rateOfChange * xInput + initialValue",
+        "if yInput > yValue",
+        "    output \"The point is above the line.\"",
+        "else",
+        "    output \"The point is not above the line.\""
+       ]
+      }
      }
     },
     {
@@ -3006,6 +3162,21 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "Linear inequality conditional check",
+      "data": {
+       "lines": [
+        "rateOfChange = -1",
+        "initialValue = 9",
+        "yValue = rateOfChange * xInput + initialValue",
+        "if yInput > yValue",
+        "    output \"The point is above the line.\"",
+        "else",
+        "    output \"The point is not above the line.\""
+       ]
+      }
      }
     },
     {
@@ -3023,6 +3194,22 @@
       "qb_skill": "B.16",
       "qb_family": "MATH.ALG.CODING.PSEUDOCODE",
       "qb_contract": "MULTIPLE_CHOICE_V1"
+     },
+     "visual": {
+      "type": "pseudocode",
+      "caption": "EQAO-style variable trace",
+      "data": {
+       "lines": [
+        "variableB = 0",
+        "variableC = 0",
+        "output \"Enter variable B.\"",
+        "store input as variableB",
+        "output \"Enter variable C.\"",
+        "store input as variableC",
+        "variableA = ((3 * variableC) - variableB) / 2",
+        "output \"The value of variable A is \", variableA"
+       ]
+      }
      }
     }
    ]
@@ -3031,7 +3218,7 @@
    "code": "MTH1W.MIHUR.C.1",
    "name": "Evaluate a linear function f(x)",
    "description": "Compute function outputs accurately from linear rules written in function notation.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.F.LINEAR.EVALUATE",
     "name": "Evaluate a linear function f(x)",
@@ -3187,7 +3374,7 @@
    "code": "MTH1W.MIHUR.C.2",
    "name": "Find slope from a table of values",
    "description": "Calculate constant rate of change (rise over run) from ordered pairs in a table.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.F.LINEAR.SLOPE_INTERCEPT",
     "name": "Find slope from a table of values",
@@ -3528,6 +3715,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "25% increase on 100",
+      "data": {
+       "base": 100,
+       "pct": 25,
+       "isIncrease": true,
+       "change": 25,
+       "ans": 125
+      }
      }
     },
     {
@@ -3545,6 +3743,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "10% decrease on 100",
+      "data": {
+       "base": 100,
+       "pct": 10,
+       "isIncrease": false,
+       "change": 10,
+       "ans": 90
+      }
      }
     },
     {
@@ -3562,6 +3771,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "10% increase on 60",
+      "data": {
+       "base": 60,
+       "pct": 10,
+       "isIncrease": true,
+       "change": 6,
+       "ans": 66
+      }
      }
     },
     {
@@ -3579,6 +3799,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "40% increase on 100",
+      "data": {
+       "base": 100,
+       "pct": 40,
+       "isIncrease": true,
+       "change": 40,
+       "ans": 140
+      }
      }
     },
     {
@@ -3596,6 +3827,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "30% increase on 80",
+      "data": {
+       "base": 80,
+       "pct": 30,
+       "isIncrease": true,
+       "change": 24,
+       "ans": 104
+      }
      }
     },
     {
@@ -3613,6 +3855,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "15% increase on 200",
+      "data": {
+       "base": 200,
+       "pct": 15,
+       "isIncrease": true,
+       "change": 30,
+       "ans": 230
+      }
      }
     },
     {
@@ -3630,6 +3883,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "40% increase on 50",
+      "data": {
+       "base": 50,
+       "pct": 40,
+       "isIncrease": true,
+       "change": 20,
+       "ans": 70
+      }
      }
     },
     {
@@ -3647,6 +3911,17 @@
       "qb_skill": "D.2",
       "qb_family": "MATH.RP.PERCENT.CHANGE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "bar_model",
+      "caption": "10% increase on 40",
+      "data": {
+       "base": 40,
+       "pct": 10,
+       "isIncrease": true,
+       "change": 4,
+       "ans": 44
+      }
      }
     }
    ]
@@ -3655,7 +3930,7 @@
    "code": "MTH1W.MIHUR.D.4",
    "name": "Metric & imperial unit conversions (proportions)",
    "description": "Convert m↔ft, gal↔L, kg↔lb, mi↔km, and fl oz↔mL using cross-multiplication proportions from a reference chart.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.MD.CONVERSION",
     "name": "Metric & imperial unit conversions (proportions)",
@@ -3840,6 +4115,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Radius shown: r = 5 in.",
+      "data": {
+       "value": 5,
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 0
+      }
      }
     },
     {
@@ -3857,6 +4142,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Diameter shown (divide by 2 to get radius r = 3 m).",
+      "data": {
+       "value": 6,
+       "isDiameter": true,
+       "unit": "m",
+       "angle": 150
+      }
      }
     },
     {
@@ -3874,6 +4169,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Radius shown: r = 3 in.",
+      "data": {
+       "value": 3,
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 120
+      }
      }
     },
     {
@@ -3891,6 +4196,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Diameter shown (divide by 2 to get radius r = 4 cm).",
+      "data": {
+       "value": 8,
+       "isDiameter": true,
+       "unit": "cm",
+       "angle": 90
+      }
      }
     },
     {
@@ -3908,6 +4223,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Radius shown: r = 6 in.",
+      "data": {
+       "value": 6,
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 60
+      }
      }
     },
     {
@@ -3925,6 +4250,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Diameter shown (divide by 2 to get radius r = 7 in).",
+      "data": {
+       "value": 14,
+       "isDiameter": true,
+       "unit": "in",
+       "angle": 60
+      }
      }
     },
     {
@@ -3942,6 +4277,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Radius shown: r = 6 in.",
+      "data": {
+       "value": 6,
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 120
+      }
      }
     },
     {
@@ -3959,6 +4304,16 @@
       "qb_skill": "G.4",
       "qb_family": "MATH.GEO.CIRCLE.CIRCUM_AREA",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Radius shown: r = 6 cm.",
+      "data": {
+       "value": 6,
+       "isDiameter": false,
+       "unit": "cm",
+       "angle": 30
+      }
      }
     }
    ]
@@ -3996,6 +4351,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Supplementary angles on a straight line sum to 180°.",
+      "data": {
+       "kind": "supplementary",
+       "given": 89
+      }
      }
     },
     {
@@ -4013,6 +4376,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Vertical angles across intersecting lines are equal.",
+      "data": {
+       "kind": "vertical",
+       "given": 49
+      }
      }
     },
     {
@@ -4030,6 +4401,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Supplementary angles on a straight line sum to 180°.",
+      "data": {
+       "kind": "supplementary",
+       "given": 62
+      }
      }
     },
     {
@@ -4047,6 +4426,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Supplementary angles on a straight line sum to 180°.",
+      "data": {
+       "kind": "supplementary",
+       "given": 81
+      }
      }
     },
     {
@@ -4064,6 +4451,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Vertical angles across intersecting lines are equal.",
+      "data": {
+       "kind": "vertical",
+       "given": 35
+      }
      }
     },
     {
@@ -4081,6 +4476,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Complementary angles sum to 90°.",
+      "data": {
+       "kind": "complementary",
+       "given": 23
+      }
      }
     },
     {
@@ -4098,6 +4501,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Complementary angles sum to 90°.",
+      "data": {
+       "kind": "complementary",
+       "given": 25
+      }
      }
     },
     {
@@ -4115,6 +4526,14 @@
       "qb_skill": "G.5",
       "qb_family": "MATH.GEO.ANGLE.PAIR",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_angle_pair",
+      "caption": "Complementary angles sum to 90°.",
+      "data": {
+       "kind": "complementary",
+       "given": 55
+      }
      }
     }
    ]
@@ -4123,7 +4542,7 @@
    "code": "MTH1W.MIHUR.G.6",
    "name": "Parallel lines cut by a transversal",
    "description": "Parametrized corresponding, alternate interior, and same-side interior angle diagrams.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.PARALLEL",
     "name": "Parallel lines cut by a transversal",
@@ -4152,6 +4571,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: same-side interior angles",
+      "data": {
+       "relation": "same-side interior",
+       "given": 60
+      }
      }
     },
     {
@@ -4169,6 +4596,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: corresponding angles",
+      "data": {
+       "relation": "corresponding",
+       "given": 100
+      }
      }
     },
     {
@@ -4186,6 +4621,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: alternate interior angles",
+      "data": {
+       "relation": "alternate interior",
+       "given": 78
+      }
      }
     },
     {
@@ -4203,6 +4646,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: corresponding angles",
+      "data": {
+       "relation": "corresponding",
+       "given": 98
+      }
      }
     },
     {
@@ -4220,6 +4671,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: alternate interior angles",
+      "data": {
+       "relation": "alternate interior",
+       "given": 56
+      }
      }
     },
     {
@@ -4237,6 +4696,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: same-side interior angles",
+      "data": {
+       "relation": "same-side interior",
+       "given": 118
+      }
      }
     },
     {
@@ -4254,6 +4721,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: corresponding angles",
+      "data": {
+       "relation": "corresponding",
+       "given": 59
+      }
      }
     },
     {
@@ -4271,6 +4746,14 @@
       "qb_skill": "G.6",
       "qb_family": "MATH.GEO.TRANSVERSAL",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "transversal",
+      "caption": "Relationship highlighted: corresponding angles",
+      "data": {
+       "relation": "corresponding",
+       "given": 105
+      }
      }
     }
    ]
@@ -4279,7 +4762,7 @@
    "code": "MTH1W.MIHUR.G.7",
    "name": "Pythagorean theorem (random orientation & vertices)",
    "description": "Find the hypotenuse or missing leg using exact scaled Pythagorean triples across flipped orientations.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.PYTHAGOREAN",
     "name": "Pythagorean theorem (random orientation & vertices)",
@@ -4308,6 +4791,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at A",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "4",
+       "cLabel": "x",
+       "vertices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "flipX": true,
+       "flipY": true
+      }
      }
     },
     {
@@ -4325,6 +4824,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at A",
+      "data": {
+       "aLabel": "16",
+       "bLabel": "30",
+       "cLabel": "x",
+       "vertices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "flipX": false,
+       "flipY": false
+      }
      }
     },
     {
@@ -4342,6 +4857,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at K",
+      "data": {
+       "aLabel": "7",
+       "bLabel": "24",
+       "cLabel": "x",
+       "vertices": [
+        "K",
+        "L",
+        "M"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -4359,6 +4890,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at P",
+      "data": {
+       "aLabel": "5",
+       "bLabel": "x",
+       "cLabel": "13",
+       "vertices": [
+        "P",
+        "Q",
+        "R"
+       ],
+       "flipX": true,
+       "flipY": false
+      }
      }
     },
     {
@@ -4376,6 +4923,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at K",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "4",
+       "cLabel": "x",
+       "vertices": [
+        "K",
+        "L",
+        "M"
+       ],
+       "flipX": true,
+       "flipY": true
+      }
      }
     },
     {
@@ -4393,6 +4956,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at P",
+      "data": {
+       "aLabel": "14",
+       "bLabel": "x",
+       "cLabel": "50",
+       "vertices": [
+        "P",
+        "Q",
+        "R"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -4410,6 +4989,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at K",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "4",
+       "cLabel": "x",
+       "vertices": [
+        "K",
+        "L",
+        "M"
+       ],
+       "flipX": true,
+       "flipY": false
+      }
      }
     },
     {
@@ -4427,6 +5022,22 @@
       "qb_skill": "G.7",
       "qb_family": "MATH.GEO.PYTHAGOREAN",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Apply a² + b² = c² with right angle at D",
+      "data": {
+       "aLabel": "8",
+       "bLabel": "15",
+       "cLabel": "x",
+       "vertices": [
+        "D",
+        "E",
+        "F"
+       ],
+       "flipX": true,
+       "flipY": true
+      }
      }
     }
    ]
@@ -4435,7 +5046,7 @@
    "code": "MTH1W.MIHUR.G.9",
    "name": "Distance between two points on a coordinate plane",
    "description": "Cartesian grid with plotted labeled points and dashed rise/run right triangle guide.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.COORDINATE",
     "name": "Distance between two points on a coordinate plane",
@@ -4464,6 +5075,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": 1,
+        "y1": -5,
+        "x2": -5,
+        "y2": 3,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": 1,
+         "y": -5,
+         "label": "A(1,-5)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -5,
+         "y": 3,
+         "label": "B(-5,3)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4481,6 +5119,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": 4,
+        "y1": 2,
+        "x2": 0,
+        "y2": -1,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": 4,
+         "y": 2,
+         "label": "A(4,2)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 0,
+         "y": -1,
+         "label": "B(0,-1)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4498,6 +5163,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": 5,
+        "y1": 4,
+        "x2": -3,
+        "y2": -2,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": 5,
+         "y": 4,
+         "label": "A(5,4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -3,
+         "y": -2,
+         "label": "B(-3,-2)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4515,6 +5207,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": -5,
+        "y1": 4,
+        "x2": 1,
+        "y2": -4,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": -5,
+         "y": 4,
+         "label": "A(-5,4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 1,
+         "y": -4,
+         "label": "B(1,-4)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4532,6 +5251,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": -4,
+        "y1": -4,
+        "x2": 2,
+        "y2": 4,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": -4,
+         "y": -4,
+         "label": "A(-4,-4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 2,
+         "y": 4,
+         "label": "B(2,4)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4549,6 +5295,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": 2,
+        "y1": 5,
+        "x2": -4,
+        "y2": -3,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": 2,
+         "y": 5,
+         "label": "A(2,5)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -4,
+         "y": -3,
+         "label": "B(-4,-3)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4566,6 +5339,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": 1,
+        "y1": 1,
+        "x2": 5,
+        "y2": 4,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": 1,
+         "y": 1,
+         "label": "A(1,1)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 5,
+         "y": 4,
+         "label": "B(5,4)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -4583,6 +5383,33 @@
       "qb_skill": "G.9",
       "qb_family": "MATH.GEO.COORD.DISTANCE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Dashed segments show horizontal run (Δx) and vertical rise (Δy).",
+      "data": {
+       "segment": {
+        "x1": -4,
+        "y1": -1,
+        "x2": 4,
+        "y2": 5,
+        "showRiseRun": true
+       },
+       "points": [
+        {
+         "x": -4,
+         "y": -1,
+         "label": "A(-4,-1)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 4,
+         "y": 5,
+         "label": "B(4,5)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     }
    ]
@@ -4591,7 +5418,7 @@
    "code": "MTH1W.MIHUR.G.10",
    "name": "Similar triangles and scale factor",
    "description": "Side-by-side scaled ΔABC ~ ΔDEF diagrams with randomized dimensions and exact proportional answers.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.SIMILARITY",
     "name": "Similar triangles and scale factor",
@@ -4620,6 +5447,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 7,
+       "b1": 9,
+       "a2": 14
+      }
      }
     },
     {
@@ -4637,6 +5473,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 7,
+       "b1": 11,
+       "a2": 14
+      }
      }
     },
     {
@@ -4654,6 +5499,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 6,
+       "b1": 8,
+       "a2": 12
+      }
      }
     },
     {
@@ -4671,6 +5525,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 7,
+       "b1": 9,
+       "a2": 14
+      }
      }
     },
     {
@@ -4688,6 +5551,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 6,
+       "b1": 8,
+       "a2": 24
+      }
      }
     },
     {
@@ -4705,6 +5577,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 5,
+       "b1": 9,
+       "a2": 15
+      }
      }
     },
     {
@@ -4722,6 +5603,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 6,
+       "b1": 10,
+       "a2": 24
+      }
      }
     },
     {
@@ -4739,6 +5629,15 @@
       "qb_skill": "G.10",
       "qb_family": "MATH.GEO.SIMILAR.TRIANGLES",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "similar_triangles",
+      "caption": "Corresponding sides are proportional by a constant scale factor.",
+      "data": {
+       "a1": 6,
+       "b1": 9,
+       "a2": 24
+      }
      }
     }
    ]
@@ -4747,7 +5646,7 @@
    "code": "MTH1W.MIHUR.G.12",
    "name": "Exterior angle theorem of a triangle",
    "description": "Dynamic triangle with extended base ray and randomized remote interior angles.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.ANGLES",
     "name": "Exterior angle theorem of a triangle",
@@ -4776,6 +5675,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 33,
+       "b": 62
+      }
      }
     },
     {
@@ -4793,6 +5700,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 70,
+       "b": 82
+      }
      }
     },
     {
@@ -4810,6 +5725,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 75,
+       "b": 70
+      }
      }
     },
     {
@@ -4827,6 +5750,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 31,
+       "b": 79
+      }
      }
     },
     {
@@ -4844,6 +5775,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 32,
+       "b": 40
+      }
      }
     },
     {
@@ -4861,6 +5800,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 41,
+       "b": 36
+      }
      }
     },
     {
@@ -4878,6 +5825,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 53,
+       "b": 65
+      }
      }
     },
     {
@@ -4895,6 +5850,14 @@
       "qb_skill": "G.12",
       "qb_family": "MATH.GEO.EXTERIOR.ANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "exterior_angle",
+      "caption": "An exterior angle equals the sum of the two remote interior angles.",
+      "data": {
+       "a": 40,
+       "b": 59
+      }
      }
     }
    ]
@@ -4932,6 +5895,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 74,
+       "b": 47
+      }
      }
     },
     {
@@ -4949,6 +5920,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 66,
+       "b": 71
+      }
      }
     },
     {
@@ -4966,6 +5945,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 61,
+       "b": 79
+      }
      }
     },
     {
@@ -4983,6 +5970,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 27,
+       "b": 73
+      }
      }
     },
     {
@@ -5000,6 +5995,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 81,
+       "b": 41
+      }
      }
     },
     {
@@ -5017,6 +6020,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 72,
+       "b": 59
+      }
      }
     },
     {
@@ -5034,6 +6045,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 25,
+       "b": 91
+      }
      }
     },
     {
@@ -5051,6 +6070,14 @@
       "qb_skill": "E.1",
       "qb_family": "MATH.G.ANGLE.TRIANGLE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "triangle",
+      "caption": "Interior angle sum = 180°",
+      "data": {
+       "a": 42,
+       "b": 52
+      }
      }
     }
    ]
@@ -5059,7 +6086,7 @@
    "code": "MTH1W.MIHUR.G.13",
    "name": "Interior angle sum of n-sided polygons",
    "description": "Reusable parametrized polygon family using (n − 2) × 180° across rotated pentagons through dodecagons.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.POLYGONS",
     "name": "Interior angle sum of n-sided polygons",
@@ -5088,6 +6115,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 3 triangles from one vertex: (5 − 2) × 180°.",
+      "data": {
+       "sides": 5,
+       "rotation": 0,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5105,6 +6142,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 6 triangles from one vertex: (8 − 2) × 180°.",
+      "data": {
+       "sides": 8,
+       "rotation": 0,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5122,6 +6169,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 4 triangles from one vertex: (6 − 2) × 180°.",
+      "data": {
+       "sides": 6,
+       "rotation": 125,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5139,6 +6196,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 5 triangles from one vertex: (7 − 2) × 180°.",
+      "data": {
+       "sides": 7,
+       "rotation": 25,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5156,6 +6223,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 6 triangles from one vertex: (8 − 2) × 180°.",
+      "data": {
+       "sides": 8,
+       "rotation": 50,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5173,6 +6250,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 6 triangles from one vertex: (8 − 2) × 180°.",
+      "data": {
+       "sides": 8,
+       "rotation": 75,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5190,6 +6277,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 5 triangles from one vertex: (7 − 2) × 180°.",
+      "data": {
+       "sides": 7,
+       "rotation": 125,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     },
     {
@@ -5207,6 +6304,16 @@
       "qb_skill": "G.13",
       "qb_family": "MATH.GEO.NGON.ANGLE_SUM",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "polygon_id",
+      "caption": "Divide into 4 triangles from one vertex: (6 − 2) × 180°.",
+      "data": {
+       "sides": 6,
+       "rotation": 25,
+       "color": "#087ea4",
+       "showVertices": true
+      }
      }
     }
    ]
@@ -5215,7 +6322,7 @@
    "code": "MTH1W.MIHUR.G.14",
    "name": "Midpoint of a segment on a coordinate plane",
    "description": "Cartesian grid showing endpoints A and B; find the exact x- or y-coordinate of midpoint M.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.COORDINATE",
     "name": "Midpoint of a segment on a coordinate plane",
@@ -5244,6 +6351,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": 1,
+        "y1": -1,
+        "x2": -3,
+        "y2": 3,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 1,
+         "y": -1,
+         "label": "A(1,-1)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -3,
+         "y": 3,
+         "label": "B(-3,3)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5261,6 +6395,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": -3,
+        "y1": 1,
+        "x2": -5,
+        "y2": -1,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": -3,
+         "y": 1,
+         "label": "A(-3,1)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -5,
+         "y": -1,
+         "label": "B(-5,-1)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5278,6 +6439,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": 0,
+        "y1": 1,
+        "x2": 2,
+        "y2": -1,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 0,
+         "y": 1,
+         "label": "A(0,1)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 2,
+         "y": -1,
+         "label": "B(2,-1)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5295,6 +6483,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": 0,
+        "y1": 3,
+        "x2": 4,
+        "y2": -1,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 0,
+         "y": 3,
+         "label": "A(0,3)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 4,
+         "y": -1,
+         "label": "B(4,-1)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5312,6 +6527,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": 0,
+        "y1": 3,
+        "x2": -4,
+        "y2": 5,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 0,
+         "y": 3,
+         "label": "A(0,3)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -4,
+         "y": 5,
+         "label": "B(-4,5)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5329,6 +6571,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": -4,
+        "y1": 2,
+        "x2": -5,
+        "y2": 0,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": -4,
+         "y": 2,
+         "label": "A(-4,2)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -5,
+         "y": 0,
+         "label": "B(-5,0)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5346,6 +6615,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": -4,
+        "y1": 4,
+        "x2": 0,
+        "y2": 0,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": -4,
+         "y": 4,
+         "label": "A(-4,4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 0,
+         "y": 0,
+         "label": "B(0,0)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5363,6 +6659,33 @@
       "qb_skill": "G.14",
       "qb_family": "MATH.GEO.COORD.MIDPOINT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the coordinates of endpoints A and B.",
+      "data": {
+       "segment": {
+        "x1": 1,
+        "y1": 1,
+        "x2": -1,
+        "y2": -3,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 1,
+         "y": 1,
+         "label": "A(1,1)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -1,
+         "y": -3,
+         "label": "B(-1,-3)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     }
    ]
@@ -5371,7 +6694,7 @@
    "code": "MTH1W.MIHUR.G.15",
    "name": "Translate coordinates of a triangle",
    "description": "Pre-image triangle on a live coordinate plane; apply (x + a, y + b) to find an image coordinate.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.TRANSFORMATIONS",
     "name": "Translate coordinates of a triangle",
@@ -5400,6 +6723,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": 0,
+         "y": 1
+        },
+        {
+         "x": -1,
+         "y": -1
+        },
+        {
+         "x": 1,
+         "y": 2
+        }
+       ],
+       "points": [
+        {
+         "x": 0,
+         "y": 1,
+         "label": "A(0,1)",
+         "color": "#b45309"
+        },
+        {
+         "x": -1,
+         "y": -1,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": 1,
+         "y": 2,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5417,6 +6780,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": 0,
+         "y": -2
+        },
+        {
+         "x": 2,
+         "y": -1
+        },
+        {
+         "x": -2,
+         "y": 4
+        }
+       ],
+       "points": [
+        {
+         "x": 0,
+         "y": -2,
+         "label": "A(0,-2)",
+         "color": "#b45309"
+        },
+        {
+         "x": 2,
+         "y": -1,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": -2,
+         "y": 4,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5434,6 +6837,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": -4,
+         "y": 0
+        },
+        {
+         "x": -1,
+         "y": -3
+        },
+        {
+         "x": -2,
+         "y": 2
+        }
+       ],
+       "points": [
+        {
+         "x": -4,
+         "y": 0,
+         "label": "A(-4,0)",
+         "color": "#b45309"
+        },
+        {
+         "x": -1,
+         "y": -3,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": -2,
+         "y": 2,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5451,6 +6894,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": 0,
+         "y": -3
+        },
+        {
+         "x": 1,
+         "y": -3
+        },
+        {
+         "x": -3,
+         "y": 3
+        }
+       ],
+       "points": [
+        {
+         "x": 0,
+         "y": -3,
+         "label": "A(0,-3)",
+         "color": "#b45309"
+        },
+        {
+         "x": 1,
+         "y": -3,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": -3,
+         "y": 3,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5468,6 +6951,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": -1,
+         "y": -3
+        },
+        {
+         "x": 2,
+         "y": -2
+        },
+        {
+         "x": -2,
+         "y": 2
+        }
+       ],
+       "points": [
+        {
+         "x": -1,
+         "y": -3,
+         "label": "A(-1,-3)",
+         "color": "#b45309"
+        },
+        {
+         "x": 2,
+         "y": -2,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": -2,
+         "y": 2,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5485,6 +7008,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": -2,
+         "y": -2
+        },
+        {
+         "x": -1,
+         "y": 1
+        },
+        {
+         "x": -2,
+         "y": 4
+        }
+       ],
+       "points": [
+        {
+         "x": -2,
+         "y": -2,
+         "label": "A(-2,-2)",
+         "color": "#b45309"
+        },
+        {
+         "x": -1,
+         "y": 1,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": -2,
+         "y": 4,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5502,6 +7065,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": -4,
+         "y": -1
+        },
+        {
+         "x": 0,
+         "y": 1
+        },
+        {
+         "x": -3,
+         "y": 3
+        }
+       ],
+       "points": [
+        {
+         "x": -4,
+         "y": -1,
+         "label": "A(-4,-1)",
+         "color": "#b45309"
+        },
+        {
+         "x": 0,
+         "y": 1,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": -3,
+         "y": 3,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     },
     {
@@ -5519,6 +7122,46 @@
       "qb_skill": "G.15",
       "qb_family": "MATH.GEO.TRANSFORM.TRANSLATE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Pre-image ΔABC shown before translation.",
+      "data": {
+       "polygon": [
+        {
+         "x": -1,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": -2
+        },
+        {
+         "x": 1,
+         "y": 3
+        }
+       ],
+       "points": [
+        {
+         "x": -1,
+         "y": 0,
+         "label": "A(-1,0)",
+         "color": "#b45309"
+        },
+        {
+         "x": 0,
+         "y": -2,
+         "label": "B",
+         "color": "#087ea4"
+        },
+        {
+         "x": 1,
+         "y": 3,
+         "label": "C",
+         "color": "#087ea4"
+        }
+       ]
+      }
      }
     }
    ]
@@ -5527,7 +7170,7 @@
    "code": "MTH1W.MIHUR.G.16",
    "name": "Find circle radius from circumference or area",
    "description": "Inverse circle geometry: given exact C = kπ or A = kπ, recover radius r without memorizing.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.CIRCLE",
     "name": "Find circle radius from circumference or area",
@@ -5556,6 +7199,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given A = 16π in²",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 90
+      }
      }
     },
     {
@@ -5573,6 +7226,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given C = 14π cm",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "cm",
+       "angle": 90
+      }
      }
     },
     {
@@ -5590,6 +7253,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given A = 4π in²",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 0
+      }
      }
     },
     {
@@ -5607,6 +7280,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given A = 49π in²",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "in",
+       "angle": 60
+      }
      }
     },
     {
@@ -5624,6 +7307,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given A = 49π m²",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "m",
+       "angle": 90
+      }
      }
     },
     {
@@ -5641,6 +7334,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given C = 10π m",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "m",
+       "angle": 150
+      }
      }
     },
     {
@@ -5658,6 +7361,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given C = 6π m",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "m",
+       "angle": 90
+      }
      }
     },
     {
@@ -5675,6 +7388,16 @@
       "qb_skill": "G.16",
       "qb_family": "MATH.GEO.CIRCLE.INVERSE_RADIUS",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "circle_diagram",
+      "caption": "Given C = 10π cm",
+      "data": {
+       "value": "?",
+       "isDiameter": false,
+       "unit": "cm",
+       "angle": 150
+      }
      }
     }
    ]
@@ -5683,7 +7406,7 @@
    "code": "MTH1W.MIHUR.G.17",
    "name": "Find segment midpoint as ordered pair (x, y)",
    "description": "Cartesian grid showing endpoints A and B; enter the full midpoint ordered pair (x, y) using integers or halves.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.COORDINATE",
     "name": "Find segment midpoint as ordered pair (x, y)",
@@ -5712,6 +7435,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": 3,
+        "y1": -2,
+        "x2": -1,
+        "y2": -4,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 3,
+         "y": -2,
+         "label": "A(3,-2)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -1,
+         "y": -4,
+         "label": "B(-1,-4)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5729,6 +7479,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": 4,
+        "y1": 0,
+        "x2": 2,
+        "y2": -2,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 4,
+         "y": 0,
+         "label": "A(4,0)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 2,
+         "y": -2,
+         "label": "B(2,-2)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5746,6 +7523,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": 4,
+        "y1": -5,
+        "x2": 5,
+        "y2": -5,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 4,
+         "y": -5,
+         "label": "A(4,-5)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 5,
+         "y": -5,
+         "label": "B(5,-5)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5763,6 +7567,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": 1,
+        "y1": 4,
+        "x2": 5,
+        "y2": 5,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 1,
+         "y": 4,
+         "label": "A(1,4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 5,
+         "y": 5,
+         "label": "B(5,5)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5780,6 +7611,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": 2,
+        "y1": -4,
+        "x2": 0,
+        "y2": -2,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 2,
+         "y": -4,
+         "label": "A(2,-4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 0,
+         "y": -2,
+         "label": "B(0,-2)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5797,6 +7655,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": 4,
+        "y1": 4,
+        "x2": 0,
+        "y2": 0,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": 4,
+         "y": 4,
+         "label": "A(4,4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": 0,
+         "y": 0,
+         "label": "B(0,0)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5814,6 +7699,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": -5,
+        "y1": 4,
+        "x2": -5,
+        "y2": 2,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": -5,
+         "y": 4,
+         "label": "A(-5,4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -5,
+         "y": 2,
+         "label": "B(-5,2)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     },
     {
@@ -5831,6 +7743,33 @@
       "qb_skill": "G.17",
       "qb_family": "MATH.GEO.COORD.MIDPOINT_PAIR",
       "qb_contract": "ORDERED_PAIR_V1"
+     },
+     "visual": {
+      "type": "coordinate_grid",
+      "caption": "Midpoint M averages the x-coordinates and the y-coordinates.",
+      "data": {
+       "segment": {
+        "x1": -3,
+        "y1": -4,
+        "x2": -1,
+        "y2": -2,
+        "showRiseRun": false
+       },
+       "points": [
+        {
+         "x": -3,
+         "y": -4,
+         "label": "A(-3,-4)",
+         "color": "#087ea4"
+        },
+        {
+         "x": -1,
+         "y": -2,
+         "label": "B(-1,-2)",
+         "color": "#059669"
+        }
+       ]
+      }
      }
     }
    ]
@@ -5839,7 +7778,7 @@
    "code": "MTH1W.MIHUR.G.18",
    "name": "Pythagorean theorem (exact simplified radicals)",
    "description": "Find missing hypotenuse or leg lengths in exact simplified a√b form with unsimplified-radical diagnostics.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.PYTHAGOREAN",
     "name": "Pythagorean theorem (exact simplified radicals)",
@@ -5868,6 +7807,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "1",
+       "bLabel": "1",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": true,
+       "flipY": true
+      }
      }
     },
     {
@@ -5885,6 +7840,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "4",
+       "bLabel": "2",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -5902,6 +7873,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "3",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -5919,6 +7906,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "4",
+       "bLabel": "4",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -5936,6 +7939,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "3",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": false,
+       "flipY": false
+      }
      }
     },
     {
@@ -5953,6 +7972,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "3",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": true,
+       "flipY": false
+      }
      }
     },
     {
@@ -5970,6 +8005,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "2",
+       "bLabel": "1",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -5987,6 +8038,22 @@
       "qb_skill": "G.18",
       "qb_family": "MATH.GEO.PYTHAG.RADICAL",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "Exact simplified radical required (no decimal rounding).",
+      "data": {
+       "aLabel": "3",
+       "bLabel": "5",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "flipX": false,
+       "flipY": true
+      }
      }
     }
    ]
@@ -5995,7 +8062,7 @@
    "code": "MTH1W.MIHUR.G.19",
    "name": "Special right triangles (45-45-90 & 30-60-90)",
    "description": "Determine exact side lengths using √2 and √3 special right-triangle ratios with live rotated diagrams.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.SPECIAL_RIGHT",
     "name": "Special right triangles (45-45-90 & 30-60-90)",
@@ -6024,6 +8091,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "45°-45°-90° ratio: legs : hypotenuse = 1 : 1 : √2",
+      "data": {
+       "aLabel": "8",
+       "bLabel": "8",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "45°",
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -6041,6 +8125,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "30°-60°-90° ratio: short : long : hypotenuse = 1 : √3 : 2",
+      "data": {
+       "aLabel": "4",
+       "bLabel": "x",
+       "cLabel": "?",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "30°",
+       "flipX": true,
+       "flipY": false
+      }
      }
     },
     {
@@ -6058,6 +8159,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "30°-60°-90° ratio: short : long : hypotenuse = 1 : √3 : 2",
+      "data": {
+       "aLabel": "4",
+       "bLabel": "?",
+       "cLabel": "8",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "30°",
+       "flipX": true,
+       "flipY": true
+      }
      }
     },
     {
@@ -6075,6 +8193,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "45°-45°-90° ratio: legs : hypotenuse = 1 : 1 : √2",
+      "data": {
+       "aLabel": "4",
+       "bLabel": "4",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "45°",
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -6092,6 +8227,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "30°-60°-90° ratio: short : long : hypotenuse = 1 : √3 : 2",
+      "data": {
+       "aLabel": "5",
+       "bLabel": "?",
+       "cLabel": "10",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "30°",
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -6109,6 +8261,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "45°-45°-90° ratio: legs : hypotenuse = 1 : 1 : √2",
+      "data": {
+       "aLabel": "7",
+       "bLabel": "7",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "45°",
+       "flipX": false,
+       "flipY": true
+      }
      }
     },
     {
@@ -6126,6 +8295,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "45°-45°-90° ratio: legs : hypotenuse = 1 : 1 : √2",
+      "data": {
+       "aLabel": "4",
+       "bLabel": "4",
+       "cLabel": "c",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "45°",
+       "flipX": true,
+       "flipY": true
+      }
      }
     },
     {
@@ -6143,6 +8329,23 @@
       "qb_skill": "G.19",
       "qb_family": "MATH.GEO.SPECIAL.RIGHT",
       "qb_contract": "EXACT_RADICAL_V1"
+     },
+     "visual": {
+      "type": "qb_right_triangle",
+      "caption": "30°-60°-90° ratio: short : long : hypotenuse = 1 : √3 : 2",
+      "data": {
+       "aLabel": "6",
+       "bLabel": "x",
+       "cLabel": "?",
+       "vertices": [
+        "C",
+        "A",
+        "B"
+       ],
+       "theta": "30°",
+       "flipX": false,
+       "flipY": true
+      }
      }
     }
    ]
@@ -6180,6 +8383,18 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Split along the dashed line into two rectangles",
+      "data": {
+       "shape": "l_shape",
+       "w": 17,
+       "h": 8,
+       "topW": 13,
+       "rightH": 6,
+       "unit": "ft"
+      }
      }
     },
     {
@@ -6197,6 +8412,15 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Remember: radius r = d ÷ 2 = 4 cm",
+      "data": {
+       "shape": "semicircle",
+       "d": 8,
+       "unit": "cm"
+      }
      }
     },
     {
@@ -6214,6 +8438,18 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Split along the dashed line into two rectangles",
+      "data": {
+       "shape": "l_shape",
+       "w": 13,
+       "h": 10,
+       "topW": 5,
+       "rightH": 3,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6231,6 +8467,15 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Remember: radius r = d ÷ 2 = 6 m",
+      "data": {
+       "shape": "semicircle",
+       "d": 12,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6248,6 +8493,18 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Split along the dashed line into two rectangles",
+      "data": {
+       "shape": "l_shape",
+       "w": 18,
+       "h": 14,
+       "topW": 7,
+       "rightH": 12,
+       "unit": "cm"
+      }
      }
     },
     {
@@ -6265,6 +8522,15 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Remember: radius r = d ÷ 2 = 4 m",
+      "data": {
+       "shape": "semicircle",
+       "d": 8,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6282,6 +8548,18 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Split along the dashed line into two rectangles",
+      "data": {
+       "shape": "l_shape",
+       "w": 15,
+       "h": 10,
+       "topW": 9,
+       "rightH": 3,
+       "unit": "ft"
+      }
      }
     },
     {
@@ -6299,6 +8577,15 @@
       "qb_skill": "G.20",
       "qb_family": "MATH.GEO.COMPOSITE.2D",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "composite_2d",
+      "caption": "Remember: radius r = d ÷ 2 = 10 ft",
+      "data": {
+       "shape": "semicircle",
+       "d": 20,
+       "unit": "ft"
+      }
      }
     }
    ]
@@ -6307,7 +8594,7 @@
    "code": "MTH1W.MIHUR.G.21",
    "name": "Cylinders & cones: volume, SA & inverse height",
    "description": "Use V_cone = V_cyl / 3, Pythagorean slant height, and inverse formulas with live 3D diagrams (answers in π or rounded).",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.VOLUME_SA_3D",
     "name": "Cylinders & cones: volume, SA & inverse height",
@@ -6336,6 +8623,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "V = πr²h",
+      "data": {
+       "solid": "cylinder",
+       "r": 8,
+       "h": 10,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6353,6 +8650,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "SA = 2πr² + 2πrh",
+      "data": {
+       "solid": "cylinder",
+       "r": 6,
+       "h": 8,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6370,6 +8677,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "V = πr²h",
+      "data": {
+       "solid": "cylinder",
+       "r": 8,
+       "h": 7,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6387,6 +8704,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "SA = 2πr² + 2πrh",
+      "data": {
+       "solid": "cylinder",
+       "r": 4,
+       "h": 9,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6404,6 +8731,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "V = πr²h",
+      "data": {
+       "solid": "cylinder",
+       "r": 3,
+       "h": 10,
+       "unit": "m"
+      }
      }
     },
     {
@@ -6421,6 +8758,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "SA = 2πr² + 2πrh",
+      "data": {
+       "solid": "cylinder",
+       "r": 7,
+       "h": 6,
+       "unit": "cm"
+      }
      }
     },
     {
@@ -6438,6 +8785,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "V = πr²h",
+      "data": {
+       "solid": "cylinder",
+       "r": 3,
+       "h": 7,
+       "unit": "cm"
+      }
      }
     },
     {
@@ -6455,6 +8812,16 @@
       "qb_skill": "G.21",
       "qb_family": "MATH.GEO.CYLINDER_CONE",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "cylinder_cone_3d",
+      "caption": "SA = 2πr² + 2πrh",
+      "data": {
+       "solid": "cylinder",
+       "r": 6,
+       "h": 6,
+       "unit": "m"
+      }
      }
     }
    ]
@@ -6463,7 +8830,7 @@
    "code": "MTH1W.MIHUR.G.22",
    "name": "Composite 3D solids & dimension scaling",
    "description": "Cone-on-cylinder volume & exposed surface area, plus how doubling/tripling sides affects P (×k), A (×k²), and V (×k³).",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.G.COMPOSITE_3D",
     "name": "Composite 3D solids & dimension scaling",
@@ -6619,7 +8986,7 @@
    "code": "MTH1W.MIHUR.E.2",
    "name": "Calculate mean, median, and range",
    "description": "Interpret small data sets to determine measures of center and spread.",
-   "difficulty_level": 9,
+   "difficulty_level": 10,
    "canonical": {
     "code": "MATH.SP.CENTER_SPREAD",
     "name": "Calculate mean, median, and range",
@@ -6804,6 +9171,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=15, Q1=23, Q2=31, Q3=41, Max=47",
+      "data": {
+       "axisMin": 10,
+       "axisMax": 50,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 15,
+         "q1": 23,
+         "median": 31,
+         "q3": 41,
+         "max": 47
+        }
+       ]
+      }
      }
     },
     {
@@ -6821,6 +9207,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=22, Q1=29, Q2=41, Q3=47, Max=62",
+      "data": {
+       "axisMin": 20,
+       "axisMax": 70,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 22,
+         "q1": 29,
+         "median": 41,
+         "q3": 47,
+         "max": 62
+        }
+       ]
+      }
      }
     },
     {
@@ -6838,6 +9243,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=25, Q1=32, Q2=44, Q3=54, Max=61",
+      "data": {
+       "axisMin": 20,
+       "axisMax": 70,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 25,
+         "q1": 32,
+         "median": 44,
+         "q3": 54,
+         "max": 61
+        }
+       ]
+      }
      }
     },
     {
@@ -6855,6 +9279,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=30, Q1=39, Q2=50, Q3=61, Max=69",
+      "data": {
+       "axisMin": 30,
+       "axisMax": 70,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 30,
+         "q1": 39,
+         "median": 50,
+         "q3": 61,
+         "max": 69
+        }
+       ]
+      }
      }
     },
     {
@@ -6872,6 +9315,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=22, Q1=34, Q2=43, Q3=57, Max=69",
+      "data": {
+       "axisMin": 20,
+       "axisMax": 70,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 22,
+         "q1": 34,
+         "median": 43,
+         "q3": 57,
+         "max": 69
+        }
+       ]
+      }
      }
     },
     {
@@ -6889,6 +9351,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=25, Q1=37, Q2=45, Q3=59, Max=65",
+      "data": {
+       "axisMin": 20,
+       "axisMax": 70,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 25,
+         "q1": 37,
+         "median": 45,
+         "q3": 59,
+         "max": 65
+        }
+       ]
+      }
      }
     },
     {
@@ -6906,6 +9387,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=29, Q1=36, Q2=46, Q3=59, Max=71",
+      "data": {
+       "axisMin": 20,
+       "axisMax": 80,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 29,
+         "q1": 36,
+         "median": 46,
+         "q3": 59,
+         "max": 71
+        }
+       ]
+      }
      }
     },
     {
@@ -6923,6 +9423,25 @@
       "qb_skill": "E.4",
       "qb_family": "MATH.DATA.BOXPLOT",
       "qb_contract": "NUMERIC_EXACT_V1"
+     },
+     "visual": {
+      "type": "box_plot",
+      "caption": "5-number summary: Min=12, Q1=22, Q2=34, Q3=42, Max=50",
+      "data": {
+       "axisMin": 10,
+       "axisMax": 50,
+       "tickStep": 10,
+       "series": [
+        {
+         "label": "Data",
+         "min": 12,
+         "q1": 22,
+         "median": 34,
+         "q3": 42,
+         "max": 50
+        }
+       ]
+      }
      }
     }
    ]
