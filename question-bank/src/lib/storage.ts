@@ -96,3 +96,13 @@ export function clearAllProgress(): void {
     /* ignore */
   }
 }
+
+/** Wipe all browser-stored learner state (progress, attempts, drills, and custom questions) on sign-out. */
+export function clearAllLocalData(): void {
+  clearAllProgress();
+  try {
+    window.localStorage.removeItem(KEY_CUSTOM);
+  } catch {
+    /* ignore */
+  }
+}

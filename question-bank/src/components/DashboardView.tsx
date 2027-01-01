@@ -37,9 +37,11 @@ interface DashboardViewProps {
   assignments: AssignmentItem[];
   linkedLearners: LinkedLearnerView[];
   myShareSnapshot: SharedSnapshotView | null;
+  hasPendingGuestWork?: boolean;
   onSignIn: () => Promise<void>;
   onSignOut: () => Promise<void>;
   onUploadLocal: () => Promise<void>;
+  onDiscardGuestWork?: () => void;
   onRefreshCloud: () => Promise<void>;
   onPublishShare: (label: string) => Promise<void>;
   onRevokeShare: () => Promise<void>;
@@ -81,9 +83,11 @@ export default function DashboardView({
   assignments,
   linkedLearners,
   myShareSnapshot,
+  hasPendingGuestWork,
   onSignIn,
   onSignOut,
   onUploadLocal,
+  onDiscardGuestWork,
   onRefreshCloud,
   onPublishShare,
   onRevokeShare,
@@ -250,11 +254,25 @@ export default function DashboardView({
                 type="button"
                 disabled={syncing}
                 onClick={() => runAction(onUploadLocal)}
-                className="inline-flex h-8 items-center gap-1.5 rounded-md border border-[var(--color-line)] bg-white px-2.5 text-xs font-semibold text-[var(--color-ink)] hover:border-[var(--color-brand)] disabled:opacity-50"
+                className={`inline-flex h-8 items-center gap-1.5 rounded-md px-2.5 text-xs font-semibold disabled:opacity-50 ${
+                  hasPendingGuestWork
+                    ? 'bg-[var(--color-brand)] text-white hover:bg-[var(--color-brand-strong)]'
+                    : 'border border-[var(--color-line)] bg-white text-[var(--color-ink)] hover:border-[var(--color-brand)]'
+                }`}
               >
                 <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
-                Sync local
+                {hasPendingGuestWork ? 'Import guest work' : 'Sync local'}
               </button>
+              {hasPendingGuestWork && onDiscardGuestWork && (
+                <button
+                  type="button"
+                  disabled={syncing}
+                  onClick={onDiscardGuestWork}
+                  className="inline-flex h-8 items-center rounded-md border border-[var(--color-line)] bg-white px-2.5 text-xs font-semibold text-[var(--color-ink-muted)] hover:text-[var(--color-ink)] disabled:opacity-50"
+                >
+                  Discard guest
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => runAction(onSignOut)}
@@ -556,8 +574,8 @@ export default function DashboardView({
                     type="text"
                     value={linkCode}
                     onChange={(e) => setLinkCode(e.target.value.toUpperCase())}
-                    placeholder="10-char code"
-                    className="h-9 w-40 rounded-md border border-[var(--color-line)] px-3 font-mono text-xs uppercase"
+                    placeholder="Share code"
+                    className="h-9 w-48 rounded-md border border-[var(--color-line)] px-3 font-mono text-xs uppercase"
                   />
                   <input
                     type="text"

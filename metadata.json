@@ -1,6 +1,0 @@
-{
-  "name": "Mihur Question Bank",
-  "description": "Curriculum-aligned adaptive math question bank and SmartScore practice studio built for Ontario MTH1W, Maryland Algebra I, and Grade 8 math mastery.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

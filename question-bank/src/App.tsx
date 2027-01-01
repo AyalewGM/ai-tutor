@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { onAuthStateChanged, type User } from 'firebase/auth';
 import { Cloud, LogIn } from 'lucide-react';
 import AuthoringView from './components/AuthoringView';
@@ -34,6 +34,7 @@ import { auth, signInWithGoogle, signOutAccount, testConnection } from './lib/fi
 import { createInitialProgress } from './lib/smartscore';
 import {
   bumpDayStreak,
+  clearAllLocalData,
   clearAllProgress,
   loadAttempts,
   loadCustomQuestions,
@@ -51,6 +52,104 @@ import type { AttemptRecord, CustomQuestion, PracticeMeta, SkillProgress } from 
 
 type RouteView = 'skills' | 'practice' | 'drill' | 'diagnostic' | 'authoring' | 'standards' | 'dashboard';
 
+interface PendingGuestData {
+  progressMap: Record<string, SkillProgress>;
+  meta: PracticeMeta;
+  attempts: AttemptRecord[];
+  drillBests: Record<string, DrillBestRecord>;
+  customQuestions: CustomQuestion[];
+  skillCount: number;
+  attemptCount: number;
+  customCount: number;
+}
+
+const EMPTY_META: PracticeMeta = { daysStreak: 0, totalTimeSeconds: 0 };
+
+function readGuestDataIfPresent(): PendingGuestData | null {
+  const progressMap = loadProgressMap();
+  const meta = loadPracticeMeta();
+  const attempts = loadAttempts();
+  const drillBests = loadDrillBests();
+  const customQuestions = loadCustomQuestions();
+  const skillCount = Object.values(progressMap).filter((p) => p.attempts > 0).length;
+  const drillCount = Object.keys(drillBests).length;
+  if (skillCount === 0 && attempts.length === 0 && drillCount === 0 && customQuestions.length === 0) {
+    return null;
+  }
+  return {
+    progressMap,
+    meta,
+    attempts,
+    drillBests,
+    customQuestions,
+    skillCount,
+    attemptCount: attempts.length || Object.values(progressMap).reduce((s, p) => s + p.attempts, 0),
+    customCount: customQuestions.length,
+  };
+}
+
+function mergeSkillRecords(
+  cloud: SkillProgress | undefined,
+  guest: SkillProgress,
+  cloudAttemptIds: Set<string>,
+  guestAttemptsForSkill: AttemptRecord[]
+): SkillProgress {
+  if (!cloud || cloud.attempts === 0) return guest;
+  if (guest.attempts === 0) return cloud;
+
+  const newGuestAttempts = guestAttemptsForSkill.filter((a) => !cloudAttemptIds.has(a.id));
+  const addedAttempts =
+    guestAttemptsForSkill.length > 0 ? newGuestAttempts.length : guest.attempts;
+  const addedCorrect =
+    guestAttemptsForSkill.length > 0
+      ? newGuestAttempts.filter((a) => a.correct).length
+      : guest.correct;
+
+  const totalAttempts = cloud.attempts + addedAttempts;
+  const totalCorrect = Math.min(totalAttempts, cloud.correct + addedCorrect);
+  const guestIsNewer = (guest.lastPracticed ?? '') > (cloud.lastPracticed ?? '');
+  const smartScore = Math.max(cloud.smartScore, guest.smartScore);
+  const status: SkillProgress['status'] =
+    smartScore >= 85
+      ? 'MASTERED'
+      : smartScore >= 50
+        ? 'PROFICIENT'
+        : totalAttempts > 0
+          ? 'PRACTICING'
+          : 'NOT_STARTED';
+
+  return {
+    skillCode: cloud.skillCode,
+    smartScore,
+    attempts: totalAttempts,
+    correct: totalCorrect,
+    streak: guestIsNewer ? guest.streak : cloud.streak,
+    bestStreak: Math.max(cloud.bestStreak, guest.bestStreak),
+    currentDifficulty: Math.max(cloud.currentDifficulty, guest.currentDifficulty) as 1 | 2 | 3 | 4,
+    status,
+    lastPracticed: guestIsNewer ? guest.lastPracticed : cloud.lastPracticed,
+    recentProblemIds: [...new Set([...guest.recentProblemIds, ...cloud.recentProblemIds])].slice(0, 12),
+  };
+}
+
+function mergeDrillBest(
+  cloud: DrillBestRecord | undefined,
+  guest: DrillBestRecord
+): DrillBestRecord {
+  if (!cloud) return guest;
+  const guestBetter =
+    guest.bestAccuracy > cloud.bestAccuracy ||
+    (guest.bestAccuracy === cloud.bestAccuracy && guest.bestTimeSeconds < cloud.bestTimeSeconds);
+  return {
+    levelId: cloud.levelId,
+    bestAccuracy: Math.max(cloud.bestAccuracy, guest.bestAccuracy),
+    bestTimeSeconds: guestBetter ? guest.bestTimeSeconds : cloud.bestTimeSeconds,
+    passed: cloud.passed || guest.passed,
+    lastDate: (guest.lastDate || '') > (cloud.lastDate || '') ? guest.lastDate : cloud.lastDate,
+    sheetCount: cloud.sheetCount + guest.sheetCount,
+  };
+}
+
 export default function App() {
   const [view, setView] = useState<RouteView>('skills');
   const [activeSkillCode, setActiveSkillCode] = useState<string>('B.1');
@@ -67,64 +166,64 @@ export default function App() {
   const [authReady, setAuthReady] = useState(false);
   const [syncing, setSyncing] = useState(false);
   const [syncMessage, setSyncMessage] = useState('');
+  const [pendingGuestData, setPendingGuestData] = useState<PendingGuestData | null>(null);
   const [assignments, setAssignments] = useState<AssignmentItem[]>([]);
   const [linkedLearners, setLinkedLearners] = useState<LinkedLearnerView[]>([]);
   const [myShareSnapshot, setMyShareSnapshot] = useState<SharedSnapshotView | null>(null);
+  const wasSignedInRef = useRef(false);
+
+  // Only persist to browser localStorage when operating in guest mode (never write signed-in account data to shared browser storage)
+  useEffect(() => {
+    if (authReady && !user) saveProgressMap(progressMap);
+  }, [authReady, user, progressMap]);
 
   useEffect(() => {
-    saveProgressMap(progressMap);
-  }, [progressMap]);
+    if (authReady && !user) savePracticeMeta(meta);
+  }, [authReady, user, meta]);
 
   useEffect(() => {
-    savePracticeMeta(meta);
-  }, [meta]);
+    if (authReady && !user) saveCustomQuestions(customQuestions);
+  }, [authReady, user, customQuestions]);
 
   useEffect(() => {
-    saveCustomQuestions(customQuestions);
-  }, [customQuestions]);
+    if (authReady && !user) saveAttempts(attempts);
+  }, [authReady, user, attempts]);
 
   useEffect(() => {
-    saveAttempts(attempts);
-  }, [attempts]);
+    if (authReady && !user) saveDrillBests(drillBests);
+  }, [authReady, user, drillBests]);
 
-  useEffect(() => {
-    saveDrillBests(drillBests);
-  }, [drillBests]);
+  const clearPrivateSessionState = useCallback(() => {
+    clearAllLocalData();
+    setProgressMap({});
+    setMeta(EMPTY_META);
+    setAttempts([]);
+    setDrillBests({});
+    setCustomQuestions([]);
+    setPendingGuestData(null);
+    setAssignments([]);
+    setLinkedLearners([]);
+    setMyShareSnapshot(null);
+    setSyncMessage('');
+  }, []);
 
   const hydrateFromCloud = useCallback(async (u: User) => {
     setSyncing(true);
     try {
-      await ensureUserDocs(u, loadPracticeMeta());
+      const unsyncedGuest = readGuestDataIfPresent();
+      await ensureUserDocs(u, EMPTY_META);
       const state = await loadCloudState(u.uid);
-      if (Object.keys(state.progressMap).length > 0) {
-        setProgressMap((prev) => ({ ...prev, ...state.progressMap }));
-      }
-      if (state.meta) {
-        setMeta((prev) => ({
-          daysStreak: Math.max(prev.daysStreak, state.meta!.daysStreak),
-          lastPracticeDate: state.meta!.lastPracticeDate || prev.lastPracticeDate,
-          totalTimeSeconds: Math.max(prev.totalTimeSeconds, state.meta!.totalTimeSeconds),
-        }));
-      }
-      if (state.attempts.length > 0) {
-        setAttempts((prev) => {
-          const seen = new Set(state.attempts.map((a) => a.id));
-          return [...state.attempts, ...prev.filter((a) => !seen.has(a.id))].slice(0, 80);
-        });
-      }
-      if (Object.keys(state.drillBests).length > 0) {
-        setDrillBests((prev) => ({ ...prev, ...state.drillBests }));
-      }
-      if (state.customQuestions.length > 0) {
-        setCustomQuestions((prev) => {
-          const seen = new Set(state.customQuestions.map((q) => q.id));
-          return [...state.customQuestions, ...prev.filter((q) => !seen.has(q.id))];
-        });
-      }
+      // Hydrate strictly from cloud account state so unsynced guest work stays untouched until explicitly imported or discarded
+      setProgressMap(state.progressMap);
+      setMeta(state.meta ?? EMPTY_META);
+      setAttempts(state.attempts);
+      setDrillBests(state.drillBests);
+      setCustomQuestions(state.customQuestions);
       setAssignments(state.assignments);
       setLinkedLearners(state.linkedLearners);
       setMyShareSnapshot(state.myShareSnapshot);
-      setSyncMessage('Cloud synced');
+      setPendingGuestData(unsyncedGuest);
+      setSyncMessage(unsyncedGuest ? 'Cloud synced · guest work waiting' : 'Cloud synced');
     } catch {
       setSyncMessage('Offline / sync paused');
     } finally {
@@ -136,19 +235,29 @@ export default function App() {
   useEffect(() => {
     testConnection();
     const unsub = onAuthStateChanged(auth, (u) => {
-      setUser(u);
-      setAuthReady(true);
       if (u) {
+        wasSignedInRef.current = true;
+        setUser(u);
+        setAuthReady(true);
         hydrateFromCloud(u);
       } else {
-        setAssignments([]);
-        setLinkedLearners([]);
-        setMyShareSnapshot(null);
-        setSyncMessage('');
+        setUser(null);
+        setAuthReady(true);
+        if (wasSignedInRef.current) {
+          // Signed out on a shared browser: wipe all private learner data from memory & localStorage
+          wasSignedInRef.current = false;
+          clearPrivateSessionState();
+        } else {
+          setAssignments([]);
+          setLinkedLearners([]);
+          setMyShareSnapshot(null);
+          setPendingGuestData(null);
+          setSyncMessage('');
+        }
       }
     });
     return unsub;
-  }, [hydrateFromCloud]);
+  }, [hydrateFromCloud, clearPrivateSessionState]);
 
   const handleStartPractice = useCallback((skillCode: string) => {
     setActiveSkillCode(skillCode);
@@ -232,11 +341,74 @@ export default function App() {
     if (!user) return;
     setSyncing(true);
     try {
-      const count = await uploadLocalToCloud(user.uid, progressMap, drillBests, meta);
-      setSyncMessage(`Synced ${count} records`);
+      if (pendingGuestData) {
+        const cloudAttemptIds = new Set(attempts.map((a) => a.id));
+        const mergedProgress: Record<string, SkillProgress> = { ...progressMap };
+        for (const [code, guestProg] of Object.entries(pendingGuestData.progressMap)) {
+          if (guestProg.attempts <= 0) continue;
+          const guestSkillAttempts = pendingGuestData.attempts.filter((a) => a.skillCode === code);
+          mergedProgress[code] = mergeSkillRecords(
+            mergedProgress[code],
+            guestProg,
+            cloudAttemptIds,
+            guestSkillAttempts
+          );
+        }
+
+        const mergedDrills: Record<string, DrillBestRecord> = { ...drillBests };
+        for (const [lvl, guestDrill] of Object.entries(pendingGuestData.drillBests)) {
+          mergedDrills[lvl] = mergeDrillBest(mergedDrills[lvl], guestDrill);
+        }
+
+        const mergedMeta: PracticeMeta = {
+          daysStreak: Math.max(meta.daysStreak, pendingGuestData.meta.daysStreak),
+          lastPracticeDate:
+            (pendingGuestData.meta.lastPracticeDate ?? '') > (meta.lastPracticeDate ?? '')
+              ? pendingGuestData.meta.lastPracticeDate
+              : meta.lastPracticeDate,
+          totalTimeSeconds: meta.totalTimeSeconds + pendingGuestData.meta.totalTimeSeconds,
+        };
+
+        const newAttempts = pendingGuestData.attempts.filter((a) => !cloudAttemptIds.has(a.id));
+        const existingCustomIds = new Set(customQuestions.map((q) => q.id));
+        const newCustomQuestions = pendingGuestData.customQuestions.filter(
+          (q) => !existingCustomIds.has(q.id)
+        );
+
+        const count = await uploadLocalToCloud(
+          user.uid,
+          mergedProgress,
+          mergedDrills,
+          mergedMeta,
+          newAttempts,
+          newCustomQuestions
+        );
+
+        setProgressMap(mergedProgress);
+        setDrillBests(mergedDrills);
+        setMeta(mergedMeta);
+        setAttempts((prev) =>
+          [...newAttempts, ...prev]
+            .sort((a, b) => (b.timestamp || '').localeCompare(a.timestamp || ''))
+            .slice(0, 80)
+        );
+        setCustomQuestions((prev) => [...newCustomQuestions, ...prev]);
+        clearAllLocalData();
+        setPendingGuestData(null);
+        setSyncMessage(`Imported ${count} guest records`);
+      } else {
+        const count = await uploadLocalToCloud(user.uid, progressMap, drillBests, meta);
+        setSyncMessage(`Synced ${count} records`);
+      }
     } finally {
       setSyncing(false);
     }
+  };
+
+  const handleDiscardGuestData = () => {
+    clearAllLocalData();
+    setPendingGuestData(null);
+    setSyncMessage('Cloud synced');
   };
 
   const handlePublishShare = async (label: string) => {
@@ -397,6 +569,40 @@ export default function App() {
         </header>
 
         <main className="mx-auto w-full max-w-[1240px] flex-1 px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
+          {user && pendingGuestData && (
+            <div
+              role="region"
+              aria-label="Unsynced guest work"
+              className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[var(--color-brand)]/35 bg-[var(--color-brand-soft)] px-4 py-3 text-xs print:hidden"
+            >
+              <p className="text-[var(--color-ink)]">
+                <span className="font-semibold">Unsynced guest progress found in this browser</span>{' '}
+                ({pendingGuestData.skillCount} skill{pendingGuestData.skillCount === 1 ? '' : 's'} ·{' '}
+                {pendingGuestData.attemptCount} attempt{pendingGuestData.attemptCount === 1 ? '' : 's'}
+                {pendingGuestData.customCount > 0 ? ` · ${pendingGuestData.customCount} custom` : ''}).
+                Your cloud account is loaded cleanly—choose whether to merge or discard the guest work.
+              </p>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  disabled={syncing}
+                  onClick={() => handleUploadLocal().catch(() => {})}
+                  className="inline-flex h-8 items-center rounded-md bg-[var(--color-brand)] px-3 text-xs font-semibold text-white hover:bg-[var(--color-brand-strong)] disabled:opacity-50"
+                >
+                  Import into account
+                </button>
+                <button
+                  type="button"
+                  disabled={syncing}
+                  onClick={handleDiscardGuestData}
+                  className="inline-flex h-8 items-center rounded-md border border-[var(--color-line)] bg-white px-3 text-xs font-semibold text-[var(--color-ink-muted)] hover:text-[var(--color-ink)] disabled:opacity-50"
+                >
+                  Discard guest work
+                </button>
+              </div>
+            </div>
+          )}
+
           {view === 'skills' && (
             <CatalogView
               progressMap={progressMap}
@@ -470,13 +676,16 @@ export default function App() {
               assignments={assignments}
               linkedLearners={linkedLearners}
               myShareSnapshot={myShareSnapshot}
+              hasPendingGuestWork={Boolean(pendingGuestData)}
               onSignIn={async () => {
                 await signInWithGoogle();
               }}
               onSignOut={async () => {
+                clearPrivateSessionState();
                 await signOutAccount();
               }}
               onUploadLocal={handleUploadLocal}
+              onDiscardGuestWork={handleDiscardGuestData}
               onRefreshCloud={async () => {
                 if (user) await hydrateFromCloud(user);
               }}

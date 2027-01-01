@@ -453,12 +453,14 @@ export async function loadCloudState(uid: string): Promise<HydratedCloudState> {
   };
 }
 
-/** Explicit user-initiated merge upload of local browser progress into Firestore. */
+/** Explicit user-initiated merge upload of reconciled guest/local progress into Firestore. */
 export async function uploadLocalToCloud(
   uid: string,
   progressMap: Record<string, SkillProgress>,
   drillBests: Record<string, DrillBestRecord>,
-  meta: PracticeMeta
+  meta: PracticeMeta,
+  attemptsToSync: AttemptRecord[] = [],
+  customQuestionsToSync: CustomQuestion[] = []
 ): Promise<number> {
   const entries = Object.values(progressMap).filter((p) => p.attempts > 0);
   const batch = writeBatch(db);
@@ -499,6 +501,55 @@ export async function uploadLocalToCloud(
     count++;
   }
 
+  for (const attempt of attemptsToSync.slice(0, 60)) {
+    const attemptId = safeId(attempt.id);
+    const payload: Record<string, unknown> = {
+      ownerId: uid,
+      skillCode: safeSkillCode(attempt.skillCode),
+      problemId: clip(attempt.problemId, 128) || attemptId,
+      prompt: clip(attempt.prompt, 400),
+      submitted: clip(attempt.submitted, 120),
+      expected: clip(attempt.expected, 120),
+      correct: Boolean(attempt.correct),
+      assisted: Boolean(attempt.assisted),
+      difficulty: clampInt(attempt.difficulty, 1, 4),
+      scoreBefore: clampInt(attempt.scoreBefore, 0, 100),
+      scoreAfter: clampInt(attempt.scoreAfter, 0, 100),
+      timestamp: clip(attempt.timestamp, 40) || new Date().toISOString(),
+      createdAt: serverTimestamp(),
+    };
+    if (attempt.misconceptionCode) {
+      payload.misconceptionCode = clip(attempt.misconceptionCode, 64);
+    }
+    batch.set(doc(db, 'users', uid, 'attempts', attemptId), payload);
+    count++;
+  }
+
+  for (const q of customQuestionsToSync.slice(0, 50)) {
+    const qid = safeId(q.id);
+    const payload: Record<string, unknown> = {
+      ownerId: uid,
+      skillCode: safeSkillCode(q.skillCode),
+      difficulty: clampInt(q.difficulty, 1, 4),
+      prompt: clip(q.prompt, 600) || 'Custom problem',
+      answerContract: q.answerContract,
+      expectedAnswer: clip(q.expectedAnswer, 120) || '0',
+      hint: clip(q.hint, 300),
+      step1: clip(q.step1, 400),
+      step2: clip(q.step2, 400),
+      step3: clip(q.step3, 400),
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+    };
+    if (q.promptLatex) payload.promptLatex = clip(q.promptLatex, 400);
+    if (q.variable) payload.variable = clip(q.variable, 8);
+    if (q.misconceptionCode) payload.misconceptionCode = clip(q.misconceptionCode, 64);
+    if (q.misconceptionTrigger) payload.misconceptionTrigger = clip(q.misconceptionTrigger, 120);
+    if (q.misconceptionFeedback) payload.misconceptionFeedback = clip(q.misconceptionFeedback, 400);
+    batch.set(doc(db, 'users', uid, 'customQuestions', qid), payload);
+    count++;
+  }
+
   try {
     await batch.commit();
     await updateCloudMeta(uid, meta);
@@ -508,13 +559,20 @@ export async function uploadLocalToCloud(
   return count;
 }
 
-function generateShareCode(): string {
+/** Cryptographically secure random token using Web Crypto (32-char alphabet => zero modulo bias with & 31). */
+function secureRandomChars(length: number): string {
   const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = new Uint8Array(length);
+  globalThis.crypto.getRandomValues(bytes);
   let out = '';
-  for (let i = 0; i < 10; i++) {
-    out += chars[Math.floor(Math.random() * chars.length)];
+  for (let i = 0; i < length; i++) {
+    out += chars[bytes[i] & 31];
   }
   return out;
+}
+
+function generateShareCode(): string {
+  return secureRandomChars(16);
 }
 
 export async function publishShareSnapshot(
@@ -662,7 +720,7 @@ export async function createAssignmentCloud(
   uid: string,
   input: { title: string; skillCode: string; targetScore: number; dueDate?: string; assigneeLabel: string }
 ): Promise<AssignmentItem> {
-  const id = `asgn_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+  const id = `asgn_${Date.now()}_${secureRandomChars(6).toLowerCase()}`;
   const path = `users/${uid}/assignments/${id}`;
   const title = clip(input.title, 100) || 'Practice target';
   const skillCode = safeSkillCode(input.skillCode);
