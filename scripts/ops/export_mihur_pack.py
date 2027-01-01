@@ -355,9 +355,21 @@ def emit_pack(skills, qb_jur, jurisdiction, authority, cur_code, cur_name, versi
             "description": s["shortDescription"],
         })
         problems = []
+        seen_sigs = set()
         for i, item in enumerate(DUMP["problems"][s["code"]]):
             if "error" in item:
                 continue
+            # A question must exist in exactly one mode pool — the same
+            # prompt+answer+figure served again at mastery isn't fresh
+            # evidence.
+            sig = json.dumps(
+                {k: item.get(k) for k in
+                 ("prompt", "promptLatex", "expectedAnswer", "visualSpec",
+                  "table", "choices")},
+                sort_keys=True)
+            if sig in seen_sigs:
+                continue
+            seen_sigs.add(sig)
             item["_skill_code"] = s["code"]
             mode = MODE_OUT[item["mode"]]
             problem = {
