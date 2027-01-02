@@ -1,0 +1,328 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ---- Global Hardened Primitives ----
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    function isSignedIn() { return request.auth != null; }
+    function isVerified() { return isSignedIn() && request.auth.token.email_verified == true; }
+    function isOwner(userId) { return isSignedIn() && request.auth.uid == userId; }
+    function isVerifiedOwner(userId) { return isVerified() && request.auth.uid == userId; }
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_.\\-]+$');
+    }
+    function isValidShareCode(code) {
+      return code is string && code.size() >= 8 && code.size() <= 24 && code.matches('^[A-Z0-9]+$');
+    }
+    function isValidSkillCode(code) {
+      return code is string && code.size() >= 1 && code.size() <= 24 && code.matches('^[A-Z0-9.]+$');
+    }
+    function hasBoundedOptionalString(data, field, maxLen) {
+      return !(field in data) || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    // ---- Validation Blueprints (called on create & update) ----
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['ownerId', 'displayName', 'daysStreak', 'totalTimeSeconds', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'displayName', 'daysStreak', 'lastPracticeDate', 'totalTimeSeconds', 'createdAt', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.daysStreak is int && data.daysStreak >= 0 && data.daysStreak <= 36500
+        && data.totalTimeSeconds is int && data.totalTimeSeconds >= 0 && data.totalTimeSeconds <= 100000000
+        && (!( 'lastPracticeDate' in data ) || (data.lastPracticeDate is string && data.lastPracticeDate.size() <= 16 && data.lastPracticeDate.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPrivateAccount(data) {
+      return data.keys().hasAll(['ownerId', 'email', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'email', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSkillProgress(data, expectedSkillCode) {
+      return data.keys().hasAll(['ownerId', 'skillCode', 'smartScore', 'attempts', 'correct', 'streak', 'bestStreak', 'currentDifficulty', 'status', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'skillCode', 'smartScore', 'attempts', 'correct', 'streak', 'bestStreak', 'currentDifficulty', 'status', 'lastPracticed', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.skillCode is string && data.skillCode == expectedSkillCode && isValidSkillCode(data.skillCode)
+        && data.smartScore is int && data.smartScore >= 0 && data.smartScore <= 100
+        && data.attempts is int && data.attempts >= 0 && data.attempts <= 1000000
+        && data.correct is int && data.correct >= 0 && data.correct <= data.attempts
+        && data.streak is int && data.streak >= 0 && data.streak <= 1000000
+        && data.bestStreak is int && data.bestStreak >= 0 && data.bestStreak <= 1000000
+        && data.currentDifficulty is int && data.currentDifficulty >= 1 && data.currentDifficulty <= 4
+        && data.status in ['NOT_STARTED', 'PRACTICING', 'PROFICIENT', 'MASTERED']
+        && hasBoundedOptionalString(data, 'lastPracticed', 40)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAttempt(data) {
+      return data.keys().hasAll(['ownerId', 'skillCode', 'problemId', 'prompt', 'submitted', 'expected', 'correct', 'assisted', 'difficulty', 'scoreBefore', 'scoreAfter', 'timestamp', 'createdAt'])
+        && data.keys().hasOnly(['ownerId', 'skillCode', 'problemId', 'prompt', 'submitted', 'expected', 'correct', 'assisted', 'difficulty', 'misconceptionCode', 'scoreBefore', 'scoreAfter', 'timestamp', 'createdAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && isValidSkillCode(data.skillCode)
+        && data.problemId is string && data.problemId.size() >= 1 && data.problemId.size() <= 128
+        && data.prompt is string && data.prompt.size() <= 400
+        && data.submitted is string && data.submitted.size() <= 120
+        && data.expected is string && data.expected.size() <= 120
+        && data.correct is bool
+        && data.assisted is bool
+        && data.difficulty is int && data.difficulty >= 1 && data.difficulty <= 4
+        && hasBoundedOptionalString(data, 'misconceptionCode', 64)
+        && data.scoreBefore is int && data.scoreBefore >= 0 && data.scoreBefore <= 100
+        && data.scoreAfter is int && data.scoreAfter >= 0 && data.scoreAfter <= 100
+        && data.timestamp is string && data.timestamp.size() <= 40
+        && data.createdAt is timestamp;
+    }
+
+    function isValidDrillBest(data, expectedLevelId) {
+      return data.keys().hasAll(['ownerId', 'levelId', 'bestAccuracy', 'bestTimeSeconds', 'passed', 'lastDate', 'sheetCount', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'levelId', 'bestAccuracy', 'bestTimeSeconds', 'passed', 'lastDate', 'sheetCount', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.levelId is string && data.levelId == expectedLevelId && data.levelId.size() >= 1 && data.levelId.size() <= 16
+        && data.levelId.matches('^[A-Z0-9_\\-]+$')
+        && data.bestAccuracy is int && data.bestAccuracy >= 0 && data.bestAccuracy <= 100
+        && data.bestTimeSeconds is int && data.bestTimeSeconds >= 0 && data.bestTimeSeconds <= 86400
+        && data.passed is bool
+        && data.lastDate is string && data.lastDate.size() <= 40
+        && data.sheetCount is int && data.sheetCount >= 1 && data.sheetCount <= 200
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCustomQuestion(data) {
+      return data.keys().hasAll(['ownerId', 'skillCode', 'difficulty', 'prompt', 'answerContract', 'expectedAnswer', 'hint', 'step1', 'step2', 'step3', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'skillCode', 'difficulty', 'prompt', 'promptLatex', 'answerContract', 'expectedAnswer', 'variable', 'misconceptionCode', 'misconceptionTrigger', 'misconceptionFeedback', 'hint', 'step1', 'step2', 'step3', 'createdAt', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && isValidSkillCode(data.skillCode)
+        && data.difficulty is int && data.difficulty >= 1 && data.difficulty <= 4
+        && data.prompt is string && data.prompt.size() >= 1 && data.prompt.size() <= 600
+        && hasBoundedOptionalString(data, 'promptLatex', 400)
+        && data.answerContract in ['EXACT_VARIABLE_RATIONAL_V1', 'LINEAR_EXPRESSION_V1', 'NUMERIC_EXACT_V1', 'ORDERED_PAIR_V1', 'INEQUALITY_V1', 'EXACT_RADICAL_V1', 'MULTIPLE_CHOICE_V1']
+        && data.expectedAnswer is string && data.expectedAnswer.size() >= 1 && data.expectedAnswer.size() <= 120
+        && hasBoundedOptionalString(data, 'variable', 8)
+        && hasBoundedOptionalString(data, 'misconceptionCode', 64)
+        && hasBoundedOptionalString(data, 'misconceptionTrigger', 120)
+        && hasBoundedOptionalString(data, 'misconceptionFeedback', 400)
+        && data.hint is string && data.hint.size() <= 300
+        && data.step1 is string && data.step1.size() <= 400
+        && data.step2 is string && data.step2.size() <= 400
+        && data.step3 is string && data.step3.size() <= 400
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidLinkedLearner(data, expectedCode) {
+      return data.keys().hasAll(['ownerId', 'shareCode', 'createdAt'])
+        && data.keys().hasOnly(['ownerId', 'shareCode', 'note', 'createdAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.shareCode is string && data.shareCode == expectedCode && isValidShareCode(data.shareCode)
+        && hasBoundedOptionalString(data, 'note', 60)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidAssignment(data) {
+      return data.keys().hasAll(['ownerId', 'title', 'skillCode', 'targetScore', 'assigneeLabel', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'title', 'skillCode', 'targetScore', 'dueDate', 'assigneeLabel', 'status', 'createdAt', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 100
+        && isValidSkillCode(data.skillCode)
+        && data.targetScore is int && data.targetScore >= 10 && data.targetScore <= 100
+        && hasBoundedOptionalString(data, 'dueDate', 16)
+        && data.assigneeLabel is string && data.assigneeLabel.size() >= 1 && data.assigneeLabel.size() <= 60
+        && data.status in ['ASSIGNED', 'COMPLETED']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSharedSnapshot(data, expectedCode) {
+      return data.keys().hasAll(['ownerId', 'shareCode', 'label', 'masteredCount', 'proficientCount', 'practicingCount', 'totalAttempts', 'totalCorrect', 'daysStreak', 'drillsPassed', 'troubleSkills', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'shareCode', 'label', 'masteredCount', 'proficientCount', 'practicingCount', 'totalAttempts', 'totalCorrect', 'daysStreak', 'drillsPassed', 'troubleSkills', 'strandSummary', 'createdAt', 'updatedAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid && data.ownerId.size() <= 128
+        && data.shareCode is string && data.shareCode == expectedCode && isValidShareCode(data.shareCode)
+        && data.label is string && data.label.size() >= 1 && data.label.size() <= 60
+        && data.masteredCount is int && data.masteredCount >= 0 && data.masteredCount <= 500
+        && data.proficientCount is int && data.proficientCount >= 0 && data.proficientCount <= 500
+        && data.practicingCount is int && data.practicingCount >= 0 && data.practicingCount <= 500
+        && data.totalAttempts is int && data.totalAttempts >= 0 && data.totalAttempts <= 10000000
+        && data.totalCorrect is int && data.totalCorrect >= 0 && data.totalCorrect <= data.totalAttempts
+        && data.daysStreak is int && data.daysStreak >= 0 && data.daysStreak <= 36500
+        && data.drillsPassed is int && data.drillsPassed >= 0 && data.drillsPassed <= 100
+        && data.troubleSkills is list && data.troubleSkills.size() <= 5
+        && (data.troubleSkills.size() == 0 || (data.troubleSkills[0] is string && data.troubleSkills[0].size() <= 24))
+        && (!( 'strandSummary' in data ) || (data.strandSummary is map && data.strandSummary.size() <= 12))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // ---- Users Subtree (Strictly Owner-Only) ----
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isVerifiedOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'daysStreak', 'lastPracticeDate', 'totalTimeSeconds', 'updatedAt']);
+      allow delete: if isVerifiedOwner(userId) && isValidId(userId);
+
+      // Isolated PII document
+      match /private/{docId} {
+        allow get: if isValidId(userId) && isValidId(docId) && docId == 'account' && isOwner(userId);
+        allow list: if false;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && docId == 'account'
+          && isValidPrivateAccount(incoming())
+          && incoming().updatedAt == request.time;
+        allow update: if isVerifiedOwner(userId)
+          && isValidId(userId) && docId == 'account'
+          && isValidPrivateAccount(incoming())
+          && incoming().ownerId == existing().ownerId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'updatedAt']);
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && docId == 'account';
+      }
+
+      // Per-skill SmartScore progress
+      match /skillProgress/{skillCode} {
+        allow get: if isValidId(userId) && isValidSkillCode(skillCode) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidSkillCode(skillCode)
+          && isValidSkillProgress(incoming(), skillCode)
+          && incoming().updatedAt == request.time;
+        allow update: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidSkillCode(skillCode)
+          && isValidSkillProgress(incoming(), skillCode)
+          && incoming().ownerId == existing().ownerId
+          && incoming().skillCode == existing().skillCode
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['smartScore', 'attempts', 'correct', 'streak', 'bestStreak', 'currentDifficulty', 'status', 'lastPracticed', 'updatedAt']);
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && isValidSkillCode(skillCode);
+      }
+
+      // Immutable attempt log
+      match /attempts/{attemptId} {
+        allow get: if isValidId(userId) && isValidId(attemptId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(attemptId)
+          && isValidAttempt(incoming())
+          && incoming().createdAt == request.time;
+        allow update: if false;
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(attemptId);
+      }
+
+      // Kumon timed drill bests
+      match /drillBests/{levelId} {
+        allow get: if isValidId(userId) && isValidId(levelId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(levelId)
+          && isValidDrillBest(incoming(), levelId)
+          && incoming().updatedAt == request.time;
+        allow update: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(levelId)
+          && isValidDrillBest(incoming(), levelId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().levelId == existing().levelId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['bestAccuracy', 'bestTimeSeconds', 'passed', 'lastDate', 'sheetCount', 'updatedAt']);
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(levelId);
+      }
+
+      // Teacher-authored custom questions
+      match /customQuestions/{questionId} {
+        allow get: if isValidId(userId) && isValidId(questionId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(questionId)
+          && isValidCustomQuestion(incoming())
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(questionId)
+          && isValidCustomQuestion(incoming())
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['skillCode', 'difficulty', 'prompt', 'promptLatex', 'answerContract', 'expectedAnswer', 'variable', 'misconceptionCode', 'misconceptionTrigger', 'misconceptionFeedback', 'hint', 'step1', 'step2', 'step3', 'updatedAt']);
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(questionId);
+      }
+
+      // Parent/Teacher followed share codes
+      match /linkedLearners/{shareCode} {
+        allow get: if isValidId(userId) && isValidShareCode(shareCode) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidShareCode(shareCode)
+          && isValidLinkedLearner(incoming(), shareCode)
+          && incoming().createdAt == request.time;
+        allow update: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidShareCode(shareCode)
+          && isValidLinkedLearner(incoming(), shareCode)
+          && incoming().ownerId == existing().ownerId
+          && incoming().shareCode == existing().shareCode
+          && incoming().createdAt == existing().createdAt
+          && incoming().diff(existing()).affectedKeys().hasOnly(['note']);
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && isValidShareCode(shareCode);
+      }
+
+      // Parent/Teacher assigned worksheets & targets
+      match /assignments/{assignmentId} {
+        allow get: if isValidId(userId) && isValidId(assignmentId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(assignmentId)
+          && isValidAssignment(incoming())
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isVerifiedOwner(userId)
+          && isValidId(userId) && isValidId(assignmentId)
+          && isValidAssignment(incoming())
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'targetScore', 'dueDate', 'assigneeLabel', 'status', 'updatedAt']);
+        allow delete: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(assignmentId);
+      }
+    }
+
+    // ---- Explicit Revocable Non-PII Shared Snapshots ----
+    match /sharedSnapshots/{shareCode} {
+      // Any verified signed-in parent/teacher who knows the unguessable code can read
+      allow get: if isVerified() && isValidShareCode(shareCode);
+      // Strictly owner-only list so codes can never be enumerated or scraped
+      allow list: if isVerified() && resource.data.ownerId == request.auth.uid;
+      allow create: if isVerified()
+        && isValidShareCode(shareCode)
+        && isValidSharedSnapshot(incoming(), shareCode)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified()
+        && isValidShareCode(shareCode)
+        && isValidSharedSnapshot(incoming(), shareCode)
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().shareCode == existing().shareCode
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['label', 'masteredCount', 'proficientCount', 'practicingCount', 'totalAttempts', 'totalCorrect', 'daysStreak', 'drillsPassed', 'troubleSkills', 'strandSummary', 'updatedAt']);
+      allow delete: if isVerified() && isValidShareCode(shareCode) && existing().ownerId == request.auth.uid;
+    }
+  }
+}
