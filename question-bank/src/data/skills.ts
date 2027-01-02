@@ -1,4 +1,5 @@
 import type { GradeLevel, JurisdictionId, SkillDefinition, StrandId } from '../types/bank';
+import { EXTENDED_PREREQS, EXTENDED_SKILLS } from './skillsExtended';
 
 const DEFAULT_MODES = ['DIAGNOSTIC', 'GUIDED', 'INDEPENDENT', 'MASTERY', 'REVIEW', 'EXTENSION'] as const;
 
@@ -1462,6 +1463,7 @@ export const SKILLS: SkillDefinition[] = [
     usesVariablesOnKeypad: false,
     isParametrizedGeometry: true,
   },
+  ...EXTENDED_SKILLS,
 ];
 
 export const SKILL_MAP = new Map(SKILLS.map((s) => [s.code, s]));
@@ -1529,6 +1531,7 @@ export const SKILL_PREREQS: Record<string, string> = {
   'G.21': 'G.8',
   'G.22': 'G.21',
   'E.4': 'E.2',
+  ...EXTENDED_PREREQS,
 };
 
 export const CURRICULUM_LABELS = JURISDICTION_META;

@@ -102,7 +102,23 @@ export type VisualSpecType =
   | 'composite_2d'
   | 'cylinder_cone_3d'
   | 'box_plot'
-  | 'pseudocode';
+  | 'pseudocode'
+  | 'object_array'
+  | 'compare_groups'
+  | 'part_whole_bonds'
+  | 'shape_set'
+  | 'base_ten_blocks'
+  | 'pictograph'
+  | 'coin_set'
+  | 'angle_single'
+  | 'line_plot'
+  | 'ratio_table'
+  | 'prob_tree'
+  | 'scatter_plot'
+  | 'function_graph'
+  | 'unit_circle'
+  | 'normal_curve'
+  | 'vector_grid';
 
 export interface VisualSpec {
   type: VisualSpecType;

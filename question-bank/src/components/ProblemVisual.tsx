@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { VisualSpec } from '../types/bank';
+import ExtendedVisuals from './ExtendedVisuals';
 
 interface ProblemVisualProps {
   spec: VisualSpec;
@@ -1320,6 +1321,6 @@ export default function ProblemVisual({ spec, interactive = false, onSendValue }
     }
 
     default:
-      return null;
+      return <ExtendedVisuals spec={spec} />;
   }
 }

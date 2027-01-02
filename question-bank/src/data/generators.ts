@@ -14,6 +14,9 @@ import {
   simplifyRadical,
 } from '../lib/math';
 import type { CustomQuestion, GeneratedProblem, LearningMode, MisconceptionRule, SkillDefinition } from '../types/bank';
+import { build612Problem } from './generators612';
+import { buildK5Problem } from './generatorsK5';
+import { buildExpandedVarietyProblem } from './generatorsVariety';
 import { SKILL_MAP } from './skills';
 
 function signedConst(n: number): string {
@@ -29,6 +32,13 @@ function buildProblem(
   const key = `${skill.familyCode}|${seed}|${difficulty}${mode === 'INDEPENDENT' ? '' : `|mode=${mode}`}`;
   const { rng, hash } = createSeededRng(key);
   const id = `${skill.code}-${seed}-d${difficulty}-${hash}`;
+
+  const k5Hit = buildK5Problem({ skill, seed, difficulty, mode, rng, id });
+  if (k5Hit) return k5Hit;
+  const g612Hit = build612Problem({ skill, seed, difficulty, mode, rng, id });
+  if (g612Hit) return g612Hit;
+  const varietyHit = buildExpandedVarietyProblem({ skill, seed, difficulty, mode, rng, id });
+  if (varietyHit) return varietyHit;
 
   switch (skill.familyCode) {
     case 'MATH.NS.INT.OPS': {
@@ -3742,7 +3752,15 @@ function buildProblem(
           uniqueLabels.add(o.label);
           return true;
         });
-        while (opts.length < 4) opts.push({ label: `${ansVal + opts.length + 1}`, kind: 'extra' });
+        let extraOffset = 1;
+        while (opts.length < 4) {
+          const cand = `${ansVal + extraOffset}`;
+          extraOffset++;
+          if (!uniqueLabels.has(cand)) {
+            uniqueLabels.add(cand);
+            opts.push({ label: cand, kind: 'extra' });
+          }
+        }
         const rot = randInt(rng, 0, 3);
         const shuffled = [...opts.slice(rot), ...opts.slice(0, rot)].map((o, i) => ({
           id: ['A', 'B', 'C', 'D'][i],
