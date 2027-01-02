@@ -410,9 +410,10 @@ def emit_manifest() -> None:
     for qb_code, skill_codes in groups.items():
         alias = mihur_alias(qb_code)
         evidence = [
-            "Mihur QB canonical {} asserted by skills {}; see "
-            "scripts/ops/export_mihur_pack.py for provenance.".format(
-                qb_code, sorted(skill_codes)
+            (
+                f"Mihur QB canonical {qb_code} asserted by skills "
+                f"{sorted(skill_codes)}; see "
+                "scripts/ops/export_mihur_pack.py for provenance."
             )
         ]
         if qb_code in known:
