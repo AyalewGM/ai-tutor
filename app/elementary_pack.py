@@ -80,6 +80,7 @@ class ProblemSpec(PackModel):
     difficulty: int = Field(ge=1, le=10)
     objective: str
     modes: tuple[LearningMode, ...]
+    visual: dict[str, object] | None = None
     parameters: dict[str, int | float | str] = Field(default_factory=dict)
     evaluation_type: str = "EXACT"
     origin: Literal["AUTHORED"] = "AUTHORED"
@@ -417,6 +418,8 @@ def _problems(session: Session, curriculum: Curriculum, pack: ElementaryPack, sk
                     "curriculum_version": pack.curriculum.version,
                 },
             }
+            if spec.visual is not None:
+                solution["visual_spec"] = spec.visual
             if problem is None:
                 problem = Problem(primary_skill_id=skill.id, source_type="CURATED")
                 session.add(problem)
