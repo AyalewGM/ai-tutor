@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mapping_version": "draft-2-batch1",
+  "mapping_version": "draft-3-mihur",
   "authority": "app.canonical_problem_families.FAMILIES[*].canonical_skill_code",
   "release_status": "DRAFT_NOT_FOR_RUNTIME",
   "aliases": [
@@ -260,6 +260,998 @@
       "relation": null,
       "target_skill_codes": [],
       "evidence": [],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.A.QUAD.FACTOR",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.A.QUAD.FACTOR asserted by skills ['B.10']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.C.DERIVATIVE.POWER",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.C.DERIVATIVE.POWER asserted by skills ['C.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.CALC.CHAIN_AND_PRODUCT_RULE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.CALC.CHAIN_AND_PRODUCT_RULE asserted by skills ['C.12']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.CALC.DEFINITE_INTEGRALS_INTRO",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.CALC.DEFINITE_INTEGRALS_INTRO asserted by skills ['C.13']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.CALC.LIMITS_EVALUATION",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.CALC.LIMITS_EVALUATION asserted by skills ['C.11']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.CT.PSEUDOCODE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.CT.PSEUDOCODE asserted by skills ['B.16']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.DATA.PICTOGRAPH_TALLY",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.DATA.PICTOGRAPH_TALLY asserted by skills ['K.13']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EARLY.COMPARE_QUANTITIES_20",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EARLY.COMPARE_QUANTITIES_20 asserted by skills ['K.7']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EARLY.COMPOSE_DECOMPOSE_10",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EARLY.COMPOSE_DECOMPOSE_10 asserted by skills ['K.8']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EARLY.COUNT_OBJECTS_20",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EARLY.COUNT_OBJECTS_20 asserted by skills ['K.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EARLY.IDENTIFY_2D_SHAPES",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EARLY.IDENTIFY_2D_SHAPES asserted by skills ['K.9']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.DISTRIBUTE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.DISTRIBUTE asserted by skills ['B.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.MODEL",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.EQUATION.MODEL asserted by skills ['B.9']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.MULTISTEP",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.EE.EQUATION.MULTISTEP"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.EQUATION.MULTISTEP asserted by skills ['B.7', 'B.8']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.ONE",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.EE.EQUATION.ONE"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.EQUATION.ONE asserted by skills ['B.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.TWO",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.EE.EQUATION.TWO"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.EQUATION.TWO asserted by skills ['B.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.EXPR",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.EE.EXPR"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.EXPR asserted by skills ['B.2', 'B.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.INEQUALITY.LINEAR",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.INEQUALITY.LINEAR asserted by skills ['B.11']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.LIKE_TERMS",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.EE.LIKE_TERMS"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.LIKE_TERMS asserted by skills ['B.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.MODEL.LINEAR",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.MODEL.LINEAR asserted by skills ['B.13']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.POLYNOMIALS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.POLYNOMIALS asserted by skills ['B.14']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.EE.SYSTEMS.LINEAR",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.EE.SYSTEMS.LINEAR asserted by skills ['B.12']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.F.LINEAR.EVALUATE",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.F.LINEAR.EVALUATE"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.F.LINEAR.EVALUATE asserted by skills ['C.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.F.LINEAR.MODEL",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.F.LINEAR.MODEL asserted by skills ['B.15']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.F.LINEAR.SLOPE_INTERCEPT",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.F.LINEAR.SLOPE_INTERCEPT"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.F.LINEAR.SLOPE_INTERCEPT asserted by skills ['C.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.F.QUADRATIC.VERTEX",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.F.QUADRATIC.VERTEX asserted by skills ['C.3', 'C.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.ANGLES",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.ANGLES asserted by skills ['E.1', 'G.12', 'G.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.AREA",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.AREA asserted by skills ['G.2', 'G.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.CIRCLE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.CIRCLE asserted by skills ['G.16', 'G.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.CLASSIFY_ANGLES",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.CLASSIFY_ANGLES asserted by skills ['G.24']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.CLASSIFY_QUADRILATERALS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.CLASSIFY_QUADRILATERALS asserted by skills ['G.23']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.COMPOSITE_3D",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.COMPOSITE_3D asserted by skills ['G.22']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.COMPOSITE_AREA",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.COMPOSITE_AREA asserted by skills ['G.20']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.COORDINATE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.COORDINATE asserted by skills ['G.14', 'G.17', 'G.9']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.PARALLEL",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.PARALLEL asserted by skills ['G.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.PARTITION_HALVES_FOURTHS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.PARTITION_HALVES_FOURTHS asserted by skills ['K.15']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.PERIMETER",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.PERIMETER asserted by skills ['G.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.POLYGONS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.POLYGONS asserted by skills ['G.13']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.PYTHAGOREAN",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.PYTHAGOREAN asserted by skills ['G.18', 'G.7']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.SHAPES_2D",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.SHAPES_2D asserted by skills ['K.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.SIMILARITY",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.SIMILARITY asserted by skills ['G.10']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.SPECIAL_RIGHT",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.SPECIAL_RIGHT asserted by skills ['G.19']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.SURFACE_AREA_PRISMS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.SURFACE_AREA_PRISMS asserted by skills ['G.25']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.TRANSFORMATIONS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.TRANSFORMATIONS asserted by skills ['G.15']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.TRIG",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.TRIG asserted by skills ['G.11']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.VOLUME_3D",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.VOLUME_3D asserted by skills ['G.8']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.G.VOLUME_SA_3D",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.G.VOLUME_SA_3D asserted by skills ['G.21']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSA.QUAD_FORMULA_NONMONIC",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSA.QUAD_FORMULA_NONMONIC asserted by skills ['C.8']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSF.ARITH_GEOM_SEQ_SERIES",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSF.ARITH_GEOM_SEQ_SERIES asserted by skills ['P.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSF.DOMAIN_RANGE_NOTATION",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSF.DOMAIN_RANGE_NOTATION asserted by skills ['C.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSF.EXPONENTIAL_GROWTH_DECAY",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSF.EXPONENTIAL_GROWTH_DECAY asserted by skills ['C.7']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSF.INVERSE_FUNCTIONS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSF.INVERSE_FUNCTIONS asserted by skills ['C.10']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSF.TRANSFORMATIONS_HK",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSF.TRANSFORMATIONS_HK asserted by skills ['C.9']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSF.UNIT_CIRCLE_TRIG",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSF.UNIT_CIRCLE_TRIG asserted by skills ['T.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSG.SINE_COSINE_LAWS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSG.SINE_COSINE_LAWS asserted by skills ['T.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSN.VECTOR_COMPONENTS_MAG",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSN.VECTOR_COMPONENTS_MAG asserted by skills ['X.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSS.CONDITIONAL_COMBINATIONS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSS.CONDITIONAL_COMBINATIONS asserted by skills ['E.8']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.HSS.NORMAL_DISTRIBUTION_SD",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.HSS.NORMAL_DISTRIBUTION_SD asserted by skills ['E.9']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.MD.COIN_VALUES_SUMS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.MD.COIN_VALUES_SUMS asserted by skills ['K.14']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.MD.CONVERSION",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.MD.CONVERSION asserted by skills ['D.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.MD.DATA_BAR",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.MD.DATA_BAR asserted by skills ['D.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.MD.LINE_PLOT_FRACTIONS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.MD.LINE_PLOT_FRACTIONS asserted by skills ['E.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.MD.TIME",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.MD.TIME asserted by skills ['K.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NBT.DECIMAL_ADD_SUB",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NBT.DECIMAL_ADD_SUB asserted by skills ['F.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NBT.DIVISION_WITH_REMAINDER",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NBT.DIVISION_WITH_REMAINDER asserted by skills ['N.7']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NBT.MULTIDIGIT_ADD_SUB",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NBT.MULTIDIGIT_ADD_SUB asserted by skills ['N.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NBT.MULTIDIGIT_BY_1DIGIT",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NBT.MULTIDIGIT_BY_1DIGIT asserted by skills ['N.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NBT.ROUNDING_PLACE_VALUE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NBT.ROUNDING_PLACE_VALUE asserted by skills ['N.8']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NF.ADD_SUB",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NF.ADD_SUB asserted by skills ['F.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NF.EQUIVALENT_COMPARE_FRAC",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NF.EQUIVALENT_COMPARE_FRAC asserted by skills ['F.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NF.FRACTION_ID",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NF.FRACTION_ID asserted by skills ['F.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NF.MULT_FRAC_BY_WHOLE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NF.MULT_FRAC_BY_WHOLE asserted by skills ['F.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.ADD_SUB",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.ADD_SUB asserted by skills ['K.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.COUNTING",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.NS.COUNTING"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.COUNTING asserted by skills ['K.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.DIVIDE_FRACTIONS_SIGNED",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.DIVIDE_FRACTIONS_SIGNED asserted by skills ['A.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.EXPONENTS",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.NS.EXPONENTS"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.EXPONENTS asserted by skills ['N.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.INTEGERS",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.NS.INTEGERS"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.INTEGERS asserted by skills ['A.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.NUMBER_LINE",
+      "status": "PROPOSED",
+      "relation": "ALL_OF",
+      "target_skill_codes": [
+        "MATH.NS.NUMBER_LINE"
+      ],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.NUMBER_LINE asserted by skills ['K.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.ORDER_OPS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.ORDER_OPS asserted by skills ['A.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.PLACE_VALUE_TENS_ONES",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.PLACE_VALUE_TENS_ONES asserted by skills ['K.10']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.SCI_NOTATION",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.SCI_NOTATION asserted by skills ['N.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.NS.SKIP_COUNTING_2_5_10",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.NS.SKIP_COUNTING_2_5_10 asserted by skills ['K.12']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.OA.DIV_FACTS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.OA.DIV_FACTS asserted by skills ['N.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.OA.MULTISTEP_WORD_4OPS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.OA.MULTISTEP_WORD_4OPS asserted by skills ['D.5']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.OA.MULT_FACTS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.OA.MULT_FACTS asserted by skills ['N.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.OA.NUMBER_PATTERNS",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.OA.NUMBER_PATTERNS asserted by skills ['P.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.OA.UNKNOWN_ADDEND",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.OA.UNKNOWN_ADDEND asserted by skills ['K.11']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.RP.CONVERT",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.RP.CONVERT asserted by skills ['F.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.RP.PERCENT",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.RP.PERCENT asserted by skills ['D.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.RP.PERCENT_PART_WHOLE",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.RP.PERCENT_PART_WHOLE asserted by skills ['D.7']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.RP.PROPORTION",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.RP.PROPORTION asserted by skills ['D.1']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.RP.UNIT_RATES_RATIO_TABLES",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.RP.UNIT_RATES_RATIO_TABLES asserted by skills ['D.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.SP.BOXPLOT_IQR",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.SP.BOXPLOT_IQR asserted by skills ['E.4']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.SP.CENTER_SPREAD",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.SP.CENTER_SPREAD asserted by skills ['E.2']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.SP.COMPOUND_PROBABILITY",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.SP.COMPOUND_PROBABILITY asserted by skills ['E.6']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.SP.PROBABILITY",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.SP.PROBABILITY asserted by skills ['E.3']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
+      "reviewed_by": null
+    },
+    {
+      "alias": "MATH.ELEMENTARY.MIHUR.SP.SCATTERPLOT_LOBF",
+      "status": "UNMAPPED",
+      "relation": null,
+      "target_skill_codes": [],
+      "evidence": [
+        "Mihur QB canonical MATH.SP.SCATTERPLOT_LOBF asserted by skills ['E.7']; see scripts/ops/export_mihur_pack.py for provenance."
+      ],
       "reviewed_by": null
     },
     {

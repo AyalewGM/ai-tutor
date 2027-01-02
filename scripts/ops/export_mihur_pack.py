@@ -380,6 +380,66 @@ JURISDICTIONS = {
 }
 
 
+def mihur_alias(qb_code: str) -> str:
+    """Alias-namespace a QB canonicalSkillCode (``MATH.*``) so it can never
+    auto-match an implemented canonical skill; manifest entries do the
+    explicit mapping."""
+    return "MATH.ELEMENTARY.MIHUR." + qb_code.removeprefix("MATH.")
+
+
+def emit_manifest() -> None:
+    """Upsert Mihur pack aliases into canonical_alias_map.v1.json.
+
+    Each distinct QB canonicalSkillCode becomes one manifest alias. The QB
+    codes that coincide with an implemented canonical skill code get a
+    PROPOSED self-mapping; the rest are recorded UNMAPPED — the FAMILY_MAP
+    generator mapping is a separate axis and does not certify canonical
+    skill coverage (that review is #282 follow-up work).
+    """
+    from app.canonical_problem_families import FAMILIES
+
+    known = {f.canonical_skill_code for f in FAMILIES.values()}
+    groups: dict[str, list[str]] = {}
+    for s in DUMP["skills"]:
+        groups.setdefault(s["canonicalSkillCode"], []).append(s["code"])
+
+    path = os.path.join(ROOT, "docs/curriculum/canonical_alias_map.v1.json")
+    with open(path) as f:
+        manifest = json.load(f)
+    entries = {a["alias"]: a for a in manifest["aliases"]}
+    for qb_code, skill_codes in groups.items():
+        alias = mihur_alias(qb_code)
+        evidence = [
+            "Mihur QB canonical {} asserted by skills {}; see "
+            "scripts/ops/export_mihur_pack.py for provenance.".format(
+                qb_code, sorted(skill_codes)
+            )
+        ]
+        if qb_code in known:
+            entries[alias] = {
+                "alias": alias,
+                "status": "PROPOSED",
+                "relation": "ALL_OF",
+                "target_skill_codes": [qb_code],
+                "evidence": evidence,
+                "reviewed_by": None,
+            }
+        else:
+            entries[alias] = {
+                "alias": alias,
+                "status": "UNMAPPED",
+                "relation": None,
+                "target_skill_codes": [],
+                "evidence": evidence,
+                "reviewed_by": None,
+            }
+    manifest["aliases"] = [entries[k] for k in sorted(entries)]
+    manifest["mapping_version"] = "draft-3-mihur"
+    with open(path, "w") as f:
+        json.dump(manifest, f, indent=2)
+        f.write("\n")
+
+
 def emit_pack(skills, qb_jur, jurisdiction, authority, cur_code, cur_name, version,
               grade_level, source_uri, prefix, outfile, weak_map) -> None:
     expectations: dict[str, dict] = {}
@@ -442,7 +502,10 @@ def emit_pack(skills, qb_jur, jurisdiction, authority, cur_code, cur_name, versi
             "description": s["shortDescription"],
             "difficulty_level": max(1, min(10, max_grade)),
             "canonical": {
-                "code": s["canonicalSkillCode"],
+                # Alias vocabulary, not an app canonical skill code — the
+                # #282 contract requires pack aliases to resolve only via
+                # the reviewed manifest (canonical_alias_map.v1.json).
+                "code": mihur_alias(s["canonicalSkillCode"]),
                 "name": s["name"],
                 "description": s["shortDescription"],
             },
@@ -507,6 +570,8 @@ def main() -> None:
             f"mihur-crosswalk-{jurisdiction['code'].lower()}-k12.json",
             weak_map,
         )
+
+    emit_manifest()
 
     print("weak family mappings:")
     for w in sorted(weak_map):

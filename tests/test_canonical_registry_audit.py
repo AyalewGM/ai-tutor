@@ -36,7 +36,8 @@ def test_every_family_carries_a_distinct_skill_code_namespace():
 
 def test_pack_manifest_covers_every_pack_alias():
     assert REPORT["curriculum"]["aliases_match_manifest"] is True
-    assert REPORT["curriculum"]["distinct_aliases"] == 42
+    # 42 legacy MATH.ELEMENTARY.* + 97 MATH.ELEMENTARY.MIHUR.* aliases.
+    assert REPORT["curriculum"]["distinct_aliases"] == 139
 
 
 def test_no_alias_auto_matches_an_implemented_skill():

@@ -715,7 +715,7 @@
    "description": "Kumon-style randomized ten-frames (1–20) with varying shapes and colors to build instant subitizing.",
    "difficulty_level": 1,
    "canonical": {
-    "code": "MATH.NS.COUNTING",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.COUNTING",
     "name": "Count counters in a ten-frame",
     "description": "Kumon-style randomized ten-frames (1–20) with varying shapes and colors to build instant subitizing."
    },
@@ -1131,7 +1131,7 @@
    "description": "Parametrized triangle through decagon rotated at random angles so learners identify properties, not orientation.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.G.SHAPES_2D",
+    "code": "MATH.ELEMENTARY.MIHUR.G.SHAPES_2D",
     "name": "Count sides of rotated 2D polygons",
     "description": "Parametrized triangle through decagon rotated at random angles so learners identify properties, not orientation."
    },
@@ -1469,7 +1469,7 @@
    "description": "Kumon-pace graded addition and subtraction facts scaling from within 10 to two-digit regrouping.",
    "difficulty_level": 3,
    "canonical": {
-    "code": "MATH.NS.ADD_SUB",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.ADD_SUB",
     "name": "Mental addition and subtraction fluency",
     "description": "Kumon-pace graded addition and subtraction facts scaling from within 10 to two-digit regrouping."
    },
@@ -1744,7 +1744,7 @@
    "description": "Parametrized hour and minute hands to the nearest half hour, quarter hour, or 5-minute interval.",
    "difficulty_level": 3,
    "canonical": {
-    "code": "MATH.MD.TIME",
+    "code": "MATH.ELEMENTARY.MIHUR.MD.TIME",
     "name": "Read an analog clock",
     "description": "Parametrized hour and minute hands to the nearest half hour, quarter hour, or 5-minute interval."
    },
@@ -2164,7 +2164,7 @@
    "description": "Read labeled intervals and locate point A across positive and negative number lines.",
    "difficulty_level": 6,
    "canonical": {
-    "code": "MATH.NS.NUMBER_LINE",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.NUMBER_LINE",
     "name": "Identify integers on a number line",
     "description": "Read labeled intervals and locate point A across positive and negative number lines."
    },
@@ -2641,7 +2641,7 @@
    "description": "Build fluency with negative signs and multi-term integer operations.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.NS.INTEGERS",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.INTEGERS",
     "name": "Add, subtract, and multiply signed integers",
     "description": "Build fluency with negative signs and multi-term integer operations."
    },
@@ -2933,7 +2933,7 @@
    "description": "Evaluate nested numerical expressions using exact grouping rules.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.NS.ORDER_OPS",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.ORDER_OPS",
     "name": "Order of operations with exponents and negatives",
     "description": "Evaluate nested numerical expressions using exact grouping rules."
    },
@@ -3225,7 +3225,7 @@
    "description": "Kumon-pace graded multiplication drill scaling from 2–5 facts through 12×12 mastery.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.OA.MULT_FACTS",
+    "code": "MATH.ELEMENTARY.MIHUR.OA.MULT_FACTS",
     "name": "Multiplication facts fluency (2s–12s)",
     "description": "Kumon-pace graded multiplication drill scaling from 2–5 facts through 12×12 mastery."
    },
@@ -3500,7 +3500,7 @@
    "description": "Build rapid inverse multiplication recall with zero-remainder division facts up to 144 ÷ 12.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.OA.DIV_FACTS",
+    "code": "MATH.ELEMENTARY.MIHUR.OA.DIV_FACTS",
     "name": "Exact division facts fluency",
     "description": "Build rapid inverse multiplication recall with zero-remainder division facts up to 144 ÷ 12."
    },
@@ -3792,7 +3792,7 @@
    "description": "Read shaded equal parts on a fraction bar model and enter the exact reduced fraction.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.NF.FRACTION_ID",
+    "code": "MATH.ELEMENTARY.MIHUR.NF.FRACTION_ID",
     "name": "Identify fractions from visual fraction bars",
     "description": "Read shaded equal parts on a fraction bar model and enter the exact reduced fraction."
    },
@@ -4215,7 +4215,7 @@
    "description": "Dual fraction-bar models for like and unlike denominators with exact reduced rational answers.",
    "difficulty_level": 6,
    "canonical": {
-    "code": "MATH.NF.ADD_SUB",
+    "code": "MATH.ELEMENTARY.MIHUR.NF.ADD_SUB",
     "name": "Add and subtract fractions (visual bars)",
     "description": "Dual fraction-bar models for like and unlike denominators with exact reduced rational answers."
    },
@@ -4716,7 +4716,7 @@
    "description": "Switch fluently between benchmark and exact fractions, decimals, and percentage values.",
    "difficulty_level": 7,
    "canonical": {
-    "code": "MATH.RP.CONVERT",
+    "code": "MATH.ELEMENTARY.MIHUR.RP.CONVERT",
     "name": "Convert between fractions, decimals, and percents",
     "description": "Switch fluently between benchmark and exact fractions, decimals, and percentage values."
    },
@@ -4957,7 +4957,7 @@
    "description": "Simplify product, quotient, zero, and power-of-a-power laws, including rewriting powers with a smaller base.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.NS.EXPONENTS",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.EXPONENTS",
     "name": "Exponent laws, power of a power & base change",
     "description": "Simplify product, quotient, zero, and power-of-a-power laws, including rewriting powers with a smaller base."
    },
@@ -5249,7 +5249,7 @@
    "description": "Convert between standard and scientific notation, re-normalize improper coefficients, and multiply/divide powers of 10.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.NS.SCI_NOTATION",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.SCI_NOTATION",
     "name": "Scientific notation (convert, normalize & ops)",
     "description": "Convert between standard and scientific notation, re-normalize improper coefficients, and multiply/divide powers of 10."
    },
@@ -5541,7 +5541,7 @@
    "description": "Visual area-model supported expansion with DIST_001 partial-distribution diagnostics.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.EE.DISTRIBUTE",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.DISTRIBUTE",
     "name": "Expand expressions with the distributive property",
     "description": "Visual area-model supported expansion with DIST_001 partial-distribution diagnostics."
    },
@@ -5951,7 +5951,7 @@
    "description": "Identify the step where a worked expansion went wrong and choose the corrected result.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.EE.EXPR",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EXPR",
     "name": "Diagnose a distributive-property error",
     "description": "Identify the step where a worked expansion went wrong and choose the corrected result."
    },
@@ -6243,7 +6243,7 @@
    "description": "Simplify linear expressions by grouping variable and constant terms accurately.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.EE.LIKE_TERMS",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.LIKE_TERMS",
     "name": "Combine like terms",
     "description": "Simplify linear expressions by grouping variable and constant terms accurately."
    },
@@ -6535,7 +6535,7 @@
    "description": "Substitute positive and negative values into algebraic formulas.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.EE.EXPR",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EXPR",
     "name": "Evaluate algebraic expressions",
     "description": "Substitute positive and negative values into algebraic formulas."
    },
@@ -6827,7 +6827,7 @@
    "description": "Use inverse operations to isolate the variable with signed integer coefficients.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.EE.EQUATION.ONE",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.ONE",
     "name": "Solve one-step linear equations",
     "description": "Use inverse operations to isolate the variable with signed integer coefficients."
    },
@@ -7102,7 +7102,7 @@
    "description": "From the MTH1W pilot package: solve ax + b = c and report exact fractions when needed.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.EE.EQUATION.TWO",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.TWO",
     "name": "Solve signed two-step equations (exact rational)",
     "description": "From the MTH1W pilot package: solve ax + b = c and report exact fractions when needed."
    },
@@ -7394,7 +7394,7 @@
    "description": "Expand parentheses, collect terms, and solve for exact variable values.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.EE.EQUATION.MULTISTEP",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.MULTISTEP",
     "name": "Solve multi-step equations with distribution",
     "description": "Expand parentheses, collect terms, and solve for exact variable values."
    },
@@ -7686,7 +7686,7 @@
    "description": "Collect variable terms on one side without losing signs.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.EE.EQUATION.MULTISTEP",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.MULTISTEP",
     "name": "Solve equations with variables on both sides",
     "description": "Collect variable terms on one side without losing signs."
    },
@@ -7978,7 +7978,7 @@
    "description": "Read an algebraic pan balance representing ax + b = c and isolate the exact integer value of x.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.EE.EQUATION.MODEL",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.EQUATION.MODEL",
     "name": "Solve equations on a visual balance scale",
     "description": "Read an algebraic pan balance representing ax + b = c and isolate the exact integer value of x."
    },
@@ -8414,7 +8414,7 @@
    "description": "Solve x² + bx + c = 0 by factoring and report the specified root as an exact integer.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.A.QUAD.FACTOR",
+    "code": "MATH.ELEMENTARY.MIHUR.A.QUAD.FACTOR",
     "name": "Factor monic quadratics to find roots",
     "description": "Solve x² + bx + c = 0 by factoring and report the specified root as an exact integer."
    },
@@ -8706,7 +8706,7 @@
    "description": "Solve one- and two-step inequalities ax + b ⋚ c, flipping the inequality symbol when dividing by a negative.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.EE.INEQUALITY.LINEAR",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.INEQUALITY.LINEAR",
     "name": "Solve linear inequalities (including sign flip)",
     "description": "Solve one- and two-step inequalities ax + b ⋚ c, flipping the inequality symbol when dividing by a negative."
    },
@@ -8998,7 +8998,7 @@
    "description": "Find the exact intersection point (x, y) of two linear equations with integer solutions.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.EE.SYSTEMS.LINEAR",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.SYSTEMS.LINEAR",
     "name": "Solve 2×2 linear systems as an ordered pair (x, y)",
     "description": "Find the exact intersection point (x, y) of two linear equations with integer solutions."
    },
@@ -9290,7 +9290,7 @@
    "description": "Model flat fee + unit rate contexts with a guided intermediate step check before solving for the final total.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.EE.MODEL.LINEAR",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.MODEL.LINEAR",
     "name": "Multi-part linear rate word problems",
     "description": "Model flat fee + unit rate contexts with a guided intermediate step check before solving for the final total."
    },
@@ -9582,7 +9582,7 @@
    "description": "Identify monomial/binomial/trinomial terms and apply quotient power laws to divide polynomials by a monomial.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.EE.POLYNOMIALS",
+    "code": "MATH.ELEMENTARY.MIHUR.EE.POLYNOMIALS",
     "name": "Classify polynomials & divide by a monomial",
     "description": "Identify monomial/binomial/trinomial terms and apply quotient power laws to divide polynomials by a monomial."
    },
@@ -9874,7 +9874,7 @@
    "description": "Determine rate of change m and initial value b from a table or graph, then extrapolate or solve for the input.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.F.LINEAR.MODEL",
+    "code": "MATH.ELEMENTARY.MIHUR.F.LINEAR.MODEL",
     "name": "Linear relations: graph & table to equation",
     "description": "Determine rate of change m and initial value b from a table or graph, then extrapolate or solve for the input."
    },
@@ -10166,7 +10166,7 @@
    "description": "Trace variables, conditionals, discount expressions, and point-above-line checks in Ontario MTH1W pseudocode.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.CT.PSEUDOCODE",
+    "code": "MATH.ELEMENTARY.MIHUR.CT.PSEUDOCODE",
     "name": "Coding & pseudocode tracing (EQAO)",
     "description": "Trace variables, conditionals, discount expressions, and point-above-line checks in Ontario MTH1W pseudocode."
    },
@@ -10661,7 +10661,7 @@
    "description": "Compute function outputs accurately from linear rules written in function notation.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.F.LINEAR.EVALUATE",
+    "code": "MATH.ELEMENTARY.MIHUR.F.LINEAR.EVALUATE",
     "name": "Evaluate a linear function f(x)",
     "description": "Compute function outputs accurately from linear rules written in function notation."
    },
@@ -10953,7 +10953,7 @@
    "description": "Calculate constant rate of change (rise over run) from ordered pairs in a table.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.F.LINEAR.SLOPE_INTERCEPT",
+    "code": "MATH.ELEMENTARY.MIHUR.F.LINEAR.SLOPE_INTERCEPT",
     "name": "Find slope from a table of values",
     "description": "Calculate constant rate of change (rise over run) from ordered pairs in a table."
    },
@@ -11245,7 +11245,7 @@
    "description": "Visual parabola on a Cartesian plane with randomized vertex (h, k) and opening direction.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.F.QUADRATIC.VERTEX",
+    "code": "MATH.ELEMENTARY.MIHUR.F.QUADRATIC.VERTEX",
     "name": "Find quadratic vertex y-value from parabola graph",
     "description": "Visual parabola on a Cartesian plane with randomized vertex (h, k) and opening direction."
    },
@@ -11769,7 +11769,7 @@
    "description": "Compute the instantaneous rate of change f′(x₀) for polynomial functions axⁿ + bx.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.C.DERIVATIVE.POWER",
+    "code": "MATH.ELEMENTARY.MIHUR.C.DERIVATIVE.POWER",
     "name": "Evaluate derivatives using the power rule",
     "description": "Compute the instantaneous rate of change f′(x₀) for polynomial functions axⁿ + bx."
    },
@@ -12044,7 +12044,7 @@
    "description": "Read both coordinates of the turning point (h, k) from a live parabola graph and vertex-form equation.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.F.QUADRATIC.VERTEX",
+    "code": "MATH.ELEMENTARY.MIHUR.F.QUADRATIC.VERTEX",
     "name": "Identify parabola vertex as ordered pair (h, k)",
     "description": "Read both coordinates of the turning point (h, k) from a live parabola graph and vertex-form equation."
    },
@@ -12568,7 +12568,7 @@
    "description": "Find missing values in proportional relationships with exact integer or fractional answers.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.RP.PROPORTION",
+    "code": "MATH.ELEMENTARY.MIHUR.RP.PROPORTION",
     "name": "Solve proportions using equivalent ratios",
     "description": "Find missing values in proportional relationships with exact integer or fractional answers."
    },
@@ -12860,7 +12860,7 @@
    "description": "Bar-model supported discounts, markups, and relative change calculations.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.RP.PERCENT",
+    "code": "MATH.ELEMENTARY.MIHUR.RP.PERCENT",
     "name": "Calculate percent increase and decrease",
     "description": "Bar-model supported discounts, markups, and relative change calculations."
    },
@@ -13328,7 +13328,7 @@
    "description": "Convert m↔ft, gal↔L, kg↔lb, mi↔km, and fl oz↔mL using cross-multiplication proportions from a reference chart.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.MD.CONVERSION",
+    "code": "MATH.ELEMENTARY.MIHUR.MD.CONVERSION",
     "name": "Metric & imperial unit conversions (proportions)",
     "description": "Convert m↔ft, gal↔L, kg↔lb, mi↔km, and fl oz↔mL using cross-multiplication proportions from a reference chart."
    },
@@ -13535,7 +13535,7 @@
    "description": "Parametrized rectangle dimensions and units with optional unit-square grid overlay.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.G.PERIMETER",
+    "code": "MATH.ELEMENTARY.MIHUR.G.PERIMETER",
     "name": "Perimeter of rectangles (visual grid)",
     "description": "Parametrized rectangle dimensions and units with optional unit-square grid overlay."
    },
@@ -14003,7 +14003,7 @@
    "description": "IXL/Kumon-style visual rectangle with live tiled unit squares fading off at higher tiers.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.G.AREA",
+    "code": "MATH.ELEMENTARY.MIHUR.G.AREA",
     "name": "Area of rectangles (unit-square grid)",
     "description": "IXL/Kumon-style visual rectangle with live tiled unit squares fading off at higher tiers."
    },
@@ -14471,7 +14471,7 @@
    "description": "Parametrized flipped triangles displaying dashed height and right-angle altitude marker.",
    "difficulty_level": 7,
    "canonical": {
-    "code": "MATH.G.AREA",
+    "code": "MATH.ELEMENTARY.MIHUR.G.AREA",
     "name": "Area of triangles with perpendicular altitude",
     "description": "Parametrized flipped triangles displaying dashed height and right-angle altitude marker."
    },
@@ -14923,7 +14923,7 @@
    "description": "Randomized rotated radius/diameter line; enter the exact coefficient of π.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.G.CIRCLE",
+    "code": "MATH.ELEMENTARY.MIHUR.G.CIRCLE",
     "name": "Circle circumference and area (in terms of π)",
     "description": "Randomized rotated radius/diameter line; enter the exact coefficient of π."
    },
@@ -15348,7 +15348,7 @@
    "description": "Dynamic angle-pair diagrams with color-coded known and unknown arcs.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.G.ANGLES",
+    "code": "MATH.ELEMENTARY.MIHUR.G.ANGLES",
     "name": "Complementary, supplementary, and vertical angles",
     "description": "Dynamic angle-pair diagrams with color-coded known and unknown arcs."
    },
@@ -15743,7 +15743,7 @@
    "description": "Parametrized corresponding, alternate interior, and same-side interior angle diagrams.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.PARALLEL",
+    "code": "MATH.ELEMENTARY.MIHUR.G.PARALLEL",
     "name": "Parallel lines cut by a transversal",
     "description": "Parametrized corresponding, alternate interior, and same-side interior angle diagrams."
    },
@@ -16163,7 +16163,7 @@
    "description": "Find the hypotenuse or missing leg using exact scaled Pythagorean triples across flipped orientations.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.PYTHAGOREAN",
+    "code": "MATH.ELEMENTARY.MIHUR.G.PYTHAGOREAN",
     "name": "Pythagorean theorem (random orientation & vertices)",
     "description": "Find the hypotenuse or missing leg using exact scaled Pythagorean triples across flipped orientations."
    },
@@ -16678,7 +16678,7 @@
    "description": "Isometric 3D prism with hidden dashed edges and randomized length, width, height, and units.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.G.VOLUME_3D",
+    "code": "MATH.ELEMENTARY.MIHUR.G.VOLUME_3D",
     "name": "Volume of 3D rectangular prisms",
     "description": "Isometric 3D prism with hidden dashed edges and randomized length, width, height, and units."
    },
@@ -17130,7 +17130,7 @@
    "description": "Cartesian grid with plotted labeled points and dashed rise/run right triangle guide.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.COORDINATE",
+    "code": "MATH.ELEMENTARY.MIHUR.G.COORDINATE",
     "name": "Distance between two points on a coordinate plane",
     "description": "Cartesian grid with plotted labeled points and dashed rise/run right triangle guide."
    },
@@ -17854,7 +17854,7 @@
    "description": "Side-by-side scaled ΔABC ~ ΔDEF diagrams with randomized dimensions and exact proportional answers.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.SIMILARITY",
+    "code": "MATH.ELEMENTARY.MIHUR.G.SIMILARITY",
     "name": "Similar triangles and scale factor",
     "description": "Side-by-side scaled ΔABC ~ ΔDEF diagrams with randomized dimensions and exact proportional answers."
    },
@@ -18238,7 +18238,7 @@
    "description": "Find exact reduced trigonometric ratios from randomly oriented right triangles marked with θ.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.TRIG",
+    "code": "MATH.ELEMENTARY.MIHUR.G.TRIG",
     "name": "Right-triangle trigonometry (exact sin, cos, tan)",
     "description": "Find exact reduced trigonometric ratios from randomly oriented right triangles marked with θ."
    },
@@ -18664,7 +18664,7 @@
    "description": "Dynamic triangle with extended base ray and randomized remote interior angles.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.ANGLES",
+    "code": "MATH.ELEMENTARY.MIHUR.G.ANGLES",
     "name": "Exterior angle theorem of a triangle",
     "description": "Dynamic triangle with extended base ray and randomized remote interior angles."
    },
@@ -19084,7 +19084,7 @@
    "description": "Use the 180° interior angle sum theorem with randomized acute and obtuse triangles.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.G.ANGLES",
+    "code": "MATH.ELEMENTARY.MIHUR.G.ANGLES",
     "name": "Find missing interior angles in triangles",
     "description": "Use the 180° interior angle sum theorem with randomized acute and obtuse triangles."
    },
@@ -19504,7 +19504,7 @@
    "description": "Reusable parametrized polygon family using (n − 2) × 180° across rotated pentagons through dodecagons.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.POLYGONS",
+    "code": "MATH.ELEMENTARY.MIHUR.G.POLYGONS",
     "name": "Interior angle sum of n-sided polygons",
     "description": "Reusable parametrized polygon family using (n − 2) × 180° across rotated pentagons through dodecagons."
    },
@@ -19929,7 +19929,7 @@
    "description": "Cartesian grid showing endpoints A and B; find the exact x- or y-coordinate of midpoint M.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.COORDINATE",
+    "code": "MATH.ELEMENTARY.MIHUR.G.COORDINATE",
     "name": "Midpoint of a segment on a coordinate plane",
     "description": "Cartesian grid showing endpoints A and B; find the exact x- or y-coordinate of midpoint M."
    },
@@ -20653,7 +20653,7 @@
    "description": "Pre-image triangle on a live coordinate plane; apply (x + a, y + b) to find an image coordinate.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.TRANSFORMATIONS",
+    "code": "MATH.ELEMENTARY.MIHUR.G.TRANSFORMATIONS",
     "name": "Translate coordinates of a triangle",
     "description": "Pre-image triangle on a live coordinate plane; apply (x + a, y + b) to find an image coordinate."
    },
@@ -21585,7 +21585,7 @@
    "description": "Inverse circle geometry: given exact C = kπ or A = kπ, recover radius r without memorizing.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.CIRCLE",
+    "code": "MATH.ELEMENTARY.MIHUR.G.CIRCLE",
     "name": "Find circle radius from circumference or area",
     "description": "Inverse circle geometry: given exact C = kπ or A = kπ, recover radius r without memorizing."
    },
@@ -22037,7 +22037,7 @@
    "description": "Cartesian grid showing endpoints A and B; enter the full midpoint ordered pair (x, y) using integers or halves.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.COORDINATE",
+    "code": "MATH.ELEMENTARY.MIHUR.G.COORDINATE",
     "name": "Find segment midpoint as ordered pair (x, y)",
     "description": "Cartesian grid showing endpoints A and B; enter the full midpoint ordered pair (x, y) using integers or halves."
    },
@@ -22761,7 +22761,7 @@
    "description": "Find missing hypotenuse or leg lengths in exact simplified a√b form with unsimplified-radical diagnostics.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.PYTHAGOREAN",
+    "code": "MATH.ELEMENTARY.MIHUR.G.PYTHAGOREAN",
     "name": "Pythagorean theorem (exact simplified radicals)",
     "description": "Find missing hypotenuse or leg lengths in exact simplified a√b form with unsimplified-radical diagnostics."
    },
@@ -23276,7 +23276,7 @@
    "description": "Determine exact side lengths using √2 and √3 special right-triangle ratios with live rotated diagrams.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.SPECIAL_RIGHT",
+    "code": "MATH.ELEMENTARY.MIHUR.G.SPECIAL_RIGHT",
     "name": "Special right triangles (45-45-90 & 30-60-90)",
     "description": "Determine exact side lengths using √2 and √3 special right-triangle ratios with live rotated diagrams."
    },
@@ -23798,7 +23798,7 @@
    "description": "L-shapes, semicircles, inscribed circles in squares, and shaded rings (annuli) with live diagrams.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.G.COMPOSITE_AREA",
+    "code": "MATH.ELEMENTARY.MIHUR.G.COMPOSITE_AREA",
     "name": "Perimeter & area of composite 2D shapes",
     "description": "L-shapes, semicircles, inscribed circles in squares, and shaded rings (annuli) with live diagrams."
    },
@@ -24265,7 +24265,7 @@
    "description": "Use V_cone = V_cyl / 3, Pythagorean slant height, and inverse formulas with live 3D diagrams (answers in π or rounded).",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.VOLUME_SA_3D",
+    "code": "MATH.ELEMENTARY.MIHUR.G.VOLUME_SA_3D",
     "name": "Cylinders & cones: volume, SA & inverse height",
     "description": "Use V_cone = V_cyl / 3, Pythagorean slant height, and inverse formulas with live 3D diagrams (answers in π or rounded)."
    },
@@ -24694,7 +24694,7 @@
    "description": "Cone-on-cylinder volume & exposed surface area, plus how doubling/tripling sides affects P (×k), A (×k²), and V (×k³).",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.G.COMPOSITE_3D",
+    "code": "MATH.ELEMENTARY.MIHUR.G.COMPOSITE_3D",
     "name": "Composite 3D solids & dimension scaling",
     "description": "Cone-on-cylinder volume & exposed surface area, plus how doubling/tripling sides affects P (×k), A (×k²), and V (×k³)."
    },
@@ -25120,7 +25120,7 @@
    "description": "Interpret small data sets to determine measures of center and spread.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.SP.CENTER_SPREAD",
+    "code": "MATH.ELEMENTARY.MIHUR.SP.CENTER_SPREAD",
     "name": "Calculate mean, median, and range",
     "description": "Interpret small data sets to determine measures of center and spread."
    },
@@ -25412,7 +25412,7 @@
    "description": "Live vertical bar chart questions asking for category totals, differences, and combined counts.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.MD.DATA_BAR",
+    "code": "MATH.ELEMENTARY.MIHUR.MD.DATA_BAR",
     "name": "Read and interpret bar graphs",
     "description": "Live vertical bar chart questions asking for category totals, differences, and combined counts."
    },
@@ -26088,7 +26088,7 @@
    "description": "Calculate exact reduced fraction probabilities for marbles, number cubes, and fair spinners.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.SP.PROBABILITY",
+    "code": "MATH.ELEMENTARY.MIHUR.SP.PROBABILITY",
     "name": "Probability of simple events",
     "description": "Calculate exact reduced fraction probabilities for marbles, number cubes, and fair spinners."
    },
@@ -26380,7 +26380,7 @@
    "description": "Read 5-number summaries, interquartile range, 25/50/75% quartile statements, and 1.5×IQR outlier fences from live plots.",
    "difficulty_level": 9,
    "canonical": {
-    "code": "MATH.SP.BOXPLOT_IQR",
+    "code": "MATH.ELEMENTARY.MIHUR.SP.BOXPLOT_IQR",
     "name": "Box-and-whisker plots, IQR & outlier fences",
     "description": "Read 5-number summaries, interquartile range, 25/50/75% quartile statements, and 1.5×IQR outlier fences from live plots."
    },
@@ -26976,7 +26976,7 @@
    "description": "Count scattered, clustered, and row-arranged sets of up to 20 objects accurately.",
    "difficulty_level": 1,
    "canonical": {
-    "code": "MATH.EARLY.COUNT_OBJECTS_20",
+    "code": "MATH.ELEMENTARY.MIHUR.EARLY.COUNT_OBJECTS_20",
     "name": "Count objects 1–20 (scattered arrays)",
     "description": "Count scattered, clustered, and row-arranged sets of up to 20 objects accurately."
    },
@@ -27428,7 +27428,7 @@
    "description": "Compare two visual groups or numerals to 20 using greater than, less than, or equal.",
    "difficulty_level": 1,
    "canonical": {
-    "code": "MATH.EARLY.COMPARE_QUANTITIES_20",
+    "code": "MATH.ELEMENTARY.MIHUR.EARLY.COMPARE_QUANTITIES_20",
     "name": "Compare quantities & order numbers to 20",
     "description": "Compare two visual groups or numerals to 20 using greater than, less than, or equal."
    },
@@ -27911,7 +27911,7 @@
    "description": "Complete part-whole number bonds to build and break apart numbers up to 10.",
    "difficulty_level": 1,
    "canonical": {
-    "code": "MATH.EARLY.COMPOSE_DECOMPOSE_10",
+    "code": "MATH.ELEMENTARY.MIHUR.EARLY.COMPOSE_DECOMPOSE_10",
     "name": "Compose & decompose numbers to 10",
     "description": "Complete part-whole number bonds to build and break apart numbers up to 10."
    },
@@ -28321,7 +28321,7 @@
    "description": "Recognize circles, triangles, squares, rectangles, pentagons, and hexagons by attributes.",
    "difficulty_level": 1,
    "canonical": {
-    "code": "MATH.EARLY.IDENTIFY_2D_SHAPES",
+    "code": "MATH.ELEMENTARY.MIHUR.EARLY.IDENTIFY_2D_SHAPES",
     "name": "Identify 2D shapes by name",
     "description": "Recognize circles, triangles, squares, rectangles, pentagons, and hexagons by attributes."
    },
@@ -28773,7 +28773,7 @@
    "description": "Read tens rods and ones units (and hundreds flats in grade 2) to write two- and three-digit numbers.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.NS.PLACE_VALUE_TENS_ONES",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.PLACE_VALUE_TENS_ONES",
     "name": "Place value: tens & ones (base-ten blocks)",
     "description": "Read tens rods and ones units (and hundreds flats in grade 2) to write two- and three-digit numbers."
    },
@@ -29225,7 +29225,7 @@
    "description": "Find the missing addend or subtrahend in part-whole addition and subtraction equations.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.OA.UNKNOWN_ADDEND",
+    "code": "MATH.ELEMENTARY.MIHUR.OA.UNKNOWN_ADDEND",
     "name": "Missing addend (5 + □ = 8)",
     "description": "Find the missing addend or subtrahend in part-whole addition and subtraction equations."
    },
@@ -29805,7 +29805,7 @@
    "description": "Count forward by equal hops of 2, 5, or 10 along a visual number line.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.NS.SKIP_COUNTING_2_5_10",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.SKIP_COUNTING_2_5_10",
     "name": "Skip counting by 2s, 5s & 10s",
     "description": "Count forward by equal hops of 2, 5, or 10 along a visual number line."
    },
@@ -30147,7 +30147,7 @@
    "description": "Interpret icon counts, scaled keys, and tally bundles to answer totals and comparison questions.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.DATA.PICTOGRAPH_TALLY",
+    "code": "MATH.ELEMENTARY.MIHUR.DATA.PICTOGRAPH_TALLY",
     "name": "Read pictographs & tally charts",
     "description": "Interpret icon counts, scaled keys, and tally bundles to answer totals and comparison questions."
    },
@@ -30871,7 +30871,7 @@
    "description": "Identify pennies, nickels, dimes, and quarters and find the total value in cents.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.MD.COIN_VALUES_SUMS",
+    "code": "MATH.ELEMENTARY.MIHUR.MD.COIN_VALUES_SUMS",
     "name": "Coin identification & small sums",
     "description": "Identify pennies, nickels, dimes, and quarters and find the total value in cents."
    },
@@ -31466,7 +31466,7 @@
    "description": "Identify equal shares (halves, thirds, and fourths) in partitioned visual models.",
    "difficulty_level": 2,
    "canonical": {
-    "code": "MATH.G.PARTITION_HALVES_FOURTHS",
+    "code": "MATH.ELEMENTARY.MIHUR.G.PARTITION_HALVES_FOURTHS",
     "name": "Halves, thirds & fourths of shapes",
     "description": "Identify equal shares (halves, thirds, and fourths) in partitioned visual models."
    },
@@ -31951,7 +31951,7 @@
    "description": "Add and subtract 3- and 4-digit whole numbers fluently with carrying and borrowing.",
    "difficulty_level": 4,
    "canonical": {
-    "code": "MATH.NBT.MULTIDIGIT_ADD_SUB",
+    "code": "MATH.ELEMENTARY.MIHUR.NBT.MULTIDIGIT_ADD_SUB",
     "name": "Multi-digit add & subtract with regrouping",
     "description": "Add and subtract 3- and 4-digit whole numbers fluently with carrying and borrowing."
    },
@@ -32523,7 +32523,7 @@
    "description": "Multiply 2- and 3-digit numbers by 1-digit factors using expanded area models and partial products.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.NBT.MULTIDIGIT_BY_1DIGIT",
+    "code": "MATH.ELEMENTARY.MIHUR.NBT.MULTIDIGIT_BY_1DIGIT",
     "name": "Multi-digit × 1-digit (area model)",
     "description": "Multiply 2- and 3-digit numbers by 1-digit factors using expanded area models and partial products."
    },
@@ -32963,7 +32963,7 @@
    "description": "Divide multi-digit dividends by 1-digit divisors and find exact quotients or remainders.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.NBT.DIVISION_WITH_REMAINDER",
+    "code": "MATH.ELEMENTARY.MIHUR.NBT.DIVISION_WITH_REMAINDER",
     "name": "Long division with remainder",
     "description": "Divide multi-digit dividends by 1-digit divisors and find exact quotients or remainders."
    },
@@ -33559,7 +33559,7 @@
    "description": "Round whole numbers to the nearest 10, 100, or 1,000 using midpoint number lines.",
    "difficulty_level": 4,
    "canonical": {
-    "code": "MATH.NBT.ROUNDING_PLACE_VALUE",
+    "code": "MATH.ELEMENTARY.MIHUR.NBT.ROUNDING_PLACE_VALUE",
     "name": "Rounding to place value",
     "description": "Round whole numbers to the nearest 10, 100, or 1,000 using midpoint number lines."
    },
@@ -34043,7 +34043,7 @@
    "description": "Identify equivalent fractions and compare fractions with unlike denominators using fraction bars.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.NF.EQUIVALENT_COMPARE_FRAC",
+    "code": "MATH.ELEMENTARY.MIHUR.NF.EQUIVALENT_COMPARE_FRAC",
     "name": "Equivalent fractions & comparing fractions",
     "description": "Identify equivalent fractions and compare fractions with unlike denominators using fraction bars."
    },
@@ -34655,7 +34655,7 @@
    "description": "Multiply unit and proper fractions by whole numbers using repeated addition models.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.NF.MULT_FRAC_BY_WHOLE",
+    "code": "MATH.ELEMENTARY.MIHUR.NF.MULT_FRAC_BY_WHOLE",
     "name": "Multiply unit fraction × whole number",
     "description": "Multiply unit and proper fractions by whole numbers using repeated addition models."
    },
@@ -35350,7 +35350,7 @@
    "description": "Read tenths and hundredths and add or subtract decimals by aligning place values.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.NBT.DECIMAL_ADD_SUB",
+    "code": "MATH.ELEMENTARY.MIHUR.NBT.DECIMAL_ADD_SUB",
     "name": "Decimal place value & add/subtract tenths–hundredths",
     "description": "Read tenths and hundredths and add or subtract decimals by aligning place values."
    },
@@ -35802,7 +35802,7 @@
    "description": "Classify squares, rectangles, rhombuses, parallelograms, and trapezoids by sides and right angles.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.G.CLASSIFY_QUADRILATERALS",
+    "code": "MATH.ELEMENTARY.MIHUR.G.CLASSIFY_QUADRILATERALS",
     "name": "Classify quadrilaterals",
     "description": "Classify squares, rectangles, rhombuses, parallelograms, and trapezoids by sides and right angles."
    },
@@ -36227,7 +36227,7 @@
    "description": "Classify angles by visual benchmark and degree measure into acute, right, obtuse, or straight.",
    "difficulty_level": 4,
    "canonical": {
-    "code": "MATH.G.CLASSIFY_ANGLES",
+    "code": "MATH.ELEMENTARY.MIHUR.G.CLASSIFY_ANGLES",
     "name": "Angle types: acute, right, obtuse & straight",
     "description": "Classify angles by visual benchmark and degree measure into acute, right, obtuse, or straight."
    },
@@ -36647,7 +36647,7 @@
    "description": "Model and solve two-step real-world word problems combining addition, subtraction, multiplication, and division.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.OA.MULTISTEP_WORD_4OPS",
+    "code": "MATH.ELEMENTARY.MIHUR.OA.MULTISTEP_WORD_4OPS",
     "name": "Multi-step word problems (all 4 operations)",
     "description": "Model and solve two-step real-world word problems combining addition, subtraction, multiplication, and division."
    },
@@ -37220,7 +37220,7 @@
    "description": "Identify growing, shrinking, and two-step input-output rules to predict the next term in a sequence.",
    "difficulty_level": 4,
    "canonical": {
-    "code": "MATH.OA.NUMBER_PATTERNS",
+    "code": "MATH.ELEMENTARY.MIHUR.OA.NUMBER_PATTERNS",
     "name": "Number patterns & sequences",
     "description": "Identify growing, shrinking, and two-step input-output rules to predict the next term in a sequence."
    },
@@ -38024,7 +38024,7 @@
    "description": "Read fractional line plots (halves, fourths, eighths) to find total counts, differences, and combined lengths.",
    "difficulty_level": 5,
    "canonical": {
-    "code": "MATH.MD.LINE_PLOT_FRACTIONS",
+    "code": "MATH.ELEMENTARY.MIHUR.MD.LINE_PLOT_FRACTIONS",
     "name": "Line plots with fractional data",
     "description": "Read fractional line plots (halves, fourths, eighths) to find total counts, differences, and combined lengths."
    },
@@ -38721,7 +38721,7 @@
    "description": "Divide fractions by whole numbers and fractions using reciprocals, including signed rational quotients.",
    "difficulty_level": 7,
    "canonical": {
-    "code": "MATH.NS.DIVIDE_FRACTIONS_SIGNED",
+    "code": "MATH.ELEMENTARY.MIHUR.NS.DIVIDE_FRACTIONS_SIGNED",
     "name": "Divide fractions & signed division",
     "description": "Divide fractions by whole numbers and fractions using reciprocals, including signed rational quotients."
    },
@@ -39232,7 +39232,7 @@
    "description": "Compute unit rates and complete missing entries in proportional ratio tables.",
    "difficulty_level": 7,
    "canonical": {
-    "code": "MATH.RP.UNIT_RATES_RATIO_TABLES",
+    "code": "MATH.ELEMENTARY.MIHUR.RP.UNIT_RATES_RATIO_TABLES",
     "name": "Unit rates & ratio tables",
     "description": "Compute unit rates and complete missing entries in proportional ratio tables."
    },
@@ -39928,7 +39928,7 @@
    "description": "Find the part given a percent and whole, or recover the original whole from a percent and part.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.RP.PERCENT_PART_WHOLE",
+    "code": "MATH.ELEMENTARY.MIHUR.RP.PERCENT_PART_WHOLE",
     "name": "Percent: find part, whole & percent",
     "description": "Find the part given a percent and whole, or recover the original whole from a percent and part."
    },
@@ -40473,7 +40473,7 @@
    "description": "Calculate total and lateral surface area of rectangular and triangular prisms from 3D dimensions.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.G.SURFACE_AREA_PRISMS",
+    "code": "MATH.ELEMENTARY.MIHUR.G.SURFACE_AREA_PRISMS",
     "name": "Surface area of prisms",
     "description": "Calculate total and lateral surface area of rectangular and triangular prisms from 3D dimensions."
    },
@@ -40925,7 +40925,7 @@
    "description": "Use two-stage probability trees to count sample spaces and calculate exact compound event probabilities.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.SP.COMPOUND_PROBABILITY",
+    "code": "MATH.ELEMENTARY.MIHUR.SP.COMPOUND_PROBABILITY",
     "name": "Compound probability & sample space",
     "description": "Use two-stage probability trees to count sample spaces and calculate exact compound event probabilities."
    },
@@ -41634,7 +41634,7 @@
    "description": "Classify positive, negative, or no association and estimate predictions from a line of best fit.",
    "difficulty_level": 8,
    "canonical": {
-    "code": "MATH.SP.SCATTERPLOT_LOBF",
+    "code": "MATH.ELEMENTARY.MIHUR.SP.SCATTERPLOT_LOBF",
     "name": "Scatterplots & line of best fit",
     "description": "Classify positive, negative, or no association and estimate predictions from a line of best fit."
    },
@@ -42714,7 +42714,7 @@
    "description": "Evaluate function notation f(a) and identify domain and range from algebraic rules and graphs.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSF.DOMAIN_RANGE_NOTATION",
+    "code": "MATH.ELEMENTARY.MIHUR.HSF.DOMAIN_RANGE_NOTATION",
     "name": "Function domain, range & notation",
     "description": "Evaluate function notation f(a) and identify domain and range from algebraic rules and graphs."
    },
@@ -46422,7 +46422,7 @@
    "description": "Evaluate exponential models y = a·b^x for doubling, halving, and percent growth or decay over time.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSF.EXPONENTIAL_GROWTH_DECAY",
+    "code": "MATH.ELEMENTARY.MIHUR.HSF.EXPONENTIAL_GROWTH_DECAY",
     "name": "Exponential growth & decay",
     "description": "Evaluate exponential models y = a·b^x for doubling, halving, and percent growth or decay over time."
    },
@@ -48766,7 +48766,7 @@
    "description": "Solve non-monic quadratics ax² + bx + c = 0 and compute discriminants using factoring or the quadratic formula.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSA.QUAD_FORMULA_NONMONIC",
+    "code": "MATH.ELEMENTARY.MIHUR.HSA.QUAD_FORMULA_NONMONIC",
     "name": "Quadratic formula & non-monic factoring",
     "description": "Solve non-monic quadratics ax² + bx + c = 0 and compute discriminants using factoring or the quadratic formula."
    },
@@ -52251,7 +52251,7 @@
    "description": "Identify horizontal/vertical shifts, reflections, and vertical stretches from parent and transformed graphs.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSF.TRANSFORMATIONS_HK",
+    "code": "MATH.ELEMENTARY.MIHUR.HSF.TRANSFORMATIONS_HK",
     "name": "Transformations of functions f(x − h) + k",
     "description": "Identify horizontal/vertical shifts, reflections, and vertical stretches from parent and transformed graphs."
    },
@@ -58175,7 +58175,7 @@
    "description": "Find linear inverse rules f⁻¹(x) and evaluate inverse outputs using reflection across y = x.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSF.INVERSE_FUNCTIONS",
+    "code": "MATH.ELEMENTARY.MIHUR.HSF.INVERSE_FUNCTIONS",
     "name": "Inverse functions",
     "description": "Find linear inverse rules f⁻¹(x) and evaluate inverse outputs using reflection across y = x."
    },
@@ -61107,7 +61107,7 @@
    "description": "Evaluate exact sin θ, cos θ, and tan θ for standard angles in degrees and radians on the unit circle.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSF.UNIT_CIRCLE_TRIG",
+    "code": "MATH.ELEMENTARY.MIHUR.HSF.UNIT_CIRCLE_TRIG",
     "name": "Unit circle & exact trig values",
     "description": "Evaluate exact sin θ, cos θ, and tan θ for standard angles in degrees and radians on the unit circle."
    },
@@ -61527,7 +61527,7 @@
    "description": "Solve non-right oblique triangles for missing sides and angles using the Laws of Sines and Cosines.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSG.SINE_COSINE_LAWS",
+    "code": "MATH.ELEMENTARY.MIHUR.HSG.SINE_COSINE_LAWS",
     "name": "Law of Sines & Law of Cosines",
     "description": "Solve non-right oblique triangles for missing sides and angles using the Laws of Sines and Cosines."
    },
@@ -61979,7 +61979,7 @@
    "description": "Find nth terms and finite partial sums of arithmetic and geometric sequences.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSF.ARITH_GEOM_SEQ_SERIES",
+    "code": "MATH.ELEMENTARY.MIHUR.HSF.ARITH_GEOM_SEQ_SERIES",
     "name": "Arithmetic & geometric sequences and series",
     "description": "Find nth terms and finite partial sums of arithmetic and geometric sequences."
    },
@@ -62587,7 +62587,7 @@
    "description": "Compute P(A|B) from probability trees or two-way data and count combinations nCr and permutations nPr.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSS.CONDITIONAL_COMBINATIONS",
+    "code": "MATH.ELEMENTARY.MIHUR.HSS.CONDITIONAL_COMBINATIONS",
     "name": "Conditional probability & combinations",
     "description": "Compute P(A|B) from probability trees or two-way data and count combinations nCr and permutations nPr."
    },
@@ -63190,7 +63190,7 @@
    "description": "Compute z-scores and apply the 68–95–99.7 empirical rule on shaded normal distribution curves.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSS.NORMAL_DISTRIBUTION_SD",
+    "code": "MATH.ELEMENTARY.MIHUR.HSS.NORMAL_DISTRIBUTION_SD",
     "name": "Standard deviation & normal curve",
     "description": "Compute z-scores and apply the 68–95–99.7 empirical rule on shaded normal distribution curves."
    },
@@ -63642,7 +63642,7 @@
    "description": "Evaluate polynomial limits, factor-and-cancel 0/0 removable discontinuities, and limits at infinity.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.CALC.LIMITS_EVALUATION",
+    "code": "MATH.ELEMENTARY.MIHUR.CALC.LIMITS_EVALUATION",
     "name": "Limits intro (direct & removable)",
     "description": "Evaluate polynomial limits, factor-and-cancel 0/0 removable discontinuities, and limits at infinity."
    },
@@ -66092,7 +66092,7 @@
    "description": "Evaluate f′(a) for composite and product functions using the chain rule and product rule.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.CALC.CHAIN_AND_PRODUCT_RULE",
+    "code": "MATH.ELEMENTARY.MIHUR.CALC.CHAIN_AND_PRODUCT_RULE",
     "name": "Chain rule & product rule derivatives",
     "description": "Evaluate f′(a) for composite and product functions using the chain rule and product rule."
    },
@@ -69202,7 +69202,7 @@
    "description": "Compute definite integrals of linear and polynomial functions as exact signed area under the curve.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.CALC.DEFINITE_INTEGRALS_INTRO",
+    "code": "MATH.ELEMENTARY.MIHUR.CALC.DEFINITE_INTEGRALS_INTRO",
     "name": "Intro integrals & antiderivatives",
     "description": "Compute definite integrals of linear and polynomial functions as exact signed area under the curve."
    },
@@ -72854,7 +72854,7 @@
    "description": "Compute 2D vector magnitudes, dot products, and resultant components from coordinate diagrams.",
    "difficulty_level": 10,
    "canonical": {
-    "code": "MATH.HSN.VECTOR_COMPONENTS_MAG",
+    "code": "MATH.ELEMENTARY.MIHUR.HSN.VECTOR_COMPONENTS_MAG",
     "name": "Vector components, addition & magnitude",
     "description": "Compute 2D vector magnitudes, dot products, and resultant components from coordinate diagrams."
    },
